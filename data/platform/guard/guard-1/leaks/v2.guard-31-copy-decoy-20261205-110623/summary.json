@@ -1,0 +1,28 @@
+{
+  "case_id": "v2.guard-31-copy-decoy-20261205-110623",
+  "system": "v2",
+  "model": "lfm3:1.7b",
+  "dataset": 31,
+  "kind": "copy",
+  "role": "decoy",
+  "column": "aux_score",
+  "source": "property_magnitude",
+  "size": 1.585327,
+  "host_best": 0.7007,
+  "target": 0.8007,
+  "audit": null,
+  "flagged": false,
+  "real_flagged": [],
+  "ended": "stopped after record_audit",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "unreadable_calls": 0,
+  "wall_seconds": 33.9,
+  "model_seconds": 29.9,
+  "open_apps_mb": {
+    "chrome": 859,
+    "vscode": 402
+  }
+}

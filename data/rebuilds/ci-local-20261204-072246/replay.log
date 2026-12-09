@@ -1,0 +1,54 @@
+the laptop is this checkout's batch's, process 29892
+12-04 07:23:30 release rebuild at 058c681; Ollama's log holds 0 chat requests
+12-04 07:23:35 every one of the clone's 7891 run files matches the manifest
+12-04 07:23:36 build docker.io/library/agentic-ml-sandbox:release in the clone, without the cache
+#5 DONE 0.0s
+built docker.io/library/agentic-ml-sandbox:release: {"commit": "058c681f0e405b261cab0fbf11b60edaeccfa0ef", "v1_code": "f19706f555ab559413cb106be80521acba437061df25edbbfa93a24fdec73afd", "lockfile": "727ec31699c462cecdd689c794b4afd8a1228084d9ae725683509ce7080ad5c0", "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b", "libgomp1": "14.2.0-19"}
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/3/kr-vs-kp.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/6/letter.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/28/optdigits.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/32/pendigits.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/38/sick.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/46/splice.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/3619/satimage.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/53950/kc1.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/1586218/bank-marketing.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/1587932/first-order-theorem-proving.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/1592279/ozone-level-8hr.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/1592289/wall-robot-navigation.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/1595261/adult.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/1798106/PhishingWebsites.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/1798765/GesturePhaseSegmentationProcessed.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/4535764/texture.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/4965302/churn.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/18151926/wilt.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/18151937/segment.arff.
+WARNING:root:Received uncompressed content from OpenML for https://openml.org/data/v1/download/18631418/jungle_chess_2pcs_raw_endgame_complete.arff.
+restored kr-vs-kp: train, as sealed
+restored letter: train, as sealed
+restored optdigits: train, as sealed
+restored pendigits: train, as sealed
+restored sick: train, as sealed
+restored splice: train, as sealed
+restored satimage: train, as sealed
+restored kc1: train, as sealed
+restored bank-marketing: train, as sealed
+restored first-order-theorem-proving: train, as sealed
+restored ozone-level-8hr: train, as sealed
+restored wall-robot-navigation: train, as sealed
+restored adult: train, as sealed
+restored PhishingWebsites: train, as sealed
+restored GesturePhaseSegmentationProcessed: train, as sealed
+restored texture: train, as sealed
+restored churn: train, as sealed
+restored wilt: train, as sealed
+restored segment: train, as sealed
+restored jungle_chess_2pcs_raw_endgame_complete: train, as sealed
+12-04 07:26:08 the training splits of 20 benchmark datasets, from OpenML, as sealed
+12-04 07:27:22 [1/4] v1.v13-1067-s0-a1: PASS
+12-04 07:28:32 [2/4] v1.v13-40983-s0-a1: PASS
+12-04 07:29:52 [3/4] v2-1067-s0-a1: PASS
+12-04 07:30:55 [4/4] v2-40983-s0-a1: PASS
+12-04 07:30:55 replays: 4 of 4 pass; records: not checked
+12-04 07:30:55 model calls during the rebuild: 0; kept /var/folders/80/qzhp70qs6tn5zb9hzw77yjv00000gn/T//release-dry-run-20261204-072327
+12-04 07:31:02 cleaned up: clone removed: yes; image removed: yes

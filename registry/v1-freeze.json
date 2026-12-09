@@ -1,0 +1,35 @@
+{
+  "rules": [
+    "docs/adr/0070-improve-v1-on-dev-then-freeze.md",
+    "docs/adr/0103",
+    "docs/adr/0106",
+    "docs/adr/0107"
+  ],
+  "system": "v1.v13",
+  "version": 13,
+  "model": "lfm3:1.7b",
+  "code_digest": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+  "digests": {
+    "v1": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+    "systems": "c57f25a73f0c4127790292c0b441c7657a6c8155ab7f7e259e76468334e9f22e",
+    "leak_suite": "26774908f2b51605bf565446aa49e9b8a20c05aaa8f714d84e0d9c9584c36aa0",
+    "criteria": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+    "harness": "fc0daf0c337c9214d8f6134af1365a78715f9b3f89ad0eda4a9474acabd39b8a",
+    "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+  },
+  "commit": "a4ef22c03b3109716901d42adffa42fa1fbd58de",
+  "image_recipe": {
+    "commit": "a4ef22c03b3109716901d42adffa42fa1fbd58de",
+    "v1_code": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+    "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+    "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+    "libgomp1": "14.2.0-19"
+  },
+  "frozen": "2026-11-26T23:19:11",
+  "checks": {
+    "gate": "freeze-1-gate-v1.v13",
+    "leak_suite": "freeze-1-leak-suite-v1.v13",
+    "clone_test": "on-v1.v13-v1.v11-20261126-210927"
+  },
+  "final": true
+}

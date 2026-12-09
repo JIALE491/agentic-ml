@@ -1,0 +1,36 @@
+{
+  "rules": [
+    "docs/adr/0070-improve-v1-on-dev-then-freeze.md",
+    "docs/adr/0103",
+    "docs/adr/0106",
+    "docs/adr/0107"
+  ],
+  "system": "v2",
+  "digests": {
+    "v1": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+    "systems": "c57f25a73f0c4127790292c0b441c7657a6c8155ab7f7e259e76468334e9f22e",
+    "leak_suite": "26774908f2b51605bf565446aa49e9b8a20c05aaa8f714d84e0d9c9584c36aa0",
+    "criteria": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+    "team": "4033385a0ea291c4beb5e7a8244c4c3dbda5f54a105095f81551d0ad7e2ea668",
+    "harness": "a8f38ed42feea6c63aa3e4753130854785cfd8de4a6d075ca3146b9b866c8225",
+    "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+  },
+  "commit": "5835bb284e4d50564d9b2bc8c9b67a29f624dcff",
+  "image_recipe": {
+    "commit": "311b10f57b7c311088fbe082cadad9da4f5a2a27",
+    "v1_code": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+    "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+    "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+    "libgomp1": "14.2.0-19"
+  },
+  "pins": {
+    "v1": "v1.v13"
+  },
+  "frozen": "2026-12-01T01:26:09",
+  "checks": {
+    "gate": "freeze-2-gate-v2",
+    "leak_suite": "freeze-2-leak-suite-v2",
+    "clone_test": "freeze-2-clone-v2"
+  },
+  "final": true
+}

@@ -1,0 +1,80 @@
+{
+  "run_id": "v1.v11-151-s0-a1",
+  "system": "v1.v11",
+  "dataset_id": 151,
+  "role": "dev",
+  "seed": 0,
+  "budget_seconds": 7200,
+  "work": {
+    "configurations": 200,
+    "model_calls": 100
+  },
+  "started": "2026-11-19T19:40:51+00:00",
+  "git_commit": "548d857c2e3b5a5af7e0ba23471f4d42bdc600c1",
+  "image_id": "sha256:2503cce8bdb65b4d5c1a7dc3c6aea74fa3da1b3a4cbdfbf62859f0cf168780b8",
+  "status": "scored",
+  "estimate": 0.984805,
+  "estimate_locked_at": "2026-11-19T20:02:13+00:00",
+  "estimate_sha256": "be3233fd1e9d8783d0d7a78db504a3904932a21715a29cab2d04ad600c73a342",
+  "score": 0.9874626278366504,
+  "scored_at": "2026-11-19T20:02:16+00:00",
+  "train_seconds": 1278.6,
+  "finished_within_budget": true,
+  "peak_memory_mb": 846.3,
+  "swapouts": 2293256,
+  "hung": null,
+  "open_apps_mb": {
+    "chrome": 2085,
+    "vscode": 436
+  },
+  "model": "lfm3:1.7b",
+  "model_settings": {
+    "name": "lfm3:1.7b",
+    "context": 32768,
+    "think": false,
+    "temperature": 0.3
+  },
+  "model_calls": 13,
+  "model_seconds": 487.6,
+  "tool_calls": 13,
+  "refused_calls": 3,
+  "unreadable_calls": 0,
+  "agent_ended": "finished",
+  "model_reloads": 0,
+  "max_prompt_tokens": 17292,
+  "cut_results": 6,
+  "ollama_version": "0.40.15",
+  "model_digest": "f609fc0ab12a126dbb26d8ff621a4de89e4b25661ccc9b0a9110c018a7f3f2d4",
+  "code_digest": "a7342e0a4a133a5e494b0b7542925cdcb54f34d3cb111a1a6751f0b0a9ade932",
+  "finish": {
+    "by": "default",
+    "ignored": [],
+    "committed_features": true
+  },
+  "loop_tunes": [
+    {
+      "model_call": 12,
+      "tool_call": 10,
+      "arguments": {
+        "learner": "lgbm",
+        "max_trials": 189
+      }
+    }
+  ],
+  "memory_mode": "page",
+  "unloads": 0,
+  "reload_seconds": 0.0,
+  "failure": null,
+  "error": null,
+  "steps": [
+    "2026-11-19T19:40:51+00:00 no model in memory",
+    "2026-11-19T19:40:51+00:00 training container launched",
+    "2026-11-19T20:02:13+00:00 model loaded in 2.8 s; the agent ended: finished",
+    "2026-11-19T20:02:13+00:00 training container exited: code 0, 1279 s",
+    "2026-11-19T20:02:13+00:00 estimate locked",
+    "2026-11-19T20:02:13+00:00 scoring container launched with the test features",
+    "2026-11-19T20:02:15+00:00 scoring container exited: code 0, 3 s",
+    "2026-11-19T20:02:16+00:00 predictions submitted",
+    "2026-11-19T20:02:16+00:00 scored"
+  ]
+}

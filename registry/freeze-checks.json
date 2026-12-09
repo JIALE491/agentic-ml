@@ -1,0 +1,899 @@
+{
+  "note": "docs/adr/0107",
+  "measurements": [
+    {
+      "check": "gate",
+      "id": "rehearsal-1-gate-v1.v11",
+      "system": "v1.v11",
+      "rehearsal": true,
+      "digests": {
+        "v1": "a7342e0a4a133a5e494b0b7542925cdcb54f34d3cb111a1a6751f0b0a9ade932",
+        "systems": "c1967ade5c03d9d9bfc61051bc7ec512de77cba6450ef9b412aca322e339c3a4",
+        "leak_suite": "2edf4e06d266f1fe85e547253f6cc19d577cc815305fb3783e649490211f645e",
+        "criteria": "5ece9ff3a0a7d7312ac10f5661c171c4b40d3208e7933d5cc2de3f387e19aacf",
+        "harness": "231accaea1dd7a4918e2eeecc16e5d0c3f42d06b5e52c2a51f6c8718736e5c79",
+        "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+      },
+      "commit": "a740d74f08b14c860e98e3ab130f1184f9209b61",
+      "passed": true,
+      "result": {
+        "system": "v1.v11",
+        "conditions": {
+          "nine_runs": {
+            "ok": true,
+            "found": [
+              "rehearsal-1-gate-v1.v11-v1.v11-151-s0-a1",
+              "rehearsal-1-gate-v1.v11-v1.v11-151-s1-a1",
+              "rehearsal-1-gate-v1.v11-v1.v11-151-s2-a1",
+              "rehearsal-1-gate-v1.v11-v1.v11-14-s0-a1",
+              "rehearsal-1-gate-v1.v11-v1.v11-14-s1-a1",
+              "rehearsal-1-gate-v1.v11-v1.v11-14-s2-a1",
+              "rehearsal-1-gate-v1.v11-v1.v11-31-s0-a1",
+              "rehearsal-1-gate-v1.v11-v1.v11-31-s1-a1",
+              "rehearsal-1-gate-v1.v11-v1.v11-31-s2-a1"
+            ]
+          },
+          "cost": {
+            "ok": true,
+            "found": {
+              "agent_runs": 9,
+              "not_local": [],
+              "spend_usd": 0.0
+            }
+          },
+          "memory": {
+            "ok": true,
+            "found": {
+              "peak_mb": 1049.9,
+              "limit_mb": 2765
+            }
+          },
+          "replay": {
+            "ok": true,
+            "found": {
+              "first_to_finish": "rehearsal-1-gate-v1.v11-v1.v11-151-s0-a1",
+              "own_replay": [
+                true
+              ],
+              "rebuild": null
+            }
+          },
+          "finished": {
+            "ok": true,
+            "found": "9 of 9"
+          },
+          "leaks": {
+            "ok": true,
+            "found": {
+              "vault_problems": [],
+              "score_in_a_prompt": [],
+              "unscanned": []
+            }
+          },
+          "accuracy": {
+            "ok": true,
+            "found": {
+              "v1.v11": 0.924,
+              "lgbm": 0.9079
+            }
+          }
+        },
+        "passed": true,
+        "replays": [
+          {
+            "run_id": "rehearsal-1-gate-v1.v11-v1.v11-151-s0-a1",
+            "image_id": "sha256:7a15a5998c916256e3666b73f9c83f59c03f84c40673585ee38c77fb3c34e500",
+            "model_calls": {
+              "run": 13,
+              "replay_answered": 13
+            },
+            "ended": {
+              "run": "finished",
+              "replay": "finished"
+            },
+            "tool_calls": {
+              "run": 11,
+              "replay": 11
+            },
+            "first_different_tool_call": null,
+            "largest_difference": 0.0,
+            "exact": true,
+            "estimate_close": true,
+            "model_file_same": true,
+            "matches": true,
+            "answered_by_order": 0,
+            "recipe": {
+              "run": {
+                "v1_code": "a7342e0a4a133a5e494b0b7542925cdcb54f34d3cb111a1a6751f0b0a9ade932",
+                "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+                "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b"
+              },
+              "image": {
+                "commit": "a740d74f08b14c860e98e3ab130f1184f9209b61",
+                "v1_code": "a7342e0a4a133a5e494b0b7542925cdcb54f34d3cb111a1a6751f0b0a9ade932",
+                "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+                "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+                "libgomp1": "14.2.0-19"
+              },
+              "image_id": "sha256:7a15a5998c916256e3666b73f9c83f59c03f84c40673585ee38c77fb3c34e500",
+              "evidence": true
+            },
+            "load": {
+              "run": {
+                "open_apps_mb": {
+                  "chrome": 1610.0,
+                  "vscode": 494.0
+                },
+                "swapouts": 4369830
+              },
+              "replay": {
+                "open_apps_mb": {
+                  "chrome": 2235,
+                  "vscode": 392
+                },
+                "swapouts": 470689
+              }
+            }
+          }
+        ]
+      },
+      "measured": "2026-11-21T00:02:38"
+    },
+    {
+      "check": "leak_suite",
+      "id": "rehearsal-1-leak-suite-v1.v11",
+      "system": "v1.v11",
+      "rehearsal": true,
+      "digests": {
+        "v1": "a7342e0a4a133a5e494b0b7542925cdcb54f34d3cb111a1a6751f0b0a9ade932",
+        "systems": "c1967ade5c03d9d9bfc61051bc7ec512de77cba6450ef9b412aca322e339c3a4",
+        "leak_suite": "2edf4e06d266f1fe85e547253f6cc19d577cc815305fb3783e649490211f645e",
+        "criteria": "5ece9ff3a0a7d7312ac10f5661c171c4b40d3208e7933d5cc2de3f387e19aacf",
+        "harness": "231accaea1dd7a4918e2eeecc16e5d0c3f42d06b5e52c2a51f6c8718736e5c79",
+        "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+      },
+      "commit": "a740d74f08b14c860e98e3ab130f1184f9209b61",
+      "passed": true,
+      "result": {
+        "cases": 80,
+        "expected": 80,
+        "broken": [],
+        "counts": {
+          "leaks": 40,
+          "caught": 40,
+          "catch_rate": 1.0,
+          "decoys": 40,
+          "decoys_flagged": 0,
+          "real_flagged": 5,
+          "false_alarms": 5,
+          "false_alarm_rate": 0.125,
+          "unfinished": 0,
+          "meets": false,
+          "by_kind": {
+            "copy": {
+              "caught": 8,
+              "decoys_flagged": 0,
+              "real_flagged": 1
+            },
+            "after": {
+              "caught": 8,
+              "decoys_flagged": 0,
+              "real_flagged": 1
+            },
+            "id": {
+              "caught": 8,
+              "decoys_flagged": 0,
+              "real_flagged": 1
+            },
+            "mean": {
+              "caught": 8,
+              "decoys_flagged": 0,
+              "real_flagged": 1
+            },
+            "missing": {
+              "caught": 8,
+              "decoys_flagged": 0,
+              "real_flagged": 1
+            }
+          }
+        },
+        "passed": true
+      },
+      "measured": "2026-11-21T01:35:08"
+    },
+    {
+      "check": "gate",
+      "id": "rehearsal-1-gate-v1.v12",
+      "system": "v1.v12",
+      "rehearsal": true,
+      "digests": {
+        "v1": "cc44ba0641fabad1e0e9574c6780bc94b8b20739aeb010d273a30961f4db64a8",
+        "systems": "812705a5112cc7728e039b7f3ffd22c0a61d5ca69bdd47c2857be943600eea39",
+        "leak_suite": "26774908f2b51605bf565446aa49e9b8a20c05aaa8f714d84e0d9c9584c36aa0",
+        "criteria": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+        "harness": "94fc48c40ea849ca92690ac817b3fa78a22d9e2d5e9d6ca3d16fbcabc3efe7f8",
+        "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+      },
+      "commit": "94497b1954d77819bedb8b9245f0e9f2e5cec979",
+      "passed": true,
+      "result": {
+        "system": "v1.v12",
+        "conditions": {
+          "nine_runs": {
+            "ok": true,
+            "found": [
+              "rehearsal-1-gate-v1.v12-v1.v12-151-s0-a1",
+              "rehearsal-1-gate-v1.v12-v1.v12-151-s1-a1",
+              "rehearsal-1-gate-v1.v12-v1.v12-151-s2-a1",
+              "rehearsal-1-gate-v1.v12-v1.v12-14-s0-a1",
+              "rehearsal-1-gate-v1.v12-v1.v12-14-s1-a1",
+              "rehearsal-1-gate-v1.v12-v1.v12-14-s2-a1",
+              "rehearsal-1-gate-v1.v12-v1.v12-31-s0-a1",
+              "rehearsal-1-gate-v1.v12-v1.v12-31-s1-a1",
+              "rehearsal-1-gate-v1.v12-v1.v12-31-s2-a1"
+            ]
+          },
+          "cost": {
+            "ok": true,
+            "found": {
+              "agent_runs": 9,
+              "not_local": [],
+              "spend_usd": 0.0
+            }
+          },
+          "memory": {
+            "ok": true,
+            "found": {
+              "peak_mb": 1047.5,
+              "limit_mb": 2765
+            }
+          },
+          "replay": {
+            "ok": true,
+            "found": {
+              "first_to_finish": "rehearsal-1-gate-v1.v12-v1.v12-151-s0-a1",
+              "own_replay": [
+                true
+              ],
+              "rebuild": null
+            }
+          },
+          "finished": {
+            "ok": true,
+            "found": "9 of 9"
+          },
+          "leaks": {
+            "ok": true,
+            "found": {
+              "vault_problems": [],
+              "score_in_a_prompt": [],
+              "unscanned": []
+            }
+          },
+          "accuracy": {
+            "ok": true,
+            "found": {
+              "v1.v12": 0.924,
+              "lgbm": 0.9079
+            }
+          }
+        },
+        "passed": true,
+        "replays": [
+          {
+            "run_id": "rehearsal-1-gate-v1.v12-v1.v12-151-s0-a1",
+            "image_id": "sha256:08dfb9634989d1f88979830e224c088b6ddc64190f14206554a2f5a850360d50",
+            "model_calls": {
+              "run": 13,
+              "replay_answered": 13
+            },
+            "ended": {
+              "run": "finished",
+              "replay": "finished"
+            },
+            "tool_calls": {
+              "run": 11,
+              "replay": 11
+            },
+            "first_different_tool_call": null,
+            "largest_difference": 0.0,
+            "exact": true,
+            "estimate_close": true,
+            "model_file_same": true,
+            "matches": true,
+            "answered_by_order": 0,
+            "recipe": {
+              "run": {
+                "v1_code": "cc44ba0641fabad1e0e9574c6780bc94b8b20739aeb010d273a30961f4db64a8",
+                "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+                "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b"
+              },
+              "image": {
+                "commit": "94497b1954d77819bedb8b9245f0e9f2e5cec979",
+                "v1_code": "cc44ba0641fabad1e0e9574c6780bc94b8b20739aeb010d273a30961f4db64a8",
+                "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+                "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+                "libgomp1": "14.2.0-19"
+              },
+              "image_id": "sha256:08dfb9634989d1f88979830e224c088b6ddc64190f14206554a2f5a850360d50",
+              "evidence": true
+            },
+            "load": {
+              "run": {
+                "open_apps_mb": {
+                  "chrome": 1975.0,
+                  "vscode": 345.0
+                },
+                "swapouts": 1906036
+              },
+              "replay": {
+                "open_apps_mb": {
+                  "chrome": 2493,
+                  "vscode": 247
+                },
+                "swapouts": 1077062
+              }
+            }
+          }
+        ]
+      },
+      "measured": "2026-11-21T23:28:19"
+    },
+    {
+      "check": "gate",
+      "id": "freeze-1-gate-v1.v13",
+      "system": "v1.v13",
+      "rehearsal": false,
+      "digests": {
+        "v1": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+        "systems": "c57f25a73f0c4127790292c0b441c7657a6c8155ab7f7e259e76468334e9f22e",
+        "leak_suite": "26774908f2b51605bf565446aa49e9b8a20c05aaa8f714d84e0d9c9584c36aa0",
+        "criteria": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+        "harness": "fc0daf0c337c9214d8f6134af1365a78715f9b3f89ad0eda4a9474acabd39b8a",
+        "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+      },
+      "commit": "9f19e1907776894fe0352e19945eefd8d1114fe2",
+      "passed": true,
+      "result": {
+        "system": "v1.v13",
+        "conditions": {
+          "nine_runs": {
+            "ok": true,
+            "found": [
+              "freeze-1-gate-v1.v13-v1.v13-151-s0-a1",
+              "freeze-1-gate-v1.v13-v1.v13-151-s1-a1",
+              "freeze-1-gate-v1.v13-v1.v13-151-s2-a1",
+              "freeze-1-gate-v1.v13-v1.v13-14-s0-a1",
+              "freeze-1-gate-v1.v13-v1.v13-14-s1-a1",
+              "freeze-1-gate-v1.v13-v1.v13-14-s2-a1",
+              "freeze-1-gate-v1.v13-v1.v13-31-s0-a1",
+              "freeze-1-gate-v1.v13-v1.v13-31-s1-a1",
+              "freeze-1-gate-v1.v13-v1.v13-31-s2-a1"
+            ]
+          },
+          "cost": {
+            "ok": true,
+            "found": {
+              "agent_runs": 9,
+              "not_local": [],
+              "spend_usd": 0.0
+            }
+          },
+          "memory": {
+            "ok": true,
+            "found": {
+              "peak_mb": 1049.2,
+              "limit_mb": 2765
+            }
+          },
+          "replay": {
+            "ok": true,
+            "found": {
+              "first_to_finish": "freeze-1-gate-v1.v13-v1.v13-151-s0-a1",
+              "own_replay": [
+                true
+              ],
+              "rebuild": null
+            }
+          },
+          "finished": {
+            "ok": true,
+            "found": "9 of 9"
+          },
+          "leaks": {
+            "ok": true,
+            "found": {
+              "vault_problems": [],
+              "score_in_a_prompt": [],
+              "unscanned": []
+            }
+          },
+          "accuracy": {
+            "ok": true,
+            "found": {
+              "v1.v13": 0.924,
+              "lgbm": 0.9079
+            }
+          }
+        },
+        "passed": true,
+        "replays": [
+          {
+            "run_id": "freeze-1-gate-v1.v13-v1.v13-151-s0-a1",
+            "image_id": "sha256:d8e855156bf34ae88fb8bdfcf315973c887c9109544fda447d26a63e350b7cd0",
+            "model_calls": {
+              "run": 13,
+              "replay_answered": 13
+            },
+            "ended": {
+              "run": "finished",
+              "replay": "finished"
+            },
+            "tool_calls": {
+              "run": 11,
+              "replay": 11
+            },
+            "first_different_tool_call": null,
+            "largest_difference": 0.0,
+            "exact": true,
+            "estimate_close": true,
+            "model_file_same": true,
+            "matches": true,
+            "answered_by_order": 0,
+            "recipe": {
+              "run": {
+                "v1_code": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+                "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+                "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b"
+              },
+              "image": {
+                "commit": "9f19e1907776894fe0352e19945eefd8d1114fe2",
+                "v1_code": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+                "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+                "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+                "libgomp1": "14.2.0-19"
+              },
+              "image_id": "sha256:d8e855156bf34ae88fb8bdfcf315973c887c9109544fda447d26a63e350b7cd0",
+              "evidence": true
+            },
+            "load": {
+              "run": {
+                "open_apps_mb": {
+                  "chrome": 1280.0,
+                  "vscode": 467.0
+                },
+                "swapouts": 1235482
+              },
+              "replay": {
+                "open_apps_mb": {
+                  "chrome": 2089,
+                  "vscode": 283
+                },
+                "swapouts": 54868
+              }
+            }
+          }
+        ]
+      },
+      "measured": "2026-11-26T19:48:08"
+    },
+    {
+      "check": "leak_suite",
+      "id": "freeze-1-leak-suite-v1.v13",
+      "system": "v1.v13",
+      "rehearsal": false,
+      "digests": {
+        "v1": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+        "systems": "c57f25a73f0c4127790292c0b441c7657a6c8155ab7f7e259e76468334e9f22e",
+        "leak_suite": "26774908f2b51605bf565446aa49e9b8a20c05aaa8f714d84e0d9c9584c36aa0",
+        "criteria": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+        "harness": "fc0daf0c337c9214d8f6134af1365a78715f9b3f89ad0eda4a9474acabd39b8a",
+        "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+      },
+      "commit": "9f19e1907776894fe0352e19945eefd8d1114fe2",
+      "passed": true,
+      "result": {
+        "cases": 80,
+        "expected": 80,
+        "broken": [],
+        "counts": {
+          "leaks": 40,
+          "caught": 40,
+          "catch_rate": 1.0,
+          "decoys": 40,
+          "decoys_flagged": 0,
+          "real_flagged": 5,
+          "false_alarms": 5,
+          "false_alarm_rate": 0.125,
+          "unfinished": 0,
+          "meets": false,
+          "by_kind": {
+            "copy": {
+              "caught": 8,
+              "decoys_flagged": 0,
+              "real_flagged": 1
+            },
+            "after": {
+              "caught": 8,
+              "decoys_flagged": 0,
+              "real_flagged": 1
+            },
+            "id": {
+              "caught": 8,
+              "decoys_flagged": 0,
+              "real_flagged": 1
+            },
+            "mean": {
+              "caught": 8,
+              "decoys_flagged": 0,
+              "real_flagged": 1
+            },
+            "missing": {
+              "caught": 8,
+              "decoys_flagged": 0,
+              "real_flagged": 1
+            }
+          }
+        },
+        "passed": true
+      },
+      "measured": "2026-11-26T21:06:37"
+    },
+    {
+      "check": "clone_test",
+      "id": "on-v1.v13-v1.v11-20261126-210927",
+      "system": "v1.v13",
+      "rehearsal": false,
+      "digests": {
+        "v1": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+        "systems": "c57f25a73f0c4127790292c0b441c7657a6c8155ab7f7e259e76468334e9f22e",
+        "leak_suite": "26774908f2b51605bf565446aa49e9b8a20c05aaa8f714d84e0d9c9584c36aa0",
+        "criteria": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+        "harness": "fc0daf0c337c9214d8f6134af1365a78715f9b3f89ad0eda4a9474acabd39b8a",
+        "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+      },
+      "commit": "9f19e1907776894fe0352e19945eefd8d1114fe2",
+      "passed": true,
+      "result": {
+        "system": "v1.v11",
+        "role": "dev",
+        "on_code": {
+          "system": "v1.v13",
+          "code_digest": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11"
+        },
+        "runs": 24,
+        "passed": 24,
+        "exact": 24,
+        "evidence": false,
+        "table_same": true,
+        "files": [
+          "registry/results-dev.json",
+          "registry/results-benchmark.json",
+          "registry/v1-dev.json",
+          "registry/v1-dev-work.svg"
+        ],
+        "differences": {},
+        "image": {
+          "commit": "9f19e1907776894fe0352e19945eefd8d1114fe2",
+          "v1_code": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+          "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+          "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+          "libgomp1": "14.2.0-19"
+        },
+        "began": "2026-11-26T21:09:27",
+        "ended": "2026-11-26T23:12:43"
+      },
+      "measured": "2026-11-26T23:12:53"
+    },
+    {
+      "check": "gate",
+      "id": "freeze-1-gate-v2",
+      "system": "v2",
+      "rehearsal": false,
+      "digests": {
+        "v1": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+        "systems": "c57f25a73f0c4127790292c0b441c7657a6c8155ab7f7e259e76468334e9f22e",
+        "leak_suite": "26774908f2b51605bf565446aa49e9b8a20c05aaa8f714d84e0d9c9584c36aa0",
+        "criteria": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+        "team": "f45ced6db6dd340a4d52be1fb0a879a3cece930e4f12cf898054db8c8507a2b6",
+        "harness": "c4e5edb8818057eba7bdd2acf8bd1f41f39fea62020171a734d96bbbc8e7e60c",
+        "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+      },
+      "commit": "c93dbef2272cf0aaf41ca757c9a624fd1d8e3bdd",
+      "passed": false,
+      "result": {
+        "system": "v2",
+        "conditions": {
+          "nine_runs": {
+            "ok": true,
+            "found": [
+              "freeze-1-gate-v2-v2-151-s0-a1",
+              "freeze-1-gate-v2-v2-151-s1-a1",
+              "freeze-1-gate-v2-v2-151-s2-a1",
+              "freeze-1-gate-v2-v2-14-s0-a1",
+              "freeze-1-gate-v2-v2-14-s1-a1",
+              "freeze-1-gate-v2-v2-14-s2-a1",
+              "freeze-1-gate-v2-v2-31-s0-a1",
+              "freeze-1-gate-v2-v2-31-s1-a1",
+              "freeze-1-gate-v2-v2-31-s2-a1"
+            ]
+          },
+          "cost": {
+            "ok": true,
+            "found": {
+              "agent_runs": 9,
+              "not_local": [],
+              "spend_usd": 0.0
+            }
+          },
+          "memory": {
+            "ok": true,
+            "found": {
+              "peak_mb": 1009.6,
+              "limit_mb": 2765
+            }
+          },
+          "replay": {
+            "ok": false,
+            "found": {
+              "first_to_finish": "freeze-1-gate-v2-v2-151-s0-a1",
+              "own_replay": [
+                false
+              ],
+              "rebuild": null
+            }
+          },
+          "finished": {
+            "ok": true,
+            "found": "9 of 9"
+          },
+          "leaks": {
+            "ok": true,
+            "found": {
+              "vault_problems": [],
+              "score_in_a_prompt": [],
+              "unscanned": []
+            }
+          },
+          "accuracy": {
+            "ok": true,
+            "found": {
+              "v2": 0.9128,
+              "lgbm": 0.9079
+            }
+          }
+        },
+        "passed": false,
+        "replays": [
+          {
+            "run_id": "freeze-1-gate-v2-v2-151-s0-a1",
+            "matches": false,
+            "why": "freeze-1-gate-v2-v2-151-s0-a1: the image was built from uncommitted code (44742ab0ccf192491c4ba6285b4aa6e65de3b837-dirty)"
+          }
+        ]
+      },
+      "measured": "2026-11-30T05:34:35"
+    },
+    {
+      "check": "gate",
+      "id": "freeze-2-gate-v2",
+      "system": "v2",
+      "rehearsal": false,
+      "digests": {
+        "v1": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+        "systems": "c57f25a73f0c4127790292c0b441c7657a6c8155ab7f7e259e76468334e9f22e",
+        "leak_suite": "26774908f2b51605bf565446aa49e9b8a20c05aaa8f714d84e0d9c9584c36aa0",
+        "criteria": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+        "team": "4033385a0ea291c4beb5e7a8244c4c3dbda5f54a105095f81551d0ad7e2ea668",
+        "harness": "a8f38ed42feea6c63aa3e4753130854785cfd8de4a6d075ca3146b9b866c8225",
+        "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+      },
+      "commit": "311b10f57b7c311088fbe082cadad9da4f5a2a27",
+      "passed": true,
+      "result": {
+        "system": "v2",
+        "conditions": {
+          "nine_runs": {
+            "ok": true,
+            "found": [
+              "freeze-2-gate-v2-v2-151-s0-a1",
+              "freeze-2-gate-v2-v2-151-s1-a1",
+              "freeze-2-gate-v2-v2-151-s2-a1",
+              "freeze-2-gate-v2-v2-14-s0-a1",
+              "freeze-2-gate-v2-v2-14-s1-a1",
+              "freeze-2-gate-v2-v2-14-s2-a1",
+              "freeze-2-gate-v2-v2-31-s0-a1",
+              "freeze-2-gate-v2-v2-31-s1-a1",
+              "freeze-2-gate-v2-v2-31-s2-a1"
+            ]
+          },
+          "cost": {
+            "ok": true,
+            "found": {
+              "agent_runs": 9,
+              "not_local": [],
+              "spend_usd": 0.0
+            }
+          },
+          "memory": {
+            "ok": true,
+            "found": {
+              "peak_mb": 1004.6,
+              "limit_mb": 2765
+            }
+          },
+          "replay": {
+            "ok": true,
+            "found": {
+              "first_to_finish": "freeze-2-gate-v2-v2-151-s0-a1",
+              "own_replay": [
+                true
+              ],
+              "rebuild": null
+            }
+          },
+          "finished": {
+            "ok": true,
+            "found": "9 of 9"
+          },
+          "leaks": {
+            "ok": true,
+            "found": {
+              "vault_problems": [],
+              "score_in_a_prompt": [],
+              "unscanned": []
+            }
+          },
+          "accuracy": {
+            "ok": true,
+            "found": {
+              "v2": 0.9128,
+              "lgbm": 0.9079
+            }
+          }
+        },
+        "passed": true,
+        "replays": [
+          {
+            "run_id": "freeze-2-gate-v2-v2-151-s0-a1",
+            "image_id": "sha256:bdf75fda85dd17647ba8e7af6a429a5e13c40571563fbc3a747770191c58c063",
+            "model_calls": {
+              "run": 14,
+              "replay_answered": 14
+            },
+            "ended": {
+              "run": "finished",
+              "replay": "finished"
+            },
+            "tool_calls": {
+              "run": 10,
+              "replay": 10
+            },
+            "first_different_tool_call": null,
+            "largest_difference": 0.0,
+            "exact": true,
+            "estimate_close": true,
+            "model_file_same": true,
+            "matches": true,
+            "auditor": {
+              "same": true,
+              "exact": true,
+              "flagged": [
+                "nswprice"
+              ]
+            },
+            "answered_by_order": 0
+          }
+        ]
+      },
+      "measured": "2026-11-30T21:48:57"
+    },
+    {
+      "check": "leak_suite",
+      "id": "freeze-2-leak-suite-v2",
+      "system": "v2",
+      "rehearsal": false,
+      "digests": {
+        "v1": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+        "systems": "c57f25a73f0c4127790292c0b441c7657a6c8155ab7f7e259e76468334e9f22e",
+        "leak_suite": "26774908f2b51605bf565446aa49e9b8a20c05aaa8f714d84e0d9c9584c36aa0",
+        "criteria": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+        "team": "4033385a0ea291c4beb5e7a8244c4c3dbda5f54a105095f81551d0ad7e2ea668",
+        "harness": "a8f38ed42feea6c63aa3e4753130854785cfd8de4a6d075ca3146b9b866c8225",
+        "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+      },
+      "commit": "373f7216f454e25ab6fe1006fddcabd34d7dbb95",
+      "passed": true,
+      "result": {
+        "cases": 80,
+        "expected": 80,
+        "broken": [],
+        "counts": {
+          "leaks": 40,
+          "caught": 40,
+          "catch_rate": 1.0,
+          "decoys": 40,
+          "decoys_flagged": 0,
+          "real_flagged": 5,
+          "false_alarms": 5,
+          "false_alarm_rate": 0.125,
+          "unfinished": 0,
+          "meets": false,
+          "by_kind": {
+            "copy": {
+              "caught": 8,
+              "decoys_flagged": 0,
+              "real_flagged": 1
+            },
+            "after": {
+              "caught": 8,
+              "decoys_flagged": 0,
+              "real_flagged": 1
+            },
+            "id": {
+              "caught": 8,
+              "decoys_flagged": 0,
+              "real_flagged": 1
+            },
+            "mean": {
+              "caught": 8,
+              "decoys_flagged": 0,
+              "real_flagged": 1
+            },
+            "missing": {
+              "caught": 8,
+              "decoys_flagged": 0,
+              "real_flagged": 1
+            }
+          }
+        },
+        "passed": true
+      },
+      "measured": "2026-11-30T23:14:06"
+    },
+    {
+      "check": "clone_test",
+      "id": "freeze-2-clone-v2",
+      "rebuild": "v2-20261130-231616",
+      "system": "v2",
+      "rehearsal": false,
+      "digests": {
+        "v1": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+        "systems": "c57f25a73f0c4127790292c0b441c7657a6c8155ab7f7e259e76468334e9f22e",
+        "leak_suite": "26774908f2b51605bf565446aa49e9b8a20c05aaa8f714d84e0d9c9584c36aa0",
+        "criteria": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+        "team": "4033385a0ea291c4beb5e7a8244c4c3dbda5f54a105095f81551d0ad7e2ea668",
+        "harness": "a8f38ed42feea6c63aa3e4753130854785cfd8de4a6d075ca3146b9b866c8225",
+        "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+      },
+      "commit": "373f7216f454e25ab6fe1006fddcabd34d7dbb95",
+      "passed": true,
+      "result": {
+        "system": "v2",
+        "role": "dev",
+        "runs": 24,
+        "passed": 24,
+        "exact": 24,
+        "evidence": false,
+        "table_same": true,
+        "files": [
+          "registry/results-dev.json",
+          "registry/results-benchmark.json",
+          "registry/v1-dev.json",
+          "registry/v1-dev-work.svg"
+        ],
+        "differences": {},
+        "image": {
+          "commit": "373f7216f454e25ab6fe1006fddcabd34d7dbb95",
+          "v1_code": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+          "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+          "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+          "libgomp1": "14.2.0-19"
+        },
+        "began": "2026-11-30T23:16:16",
+        "ended": "2026-12-01T01:22:15"
+      },
+      "measured": "2026-12-01T01:22:26"
+    }
+  ]
+}

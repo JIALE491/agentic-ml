@@ -1,0 +1,49 @@
+{
+  "note": "docs/adr/0044-a-work-budget-test.md",
+  "measurements": [
+    {
+      "checks": [
+        "work-151-s0-in-use-20261109-124405",
+        "work-151-s0-idle-20261109-125916"
+      ],
+      "labels": [
+        "in-use",
+        "idle"
+      ],
+      "dataset": 151,
+      "seed": 0,
+      "trials": 193,
+      "tool_calls": [
+        14,
+        14
+      ],
+      "first_different_tool_call": null,
+      "estimate_same": true,
+      "model_same": true,
+      "estimates": [
+        0.980746,
+        0.980746
+      ],
+      "wall_seconds": [
+        271.1,
+        269.2
+      ],
+      "swapouts": [
+        50576,
+        72696
+      ],
+      "open_apps_cpu_seconds": [
+        {
+          "chrome": 82.5,
+          "vscode": 11.7
+        },
+        {
+          "chrome": 97.3,
+          "vscode": 9.6
+        }
+      ],
+      "compared": "2026-11-09T13:04:02",
+      "matches": true
+    }
+  ]
+}

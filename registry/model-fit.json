@@ -1,0 +1,60 @@
+{
+  "note": "docs/adr/0025-local-model.md",
+  "measurements": [
+    {
+      "model": null,
+      "context": null,
+      "server": {
+        "ollama": "0.40.15",
+        "OLLAMA_NUM_PARALLEL": "1",
+        "OLLAMA_MAX_LOADED_MODELS": "1",
+        "OLLAMA_FLASH_ATTENTION": "1",
+        "OLLAMA_KV_CACHE_TYPE": "q8_0"
+      },
+      "keep_alive_seconds": null,
+      "ollama_size_mb": null,
+      "ollama_context": null,
+      "model_digest": null,
+      "in_memory_after_peak": null,
+      "held_mb_idle": 6720.0,
+      "open_apps_mb": {
+        "chrome": 1651,
+        "vscode": 608
+      },
+      "held_mb_loaded": 6725.7,
+      "phases": [
+        {
+          "phase": "model loaded",
+          "seconds": 0.0,
+          "swapouts": 0,
+          "min_free_mb": 85.1,
+          "max_held_mb": 6725.7,
+          "max_compressed_mb": 3473.1
+        },
+        {
+          "phase": "training at its peak",
+          "seconds": 61.4,
+          "swapouts": 80356,
+          "min_free_mb": 60.0,
+          "max_held_mb": 6711.5,
+          "max_compressed_mb": 3657.5,
+          "container_ok": true,
+          "oom_killed": false
+        },
+        {
+          "phase": "sandbox at its cap",
+          "seconds": 17.5,
+          "swapouts": 2688,
+          "min_free_mb": 70.4,
+          "max_held_mb": 6750.2,
+          "max_compressed_mb": 3480.1,
+          "container_ok": true,
+          "oom_killed": false
+        }
+      ],
+      "fits": false,
+      "fits_at_cap": false,
+      "measured": "2026-11-09T12:04:43"
+    }
+  ]
+}

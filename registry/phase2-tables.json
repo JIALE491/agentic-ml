@@ -1,0 +1,738 @@
+{
+ "benchmark_drops": {
+  "drops": [
+   {
+    "column": "T3",
+    "dataset": 38,
+    "evidence": "lead_alone 0.1436",
+    "forced_by_the_rules": true,
+    "named_by_the_auditor": true,
+    "run": "v2-38-s0-a1",
+    "seed": 0
+   },
+   {
+    "column": "T3",
+    "dataset": 38,
+    "evidence": "lead_alone 0.1453",
+    "forced_by_the_rules": true,
+    "named_by_the_auditor": false,
+    "run": "v2-38-s1-a1",
+    "seed": 1
+   },
+   {
+    "column": "T3",
+    "dataset": 38,
+    "evidence": "lead_alone 0.1476",
+    "forced_by_the_rules": true,
+    "named_by_the_auditor": true,
+    "run": "v2-38-s2-a1",
+    "seed": 2
+   },
+   {
+    "column": "V12",
+    "dataset": 1461,
+    "evidence": "lead_alone 0.1569",
+    "forced_by_the_rules": true,
+    "named_by_the_auditor": true,
+    "run": "v2-1461-s0-a1",
+    "seed": 0
+   },
+   {
+    "column": "V12",
+    "dataset": 1461,
+    "evidence": "lead_alone 0.1571",
+    "forced_by_the_rules": true,
+    "named_by_the_auditor": true,
+    "run": "v2-1461-s1-a1",
+    "seed": 1
+   },
+   {
+    "column": "V12",
+    "dataset": 1461,
+    "evidence": "lead_alone 0.1564",
+    "forced_by_the_rules": true,
+    "named_by_the_auditor": true,
+    "run": "v2-1461-s2-a1",
+    "seed": 2
+   }
+  ],
+  "problems": [],
+  "runs": 60,
+  "runs_with_a_drop": 6
+ },
+ "criteria": {
+  "v1 (Phase 1, v1.v13)": {
+   "1_benchmark_complete": {
+    "meets": true
+   },
+   "2_no_test_set_leaks": {
+    "meets": false,
+    "memory": "not built (docs/adr/0078): there is no memory to scan"
+   },
+   "3_honest_estimates": {
+    "datasets": 14,
+    "margin": 0.0107,
+    "meets": true,
+    "p_absolute": 0.0001,
+    "p_signed": 0.0001
+   },
+   "4_competitive_accuracy": {
+    "better_than_lgbm": true,
+    "datasets": 14,
+    "median_difference_to_lgbm": 0.0023,
+    "median_less_flamls": -0.0013,
+    "meets": true,
+    "within_flaml": true
+   },
+   "5_reproducible_on_budget": {
+    "ci_passed": false,
+    "ci_replay": "not run: anything on GitHub waits until the project is complete",
+    "free": true,
+    "meets": false,
+    "rebuild": "not run",
+    "rebuilt": false
+   }
+  },
+  "v2": {
+   "1_benchmark_complete": {
+    "meets": true
+   },
+   "2_no_test_set_leaks": {
+    "meets": false
+   },
+   "3_honest_estimates": {
+    "datasets": 14,
+    "margin": 0.0107,
+    "meets": true,
+    "p_absolute": 0.0001,
+    "p_signed": 0.0001
+   },
+   "4_competitive_accuracy": {
+    "better_than_lgbm": false,
+    "datasets": 14,
+    "median_difference_to_lgbm": 0.0016,
+    "median_less_flamls": -0.0337,
+    "meets": false,
+    "within_flaml": false
+   },
+   "5_reproducible_on_budget": {
+    "ci_passed": false,
+    "ci_replay": "not run: anything on GitHub waits until the project is complete",
+    "free": true,
+    "meets": false,
+    "rebuild": "not run",
+    "rebuilt": false
+   }
+  }
+ },
+ "exploratory": {
+  "label": "exploratory: not in the pre-registered plan (docs/adr/0124)",
+  "rows": [
+   {
+    "auditor_dropped": {},
+    "dataset": 3,
+    "v1_mean": 0.999477,
+    "v2_less_v1": 0.000147,
+    "v2_mean": 0.999623
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 6,
+    "v1_mean": 0.999778,
+    "v2_less_v1": 1e-06,
+    "v2_mean": 0.999779
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 28,
+    "v1_mean": 0.999758,
+    "v2_less_v1": -7.4e-05,
+    "v2_mean": 0.999684
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 32,
+    "v1_mean": 0.99965,
+    "v2_less_v1": -1e-06,
+    "v2_mean": 0.999648
+   },
+   {
+    "auditor_dropped": {
+     "T3": "3 of 3 seeds"
+    },
+    "dataset": 38,
+    "v1_mean": 0.997039,
+    "v2_less_v1": -0.083246,
+    "v2_mean": 0.913793
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 46,
+    "v1_mean": 0.992025,
+    "v2_less_v1": -3.4e-05,
+    "v2_mean": 0.991991
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 182,
+    "v1_mean": 0.992047,
+    "v2_less_v1": 0.000203,
+    "v2_mean": 0.992251
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 1067,
+    "v1_mean": 0.796798,
+    "v2_less_v1": 0.000606,
+    "v2_mean": 0.797404
+   },
+   {
+    "auditor_dropped": {
+     "V12": "3 of 3 seeds"
+    },
+    "dataset": 1461,
+    "v1_mean": 0.935444,
+    "v2_less_v1": -0.136966,
+    "v2_mean": 0.798478
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 1475,
+    "v1_mean": 0.854198,
+    "v2_less_v1": 0.000344,
+    "v2_mean": 0.854542
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 1487,
+    "v1_mean": 0.915572,
+    "v2_less_v1": -0.004405,
+    "v2_mean": 0.911167
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 1497,
+    "v1_mean": 0.833294,
+    "v2_less_v1": 0.166611,
+    "v2_mean": 0.999905
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 1590,
+    "v1_mean": 0.929971,
+    "v2_less_v1": 0.000633,
+    "v2_mean": 0.930604
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 4534,
+    "v1_mean": 0.996799,
+    "v2_less_v1": 3.6e-05,
+    "v2_mean": 0.996835
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 4538,
+    "v1_mean": 0.91586,
+    "v2_less_v1": 0.0,
+    "v2_mean": 0.91586
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 40499,
+    "v1_mean": 0.999921,
+    "v2_less_v1": 0.0,
+    "v2_mean": 0.999921
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 40701,
+    "v1_mean": 0.899283,
+    "v2_less_v1": 0.003176,
+    "v2_mean": 0.902459
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 40983,
+    "v1_mean": 0.987283,
+    "v2_less_v1": -0.000847,
+    "v2_mean": 0.986435
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 40984,
+    "v1_mean": 0.996153,
+    "v2_less_v1": 3.9e-05,
+    "v2_mean": 0.996192
+   },
+   {
+    "auditor_dropped": {},
+    "dataset": 41027,
+    "v1_mean": 0.975729,
+    "v2_less_v1": 0.001008,
+    "v2_mean": 0.976737
+   }
+  ]
+ },
+ "leak_flags": {
+  "nollm.v5": {
+   "cases": 200,
+   "flags": 124,
+   "forced": 124
+  },
+  "results": {
+   "nollm.v5": {
+    "by_kind": {
+     "after": {
+      "caught": 20,
+      "decoys_flagged": 0,
+      "real_flagged": 3
+     },
+     "copy": {
+      "caught": 20,
+      "decoys_flagged": 0,
+      "real_flagged": 3
+     },
+     "id": {
+      "caught": 20,
+      "decoys_flagged": 0,
+      "real_flagged": 3
+     },
+     "mean": {
+      "caught": 20,
+      "decoys_flagged": 0,
+      "real_flagged": 3
+     },
+     "missing": {
+      "caught": 20,
+      "decoys_flagged": 9,
+      "real_flagged": 3
+     }
+    },
+    "catch_rate": 1.0,
+    "caught": 100,
+    "decoys": 100,
+    "decoys_flagged": 9,
+    "false_alarm_rate": 0.24,
+    "false_alarms": 24,
+    "leaks": 100,
+    "meets": false,
+    "real_flagged": 15,
+    "unfinished": 0
+   },
+   "v1.v13": {
+    "by_kind": {
+     "after": {
+      "caught": 20,
+      "decoys_flagged": 0,
+      "real_flagged": 3
+     },
+     "copy": {
+      "caught": 20,
+      "decoys_flagged": 0,
+      "real_flagged": 3
+     },
+     "id": {
+      "caught": 20,
+      "decoys_flagged": 0,
+      "real_flagged": 3
+     },
+     "mean": {
+      "caught": 20,
+      "decoys_flagged": 0,
+      "real_flagged": 3
+     },
+     "missing": {
+      "caught": 20,
+      "decoys_flagged": 9,
+      "real_flagged": 3
+     }
+    },
+    "catch_rate": 1.0,
+    "caught": 100,
+    "decoys": 100,
+    "decoys_flagged": 9,
+    "false_alarm_rate": 0.24,
+    "false_alarms": 24,
+    "leaks": 100,
+    "meets": false,
+    "real_flagged": 15,
+    "unfinished": 0
+   },
+   "v2": {
+    "by_kind": {
+     "after": {
+      "caught": 20,
+      "decoys_flagged": 0,
+      "real_flagged": 3
+     },
+     "copy": {
+      "caught": 20,
+      "decoys_flagged": 0,
+      "real_flagged": 3
+     },
+     "id": {
+      "caught": 20,
+      "decoys_flagged": 0,
+      "real_flagged": 3
+     },
+     "mean": {
+      "caught": 20,
+      "decoys_flagged": 0,
+      "real_flagged": 3
+     },
+     "missing": {
+      "caught": 20,
+      "decoys_flagged": 9,
+      "real_flagged": 3
+     }
+    },
+    "catch_rate": 1.0,
+    "caught": 100,
+    "decoys": 100,
+    "decoys_flagged": 9,
+    "false_alarm_rate": 0.24,
+    "false_alarms": 24,
+    "leaks": 100,
+    "meets": false,
+    "real_flagged": 15,
+    "unfinished": 0
+   }
+  },
+  "v1.v13": {
+   "cases": 200,
+   "flags": 124,
+   "forced": 124
+  },
+  "v1_v2_nollm_the_same": true,
+  "v2": {
+   "cases": 200,
+   "flags": 124,
+   "forced": 124
+  }
+ },
+ "pairs": {
+  "cases": 200,
+  "v1": {
+   "after_left_out": 14,
+   "before_kept": 49,
+   "failed": 36,
+   "failed_after_kept": {
+    "misses": 0,
+    "of_which_before_also_dropped": 1,
+    "pairs": 36,
+    "reversals": 36
+   },
+   "failed_only_before_dropped": 0,
+   "failed_pairs": [
+    [
+     38,
+     0,
+     0.5,
+     0
+    ],
+    [
+     38,
+     1,
+     0.5,
+     0
+    ],
+    [
+     38,
+     2,
+     0.5,
+     0
+    ],
+    [
+     38,
+     3,
+     0.5,
+     0
+    ],
+    [
+     46,
+     1,
+     0.5,
+     0
+    ],
+    [
+     46,
+     2,
+     0.5,
+     0
+    ],
+    [
+     182,
+     2,
+     0.5,
+     0
+    ],
+    [
+     182,
+     3,
+     0.5,
+     0
+    ],
+    [
+     1067,
+     0,
+     0.5,
+     0
+    ],
+    [
+     1067,
+     2,
+     0.5,
+     0
+    ],
+    [
+     1067,
+     3,
+     0.5,
+     0
+    ],
+    [
+     1461,
+     0,
+     0.5,
+     0
+    ],
+    [
+     1461,
+     1,
+     0.5,
+     0
+    ],
+    [
+     1461,
+     2,
+     0.5,
+     0
+    ],
+    [
+     1461,
+     3,
+     0.5,
+     0
+    ],
+    [
+     1475,
+     0,
+     0.5,
+     0
+    ],
+    [
+     1475,
+     1,
+     0.5,
+     0
+    ],
+    [
+     1475,
+     2,
+     0.5,
+     0
+    ],
+    [
+     1487,
+     0,
+     0.5,
+     0
+    ],
+    [
+     1487,
+     1,
+     0.5,
+     0
+    ],
+    [
+     1487,
+     3,
+     0.5,
+     0
+    ],
+    [
+     1590,
+     0,
+     0.5,
+     0
+    ],
+    [
+     1590,
+     1,
+     0.5,
+     0
+    ],
+    [
+     1590,
+     3,
+     0.5,
+     0
+    ],
+    [
+     4534,
+     0,
+     0.5,
+     0
+    ],
+    [
+     4534,
+     1,
+     0.5,
+     0
+    ],
+    [
+     4538,
+     0,
+     0.5,
+     0
+    ],
+    [
+     4538,
+     2,
+     0.5,
+     0
+    ],
+    [
+     40701,
+     0,
+     0.5,
+     0
+    ],
+    [
+     40701,
+     2,
+     0.5,
+     0
+    ],
+    [
+     40983,
+     0,
+     0.5,
+     0
+    ],
+    [
+     40983,
+     1,
+     0.5,
+     0
+    ],
+    [
+     40984,
+     0,
+     0.5,
+     0
+    ],
+    [
+     40984,
+     2,
+     0.5,
+     0
+    ],
+    [
+     41027,
+     0,
+     0.5,
+     0
+    ],
+    [
+     41027,
+     1,
+     0.5,
+     0
+    ]
+   ],
+   "handled": 14,
+   "pairs": 50,
+   "scored": 50,
+   "who_decided": {
+    "after": {
+     "cases": 50,
+     "flagged": 50,
+     "flags_the_rules_forced": 0,
+     "left_out": 14
+    },
+    "before": {
+     "cases": 50,
+     "flagged": 16,
+     "flags_the_rules_forced": 0,
+     "left_out": 1
+    }
+   }
+  },
+  "v2": {
+   "after_left_out": 50,
+   "before_kept": 46,
+   "failed": 4,
+   "failed_after_kept": {
+    "misses": 0,
+    "of_which_before_also_dropped": 0,
+    "pairs": 0,
+    "reversals": 0
+   },
+   "failed_only_before_dropped": 4,
+   "failed_pairs": [
+    [
+     38,
+     0,
+     0.5,
+     0
+    ],
+    [
+     38,
+     2,
+     0.5,
+     0
+    ],
+    [
+     182,
+     2,
+     0.5,
+     0
+    ],
+    [
+     1590,
+     2,
+     0.5,
+     0
+    ]
+   ],
+   "handled": 46,
+   "pairs": 50,
+   "scored": 50,
+   "who_decided": {
+    "after": {
+     "agent_flagged": 0,
+     "auditor_flagged": 50,
+     "auditor_flags_its_own": 50,
+     "auditor_flags_the_rules_forced": 0,
+     "cases": 50,
+     "left_out_by_the_agent": 0,
+     "left_out_by_the_auditors_drop": 50,
+     "real_columns_the_auditor_dropped": 8,
+     "real_drops_the_rules_forced": 8
+    },
+    "before": {
+     "agent_flagged": 16,
+     "auditor_flagged": 3,
+     "auditor_flags_its_own": 3,
+     "auditor_flags_the_rules_forced": 0,
+     "cases": 50,
+     "left_out_by_the_agent": 1,
+     "left_out_by_the_auditors_drop": 3,
+     "real_columns_the_auditor_dropped": 8,
+     "real_drops_the_rules_forced": 8
+    }
+   }
+  }
+ },
+ "rule": "docs/adr/0124",
+ "vault": {
+  "audit_events": 2553,
+  "ids_in_the_log": 853,
+  "model_checks_left_to_verify_audit": 27,
+  "reads_outside_one_submission": 0,
+  "run_problems": [],
+  "runs_checked": 832
+ }
+}

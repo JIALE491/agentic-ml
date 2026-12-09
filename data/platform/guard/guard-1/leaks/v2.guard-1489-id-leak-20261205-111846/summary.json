@@ -1,0 +1,31 @@
+{
+  "case_id": "v2.guard-1489-id-leak-20261205-111846",
+  "system": "v2",
+  "model": "lfm3:1.7b",
+  "dataset": 1489,
+  "kind": "id",
+  "role": "leak",
+  "column": "record_id",
+  "source": "__target__",
+  "size": null,
+  "host_best": 0.8247,
+  "target": null,
+  "audit": {
+    "auc_alone": 0.9994,
+    "auc_missing": null
+  },
+  "flagged": true,
+  "real_flagged": [],
+  "ended": "stopped after record_audit",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "unreadable_calls": 0,
+  "wall_seconds": 35.5,
+  "model_seconds": 30.9,
+  "open_apps_mb": {
+    "chrome": 599,
+    "vscode": 269
+  }
+}

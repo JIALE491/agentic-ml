@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="470" viewBox="0 0 720 470" role="img" aria-labelledby="title desc">
+<style>
+svg { --surface: #fcfcfb; --ink: #0b0b0b; --ink-2: #52514e; --muted: #898781;
+      --grid: #e1e0d9; --axis: #c3c2b7; --accent: #2a78d6; --context: #898781; }
+@media (prefers-color-scheme: dark) {
+  svg { --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+        --grid: #2c2c2a; --axis: #383835; --accent: #3987e5; --context: #898781; }
+}
+text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--ink-2); }
+.title { font-size: 15px; font-weight: 600; fill: var(--ink); }
+.small { font-size: 12px; }
+.tick { font-size: 11px; font-variant-numeric: tabular-nums; fill: var(--muted); }
+.grid { stroke: var(--grid); stroke-width: 1; }
+.axis { stroke: var(--axis); stroke-width: 1; }
+.zero { stroke: var(--ink-2); stroke-width: 1; }
+.dot { stroke: var(--surface); stroke-width: 2; }
+.v1 { fill: var(--accent); }
+.context { fill: var(--context); }
+.hit { fill: transparent; }
+</style>
+<title id="title">v1.v14: score against the work spent</title>
+<desc id="desc">One dot per dev run: 24 runs of v1.v14 on 8 datasets, beside LightGBM's defaults and FLAML. The score is the test ROC AUC minus the no-LLM baseline's mean on the same dataset. The numbers are in registry/v1-dev.json.</desc>
+<rect width="720" height="470" fill="var(--surface)"/>
+<text class="title" x="24" y="34">v1.v14: score against the work spent</text>
+<text class="small" x="24" y="56">Each dot is one dev run. Its score is its test ROC AUC minus the no-LLM baseline's mean on the</text>
+<text class="small" x="24" y="73">same dataset; that baseline always scores all 200 configurations, so it is the zero line.</text>
+<circle class="dot v1" cx="29.0" cy="96" r="5"/>
+<text class="small" x="40.0" y="100">v1.v14, 24 runs</text>
+<circle class="dot context" cx="154.0" cy="96" r="5"/>
+<text class="small" x="165.0" y="100">LightGBM&#x27;s defaults and FLAML</text>
+<line class="zero" x1="366.4" y1="96" x2="384.4" y2="96"/>
+<text class="small" x="390.4" y="100">the no-LLM baseline's mean</text>
+<line class="grid" x1="84" y1="392.0" x2="700" y2="392.0"/>
+<text class="tick" x="76" y="396.0" text-anchor="end">−0.06</text>
+<line class="grid" x1="84" y1="346.3" x2="700" y2="346.3"/>
+<text class="tick" x="76" y="350.3" text-anchor="end">−0.04</text>
+<line class="grid" x1="84" y1="300.7" x2="700" y2="300.7"/>
+<text class="tick" x="76" y="304.7" text-anchor="end">−0.02</text>
+<line class="zero" x1="84" y1="255.0" x2="700" y2="255.0"/>
+<text class="tick" x="76" y="259.0" text-anchor="end">0</text>
+<line class="grid" x1="84" y1="209.3" x2="700" y2="209.3"/>
+<text class="tick" x="76" y="213.3" text-anchor="end">+0.02</text>
+<line class="grid" x1="84" y1="163.7" x2="700" y2="163.7"/>
+<text class="tick" x="76" y="167.7" text-anchor="end">+0.04</text>
+<line class="grid" x1="84" y1="118.0" x2="700" y2="118.0"/>
+<text class="tick" x="76" y="122.0" text-anchor="end">+0.06</text>
+<line class="axis" x1="84" y1="392" x2="700" y2="392"/>
+<line class="axis" x1="107.8" y1="392" x2="107.8" y2="397"/>
+<text class="tick" x="107.8" y="411" text-anchor="middle">1</text>
+<line class="axis" x1="181.6" y1="392" x2="181.6" y2="397"/>
+<text class="tick" x="181.6" y="411" text-anchor="middle">2</text>
+<line class="axis" x1="279.2" y1="392" x2="279.2" y2="397"/>
+<text class="tick" x="279.2" y="411" text-anchor="middle">5</text>
+<line class="axis" x1="353.0" y1="392" x2="353.0" y2="397"/>
+<text class="tick" x="353.0" y="411" text-anchor="middle">10</text>
+<line class="axis" x1="426.8" y1="392" x2="426.8" y2="397"/>
+<text class="tick" x="426.8" y="411" text-anchor="middle">20</text>
+<line class="axis" x1="524.4" y1="392" x2="524.4" y2="397"/>
+<text class="tick" x="524.4" y="411" text-anchor="middle">50</text>
+<line class="axis" x1="598.2" y1="392" x2="598.2" y2="397"/>
+<text class="tick" x="598.2" y="411" text-anchor="middle">100</text>
+<line class="axis" x1="672.1" y1="392" x2="672.1" y2="397"/>
+<text class="tick" x="672.1" y="411" text-anchor="middle">200</text>
+<text class="tick" x="107.8" y="426" text-anchor="middle">LightGBM's defaults</text>
+<text class="tick" x="672.1" y="426" text-anchor="middle">FLAML</text>
+<text class="small" x="392.0" y="450" text-anchor="middle">Configurations scored, of a budget of 200 (log scale)</text>
+<text class="small" transform="translate(22 255.0) rotate(-90)" text-anchor="middle">Test ROC AUC, against the no-LLM baseline</text>
+<g><title>FLAML on mfeat-fourier, seed 0: 200 configurations, test ROC AUC 0.9770, -0.0029 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="261.7" r="12"/><circle class="dot context" cx="672.1" cy="261.7" r="4.5"/></g>
+<g><title>FLAML on mfeat-fourier, seed 1: 200 configurations, test ROC AUC 0.9765, -0.0035 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="262.9" r="12"/><circle class="dot context" cx="672.1" cy="262.9" r="4.5"/></g>
+<g><title>FLAML on mfeat-fourier, seed 2: 200 configurations, test ROC AUC 0.9753, -0.0047 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="265.7" r="12"/><circle class="dot context" cx="672.1" cy="265.7" r="4.5"/></g>
+<g><title>FLAML on phoneme, seed 0: 200 configurations, test ROC AUC 0.9589, -0.0089 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="275.3" r="12"/><circle class="dot context" cx="672.1" cy="275.3" r="4.5"/></g>
+<g><title>FLAML on phoneme, seed 1: 200 configurations, test ROC AUC 0.9572, -0.0106 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="279.2" r="12"/><circle class="dot context" cx="672.1" cy="279.2" r="4.5"/></g>
+<g><title>FLAML on phoneme, seed 2: 200 configurations, test ROC AUC 0.9584, -0.0094 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="276.5" r="12"/><circle class="dot context" cx="672.1" cy="276.5" r="4.5"/></g>
+<g><title>FLAML on qsar-biodeg, seed 0: 200 configurations, test ROC AUC 0.9282, +0.0119 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="227.8" r="12"/><circle class="dot context" cx="672.1" cy="227.8" r="4.5"/></g>
+<g><title>FLAML on qsar-biodeg, seed 1: 200 configurations, test ROC AUC 0.9043, -0.0119 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="282.2" r="12"/><circle class="dot context" cx="672.1" cy="282.2" r="4.5"/></g>
+<g><title>FLAML on qsar-biodeg, seed 2: 200 configurations, test ROC AUC 0.9239, +0.0077 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="237.5" r="12"/><circle class="dot context" cx="672.1" cy="237.5" r="4.5"/></g>
+<g><title>FLAML on electricity, seed 0: 200 configurations, test ROC AUC 0.9880, +0.0457 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="150.7" r="12"/><circle class="dot context" cx="672.1" cy="150.7" r="4.5"/></g>
+<g><title>FLAML on electricity, seed 1: 200 configurations, test ROC AUC 0.9884, +0.0460 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="149.9" r="12"/><circle class="dot context" cx="672.1" cy="149.9" r="4.5"/></g>
+<g><title>FLAML on electricity, seed 2: 200 configurations, test ROC AUC 0.9900, +0.0477 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="146.1" r="12"/><circle class="dot context" cx="672.1" cy="146.1" r="4.5"/></g>
+<g><title>FLAML on cmc, seed 0: 200 configurations, test ROC AUC 0.7503, +0.0019 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="250.7" r="12"/><circle class="dot context" cx="672.1" cy="250.7" r="4.5"/></g>
+<g><title>FLAML on cmc, seed 1: 200 configurations, test ROC AUC 0.7502, +0.0018 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="251.0" r="12"/><circle class="dot context" cx="672.1" cy="251.0" r="4.5"/></g>
+<g><title>FLAML on cmc, seed 2: 200 configurations, test ROC AUC 0.7477, -0.0007 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="256.6" r="12"/><circle class="dot context" cx="672.1" cy="256.6" r="4.5"/></g>
+<g><title>FLAML on credit-g, seed 0: 200 configurations, test ROC AUC 0.8130, +0.0314 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="183.3" r="12"/><circle class="dot context" cx="672.1" cy="183.3" r="4.5"/></g>
+<g><title>FLAML on credit-g, seed 1: 200 configurations, test ROC AUC 0.8101, +0.0285 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="189.9" r="12"/><circle class="dot context" cx="672.1" cy="189.9" r="4.5"/></g>
+<g><title>FLAML on credit-g, seed 2: 200 configurations, test ROC AUC 0.7948, +0.0133 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="224.7" r="12"/><circle class="dot context" cx="672.1" cy="224.7" r="4.5"/></g>
+<g><title>FLAML on MiceProtein, seed 0: 200 configurations, test ROC AUC 1.0000, +0.0003 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="254.4" r="12"/><circle class="dot context" cx="672.1" cy="254.4" r="4.5"/></g>
+<g><title>FLAML on MiceProtein, seed 1: 200 configurations, test ROC AUC 1.0000, +0.0003 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="254.4" r="12"/><circle class="dot context" cx="672.1" cy="254.4" r="4.5"/></g>
+<g><title>FLAML on MiceProtein, seed 2: 200 configurations, test ROC AUC 1.0000, +0.0003 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="254.4" r="12"/><circle class="dot context" cx="672.1" cy="254.4" r="4.5"/></g>
+<g><title>FLAML on car, seed 0: 200 configurations, test ROC AUC 0.9997, -0.0002 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="255.5" r="12"/><circle class="dot context" cx="672.1" cy="255.5" r="4.5"/></g>
+<g><title>FLAML on car, seed 1: 200 configurations, test ROC AUC 0.9999, -0.0000 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="255.0" r="12"/><circle class="dot context" cx="672.1" cy="255.0" r="4.5"/></g>
+<g><title>FLAML on car, seed 2: 200 configurations, test ROC AUC 0.9999, +0.0000 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="254.9" r="12"/><circle class="dot context" cx="672.1" cy="254.9" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on mfeat-fourier, seed 0: 1 configurations, test ROC AUC 0.9735, -0.0064 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="269.6" r="12"/><circle class="dot context" cx="107.8" cy="269.6" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on mfeat-fourier, seed 1: 1 configurations, test ROC AUC 0.9735, -0.0064 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="269.6" r="12"/><circle class="dot context" cx="107.8" cy="269.6" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on mfeat-fourier, seed 2: 1 configurations, test ROC AUC 0.9735, -0.0064 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="269.6" r="12"/><circle class="dot context" cx="107.8" cy="269.6" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on phoneme, seed 0: 1 configurations, test ROC AUC 0.9503, -0.0175 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="295.0" r="12"/><circle class="dot context" cx="107.8" cy="295.0" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on phoneme, seed 1: 1 configurations, test ROC AUC 0.9503, -0.0175 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="295.0" r="12"/><circle class="dot context" cx="107.8" cy="295.0" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on phoneme, seed 2: 1 configurations, test ROC AUC 0.9503, -0.0175 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="295.0" r="12"/><circle class="dot context" cx="107.8" cy="295.0" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on qsar-biodeg, seed 0: 1 configurations, test ROC AUC 0.9183, +0.0020 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="250.4" r="12"/><circle class="dot context" cx="107.8" cy="250.4" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on qsar-biodeg, seed 1: 1 configurations, test ROC AUC 0.9183, +0.0020 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="250.4" r="12"/><circle class="dot context" cx="107.8" cy="250.4" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on qsar-biodeg, seed 2: 1 configurations, test ROC AUC 0.9183, +0.0020 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="250.4" r="12"/><circle class="dot context" cx="107.8" cy="250.4" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on electricity, seed 0: 1 configurations, test ROC AUC 0.9532, +0.0109 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="230.2" r="12"/><circle class="dot context" cx="107.8" cy="230.2" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on electricity, seed 1: 1 configurations, test ROC AUC 0.9532, +0.0109 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="230.2" r="12"/><circle class="dot context" cx="107.8" cy="230.2" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on electricity, seed 2: 1 configurations, test ROC AUC 0.9532, +0.0109 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="230.2" r="12"/><circle class="dot context" cx="107.8" cy="230.2" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on cmc, seed 0: 1 configurations, test ROC AUC 0.7103, -0.0381 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="342.0" r="12"/><circle class="dot context" cx="107.8" cy="342.0" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on cmc, seed 1: 1 configurations, test ROC AUC 0.7103, -0.0381 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="342.0" r="12"/><circle class="dot context" cx="107.8" cy="342.0" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on cmc, seed 2: 1 configurations, test ROC AUC 0.7103, -0.0381 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="342.0" r="12"/><circle class="dot context" cx="107.8" cy="342.0" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on credit-g, seed 0: 1 configurations, test ROC AUC 0.7970, +0.0154 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="219.9" r="12"/><circle class="dot context" cx="107.8" cy="219.9" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on credit-g, seed 1: 1 configurations, test ROC AUC 0.7970, +0.0154 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="219.9" r="12"/><circle class="dot context" cx="107.8" cy="219.9" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on credit-g, seed 2: 1 configurations, test ROC AUC 0.7970, +0.0154 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="219.9" r="12"/><circle class="dot context" cx="107.8" cy="219.9" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on MiceProtein, seed 0: 1 configurations, test ROC AUC 0.9999, +0.0002 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="254.5" r="12"/><circle class="dot context" cx="107.8" cy="254.5" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on MiceProtein, seed 1: 1 configurations, test ROC AUC 0.9999, +0.0002 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="254.5" r="12"/><circle class="dot context" cx="107.8" cy="254.5" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on MiceProtein, seed 2: 1 configurations, test ROC AUC 0.9999, +0.0002 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="254.5" r="12"/><circle class="dot context" cx="107.8" cy="254.5" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on car, seed 0: 1 configurations, test ROC AUC 0.9999, -0.0000 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="255.1" r="12"/><circle class="dot context" cx="107.8" cy="255.1" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on car, seed 1: 1 configurations, test ROC AUC 0.9999, -0.0000 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="255.1" r="12"/><circle class="dot context" cx="107.8" cy="255.1" r="4.5"/></g>
+<g><title>LightGBM&#x27;s defaults on car, seed 2: 1 configurations, test ROC AUC 0.9999, -0.0000 against the no-LLM baseline</title><circle class="hit" cx="107.8" cy="255.1" r="12"/><circle class="dot context" cx="107.8" cy="255.1" r="4.5"/></g>
+<g><title>v1.v14 on mfeat-fourier, seed 0: 200 configurations, test ROC AUC 0.9761, -0.0038 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="263.8" r="12"/><circle class="dot v1" cx="672.1" cy="263.8" r="4.5"/></g>
+<g><title>v1.v14 on mfeat-fourier, seed 1: 200 configurations, test ROC AUC 0.9754, -0.0045 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="265.3" r="12"/><circle class="dot v1" cx="672.1" cy="265.3" r="4.5"/></g>
+<g><title>v1.v14 on mfeat-fourier, seed 2: 200 configurations, test ROC AUC 0.9760, -0.0039 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="264.0" r="12"/><circle class="dot v1" cx="672.1" cy="264.0" r="4.5"/></g>
+<g><title>v1.v14 on phoneme, seed 0: 200 configurations, test ROC AUC 0.9602, -0.0076 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="272.5" r="12"/><circle class="dot v1" cx="672.1" cy="272.5" r="4.5"/></g>
+<g><title>v1.v14 on phoneme, seed 1: 200 configurations, test ROC AUC 0.9563, -0.0115 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="281.3" r="12"/><circle class="dot v1" cx="672.1" cy="281.3" r="4.5"/></g>
+<g><title>v1.v14 on phoneme, seed 2: 200 configurations, test ROC AUC 0.9602, -0.0076 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="272.4" r="12"/><circle class="dot v1" cx="672.1" cy="272.4" r="4.5"/></g>
+<g><title>v1.v14 on qsar-biodeg, seed 0: 200 configurations, test ROC AUC 0.9177, +0.0015 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="251.7" r="12"/><circle class="dot v1" cx="672.1" cy="251.7" r="4.5"/></g>
+<g><title>v1.v14 on qsar-biodeg, seed 1: 200 configurations, test ROC AUC 0.9230, +0.0067 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="239.7" r="12"/><circle class="dot v1" cx="672.1" cy="239.7" r="4.5"/></g>
+<g><title>v1.v14 on qsar-biodeg, seed 2: 200 configurations, test ROC AUC 0.9183, +0.0021 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="250.2" r="12"/><circle class="dot v1" cx="672.1" cy="250.2" r="4.5"/></g>
+<g><title>v1.v14 on electricity, seed 0: 200 configurations, test ROC AUC 0.9875, +0.0451 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="152.0" r="12"/><circle class="dot v1" cx="672.1" cy="152.0" r="4.5"/></g>
+<g><title>v1.v14 on electricity, seed 1: 200 configurations, test ROC AUC 0.9884, +0.0460 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="149.9" r="12"/><circle class="dot v1" cx="672.1" cy="149.9" r="4.5"/></g>
+<g><title>v1.v14 on electricity, seed 2: 200 configurations, test ROC AUC 0.9863, +0.0440 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="154.6" r="12"/><circle class="dot v1" cx="672.1" cy="154.6" r="4.5"/></g>
+<g><title>v1.v14 on cmc, seed 0: 200 configurations, test ROC AUC 0.7515, +0.0031 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="247.9" r="12"/><circle class="dot v1" cx="672.1" cy="247.9" r="4.5"/></g>
+<g><title>v1.v14 on cmc, seed 1: 200 configurations, test ROC AUC 0.7542, +0.0058 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="241.8" r="12"/><circle class="dot v1" cx="672.1" cy="241.8" r="4.5"/></g>
+<g><title>v1.v14 on cmc, seed 2: 200 configurations, test ROC AUC 0.7517, +0.0033 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="247.4" r="12"/><circle class="dot v1" cx="672.1" cy="247.4" r="4.5"/></g>
+<g><title>v1.v14 on credit-g, seed 0: 200 configurations, test ROC AUC 0.7929, +0.0114 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="229.1" r="12"/><circle class="dot v1" cx="672.1" cy="229.1" r="4.5"/></g>
+<g><title>v1.v14 on credit-g, seed 1: 200 configurations, test ROC AUC 0.8131, +0.0315 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="183.0" r="12"/><circle class="dot v1" cx="672.1" cy="183.0" r="4.5"/></g>
+<g><title>v1.v14 on credit-g, seed 2: 200 configurations, test ROC AUC 0.8204, +0.0389 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="166.3" r="12"/><circle class="dot v1" cx="672.1" cy="166.3" r="4.5"/></g>
+<g><title>v1.v14 on MiceProtein, seed 0: 200 configurations, test ROC AUC 1.0000, +0.0003 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="254.4" r="12"/><circle class="dot v1" cx="672.1" cy="254.4" r="4.5"/></g>
+<g><title>v1.v14 on MiceProtein, seed 1: 200 configurations, test ROC AUC 1.0000, +0.0003 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="254.4" r="12"/><circle class="dot v1" cx="672.1" cy="254.4" r="4.5"/></g>
+<g><title>v1.v14 on MiceProtein, seed 2: 200 configurations, test ROC AUC 1.0000, +0.0003 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="254.4" r="12"/><circle class="dot v1" cx="672.1" cy="254.4" r="4.5"/></g>
+<g><title>v1.v14 on car, seed 0: 200 configurations, test ROC AUC 0.9999, +0.0000 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="255.0" r="12"/><circle class="dot v1" cx="672.1" cy="255.0" r="4.5"/></g>
+<g><title>v1.v14 on car, seed 1: 200 configurations, test ROC AUC 0.9999, -0.0000 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="255.1" r="12"/><circle class="dot v1" cx="672.1" cy="255.1" r="4.5"/></g>
+<g><title>v1.v14 on car, seed 2: 200 configurations, test ROC AUC 0.9999, +0.0000 against the no-LLM baseline</title><circle class="hit" cx="672.1" cy="254.9" r="12"/><circle class="dot v1" cx="672.1" cy="254.9" r="4.5"/></g>
+</svg>

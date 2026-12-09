@@ -1,0 +1,61 @@
+{
+  "rule": [
+    "docs/adr/0032-picking-the-model.md",
+    "docs/adr/0033-picking-by-test-score.md",
+    "docs/adr/0050-schedule-around-the-clock.md",
+    "docs/adr/0051-what-the-work-budget-retires.md",
+    "docs/adr/0056-the-batch-restarts.md",
+    "docs/adr/0057-reinstating-the-9b-model.md"
+  ],
+  "time_limit_seconds": 2100,
+  "too_slow": [
+    "bonsai-2:9b"
+  ],
+  "ranking": [
+    {
+      "model": "qwen3.5:4b",
+      "finished": 3,
+      "mean_test_roc_auc": 0.878449,
+      "refused_calls": 1,
+      "size_bytes": 3973305013,
+      "mean_check_seconds": 255.0
+    },
+    {
+      "model": "lfm3:1.7b",
+      "finished": 3,
+      "mean_test_roc_auc": 0.877671,
+      "refused_calls": 2,
+      "size_bytes": 1681354921,
+      "mean_check_seconds": 151.5
+    },
+    {
+      "model": "bonsai-2:4b",
+      "finished": 3,
+      "mean_test_roc_auc": 0.876275,
+      "refused_calls": 7,
+      "size_bytes": 1579008522,
+      "mean_check_seconds": 145.2
+    },
+    {
+      "model": "qwen3.5:2b-q4_K_M",
+      "finished": 2,
+      "mean_test_roc_auc": 0.792016,
+      "refused_calls": 6,
+      "size_bytes": 1945781358,
+      "mean_check_seconds": 86.8
+    },
+    {
+      "model": "bonsai-2:2b",
+      "finished": 2,
+      "mean_test_roc_auc": 0.736432,
+      "refused_calls": 9,
+      "size_bytes": 911364234,
+      "mean_check_seconds": 756.9
+    }
+  ],
+  "picked": "qwen3.5:4b",
+  "context": 32768,
+  "model_digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+  "ollama_version": "0.40.15",
+  "too_few_finished": false
+}

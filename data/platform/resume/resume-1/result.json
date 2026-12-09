@@ -1,0 +1,30 @@
+{
+  "rule": "docs/adr/0135",
+  "check": {
+    "system": "v1",
+    "did": 31,
+    "seed": 2,
+    "cutoff_seconds": 43200,
+    "ablation": null
+  },
+  "recorded_run": "v1.v11-31-s2-a1",
+  "stopped_after": 4,
+  "stopped": "v1.v14-31-s2-a1",
+  "resume": {
+    "resumed": "v1.v14-31-s2-a1",
+    "run_id": "v1.v14-31-s2-a2",
+    "status": "scored",
+    "logged": 4,
+    "from_log": 4,
+    "left_log_at": 5,
+    "why": "the log ended"
+  },
+  "score": 0.8204190476190477,
+  "model_calls": 13,
+  "passes": {
+    "every_logged_call_from_the_log": true,
+    "the_logged_calls_unchanged": true,
+    "a_valid_scored_record": true
+  },
+  "passed": true
+}

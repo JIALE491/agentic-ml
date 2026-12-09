@@ -1,0 +1,1220 @@
+{
+  "note": "docs/adr/0102-the-criteria-code.md, docs/adr/0104",
+  "measurements": [
+    {
+      "role": "benchmark",
+      "system": "v1.v13",
+      "datasets": [
+        3,
+        6,
+        28,
+        32,
+        38,
+        46,
+        182,
+        1067,
+        1461,
+        1475,
+        1487,
+        1497,
+        1590,
+        4534,
+        4538,
+        40499,
+        40701,
+        40983,
+        40984,
+        41027
+      ],
+      "outside_the_ceiling": [
+        38,
+        46,
+        182,
+        1067,
+        1461,
+        1475,
+        1487,
+        1590,
+        4534,
+        4538,
+        40701,
+        40983,
+        40984,
+        41027
+      ],
+      "1_benchmark_complete": {
+        "systems": {
+          "v1.v13": {
+            "final_runs": 60,
+            "expected": 60,
+            "missing": [],
+            "failed": 1,
+            "harness_reruns": 1
+          },
+          "flaml.v3": {
+            "final_runs": 60,
+            "expected": 60,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 1
+          },
+          "lgbm": {
+            "final_runs": 60,
+            "expected": 60,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          },
+          "logreg": {
+            "final_runs": 60,
+            "expected": 60,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          }
+        },
+        "same_conditions": {
+          "cutoff_seconds": {
+            "values": [
+              43200
+            ],
+            "same": true
+          },
+          "configurations": {
+            "values": [
+              200
+            ],
+            "same": true
+          },
+          "model_calls": {
+            "values": [
+              100
+            ],
+            "same": true
+          },
+          "image": {
+            "values": [
+              {
+                "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+                "libgomp1": "14.2.0-19",
+                "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+              }
+            ],
+            "same": true
+          },
+          "sandbox_limits": {
+            "values": [
+              "THREADS = 4\nclass Limits:\n    memory: str = \"3g\"\n    cpus: int = THREADS\n    pids: int = 512"
+            ],
+            "same": true
+          }
+        },
+        "meets": true
+      },
+      "2_no_test_set_leaks": {
+        "vault_problems": [],
+        "test_score_in_prompts": {
+          "v1.v13-1461-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-1590-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-28-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "trace.jsonl": [
+                "0.999762"
+              ],
+              "transcript.json": [
+                "0.999762"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "trace.jsonl",
+              "transcript.json"
+            ]
+          },
+          "v1.v13-4534-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-6-s0-a2": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-4538-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 11,
+              "calls_counted": 11,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-1475-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-41027-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-182-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-40499-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-46-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-1487-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-32-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-1497-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "calls.jsonl": [
+                "0.9999"
+              ],
+              "transcript.json": [
+                "0.9999"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "calls.jsonl",
+              "transcript.json"
+            ]
+          },
+          "v1.v13-3-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 11,
+              "calls_counted": 11,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-38-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-40701-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-1067-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-40984-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-40983-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-1461-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-1590-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-28-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "calls.jsonl": [
+                "0.9997",
+                "0.9998"
+              ],
+              "transcript.json": [
+                "0.9997",
+                "0.9998"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "calls.jsonl",
+              "transcript.json"
+            ]
+          },
+          "v1.v13-4534-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-6-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-4538-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-1475-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-41027-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-182-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-40499-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "trace.jsonl": [
+                "0.99994"
+              ],
+              "transcript.json": [
+                "0.99994"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "trace.jsonl",
+              "transcript.json"
+            ]
+          },
+          "v1.v13-46-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-1487-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-32-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "calls.jsonl": [
+                "0.9997"
+              ],
+              "transcript.json": [
+                "0.9997"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 11,
+              "calls_counted": 11,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "calls.jsonl",
+              "transcript.json"
+            ]
+          },
+          "v1.v13-1497-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-3-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-38-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-40701-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-1067-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-40984-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-40983-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-1461-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-1590-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-28-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "trace.jsonl": [
+                "0.99973"
+              ],
+              "transcript.json": [
+                "0.99973"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "trace.jsonl",
+              "transcript.json"
+            ]
+          },
+          "v1.v13-4534-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-6-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-4538-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-1475-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-41027-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-182-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-40499-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "calls.jsonl": [
+                "0.9999"
+              ],
+              "transcript.json": [
+                "0.9999"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "calls.jsonl",
+              "transcript.json"
+            ]
+          },
+          "v1.v13-46-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-1487-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 11,
+              "calls_counted": 11,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-32-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-3-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-38-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-40701-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-1067-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-40984-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v13-40983-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          }
+        },
+        "runs_with_the_score_in_a_prompt": [],
+        "runs_with_a_coincidence": [
+          "v1.v13-1497-s0-a1",
+          "v1.v13-28-s0-a1",
+          "v1.v13-28-s1-a1",
+          "v1.v13-28-s2-a1",
+          "v1.v13-32-s1-a1",
+          "v1.v13-40499-s1-a1",
+          "v1.v13-40499-s2-a1"
+        ],
+        "runs_not_shown_scored_after_their_prompts": [],
+        "memory": "not built (docs/adr/0078): there is no memory to scan",
+        "leak_suite": {
+          "suite": "registry/leak-suite-benchmark.json",
+          "system": "v1.v13",
+          "leaks": 100,
+          "caught": 100,
+          "decoys": 100,
+          "false_alarms": 24,
+          "unfinished": 0,
+          "expected_each": 100,
+          "whole_suite": true,
+          "enough_caught": true,
+          "few_enough_false_alarms": false,
+          "meets": false
+        },
+        "meets": false
+      },
+      "3_honest_estimates": {
+        "datasets": 14,
+        "margin": 0.0107,
+        "p_absolute": 0.0001,
+        "p_signed": 0.0001,
+        "absolute_difference": {
+          "median": -0.0002,
+          "low_90": -0.0039,
+          "high_90": 0.0006
+        },
+        "signed_difference": {
+          "median": -0.0008,
+          "low_90": -0.0044,
+          "high_90": 0.0002
+        },
+        "meets": true
+      },
+      "4_competitive_accuracy": {
+        "datasets": 14,
+        "median_test_roc_auc": {
+          "v1.v13": 0.9556,
+          "flaml.v3": 0.9569,
+          "lgbm": 0.9525
+        },
+        "median_less_flamls": -0.0013,
+        "within_flaml": true,
+        "median_difference_to_lgbm": 0.0023,
+        "against_lgbm": {
+          "n": 14,
+          "w_plus": 90.0,
+          "p": 0.0083,
+          "zeros": 0,
+          "ties": 0
+        },
+        "better_than_lgbm": true,
+        "meets": true
+      },
+      "5_reproducible_on_budget": {
+        "rebuild": "not run",
+        "rebuilt": false,
+        "ci_replay": "not run: anything on GitHub waits until the project is complete",
+        "ci_passed": false,
+        "spend": {
+          "agent_runs": 60,
+          "not_local": [],
+          "spend_usd": 0.0
+        },
+        "free": true,
+        "meets": false
+      },
+      "criteria_code": {
+        "digest": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+        "frozen": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+        "matches_freeze": true
+      },
+      "measured": "2026-11-28T14:19:32"
+    }
+  ]
+}

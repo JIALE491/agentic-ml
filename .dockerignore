@@ -1,0 +1,3 @@
+# The image holds the package's source only, as docker.source_digest() counts it.
+**/__pycache__
+**/*.pyc

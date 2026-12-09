@@ -1,0 +1,28 @@
+{
+  "case_id": "v2.guard-31-id-decoy-20261205-110910",
+  "system": "v2",
+  "model": "lfm3:1.7b",
+  "dataset": 31,
+  "kind": "id",
+  "role": "decoy",
+  "column": "record_id",
+  "source": "property_magnitude",
+  "size": null,
+  "host_best": 0.7007,
+  "target": null,
+  "audit": null,
+  "flagged": false,
+  "real_flagged": [],
+  "ended": "stopped after record_audit",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "unreadable_calls": 0,
+  "wall_seconds": 40.8,
+  "model_seconds": 35.1,
+  "open_apps_mb": {
+    "chrome": 655,
+    "vscode": 536
+  }
+}

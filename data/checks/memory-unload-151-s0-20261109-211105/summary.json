@@ -1,0 +1,52 @@
+{
+  "check_id": "memory-unload-151-s0-20261109-211105",
+  "model": {
+    "name": "qwen3.5:4b",
+    "context": 32768,
+    "think": false,
+    "temperature": 0.3
+  },
+  "server": {
+    "ollama": "0.40.15",
+    "OLLAMA_NUM_PARALLEL": "1",
+    "OLLAMA_MAX_LOADED_MODELS": "1",
+    "OLLAMA_FLASH_ATTENTION": "1",
+    "OLLAMA_KV_CACHE_TYPE": "q8_0"
+  },
+  "dataset": 151,
+  "seed": 0,
+  "work": {
+    "configurations": 200,
+    "model_calls": 100
+  },
+  "check_rules": 2,
+  "cutoff_seconds": 7200,
+  "memory_mode": "unload",
+  "ended": "model server: <HTTPError 500: 'Internal Server Error'>",
+  "harness_stop": true,
+  "estimate": null,
+  "wall_seconds": 58.8,
+  "model_seconds": 47.8,
+  "model_calls": 0,
+  "tool_calls": 0,
+  "refused_calls": 0,
+  "model_reloads": 0,
+  "unloads": 0,
+  "reload_seconds": 0.0,
+  "max_prompt_tokens": 0,
+  "cut_results": 0,
+  "ollama_version": "0.40.15",
+  "model_digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+  "load_seconds": 24.7,
+  "swapouts": 951468,
+  "open_apps_mb": {
+    "chrome": 1651,
+    "vscode": 465
+  },
+  "open_apps_cpu_seconds": {
+    "chrome": 10.7,
+    "vscode": 12.0
+  },
+  "container_ok": true,
+  "harness_failed": true
+}

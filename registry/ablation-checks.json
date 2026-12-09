@@ -1,0 +1,106 @@
+{
+  "note": "docs/adr/0108",
+  "measurements": [
+    {
+      "ablation": "no-feedback",
+      "id": "ablation-1-no-feedback-v1.v12",
+      "system": "v1.v12.no-feedback",
+      "digests": {
+        "v1": "cc44ba0641fabad1e0e9574c6780bc94b8b20739aeb010d273a30961f4db64a8",
+        "systems": "812705a5112cc7728e039b7f3ffd22c0a61d5ca69bdd47c2857be943600eea39",
+        "leak_suite": "2edf4e06d266f1fe85e547253f6cc19d577cc815305fb3783e649490211f645e",
+        "criteria": "1c54aeb7427d71d45969d0f373581047288131ac14365d0290ec145295e3012c",
+        "harness": "9ad2fb5d9d4d5c9ccc055167d7a4d2e4f397d24753a9ec90fcfb5f0991bf9aa7",
+        "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+      },
+      "commit": "034a8068269b7be2185197fdefe54d413396c8c8",
+      "passed": true,
+      "runs": [
+        {
+          "run_id": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-14-s0-a1",
+          "status": "scored",
+          "score": 0.9760933333333334,
+          "v1_score": 0.9760933333333334,
+          "ended": "finished",
+          "refused_calls": 3,
+          "loop_tunes": 1
+        },
+        {
+          "run_id": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-14-s1-a1",
+          "status": "scored",
+          "score": 0.9763644444444445,
+          "v1_score": 0.9754400000000001,
+          "ended": "finished",
+          "refused_calls": 3,
+          "loop_tunes": 1
+        },
+        {
+          "run_id": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-14-s2-a1",
+          "status": "scored",
+          "score": 0.9753022222222221,
+          "v1_score": 0.9759866666666668,
+          "ended": "finished",
+          "refused_calls": 3,
+          "loop_tunes": 1
+        },
+        {
+          "run_id": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-31-s0-a1",
+          "status": "scored",
+          "score": 0.7929142857142857,
+          "v1_score": 0.7929142857142857,
+          "ended": "finished",
+          "refused_calls": 2,
+          "loop_tunes": 0
+        },
+        {
+          "run_id": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-31-s1-a1",
+          "status": "scored",
+          "score": 0.8131047619047618,
+          "v1_score": 0.8131047619047618,
+          "ended": "finished",
+          "refused_calls": 2,
+          "loop_tunes": 0
+        },
+        {
+          "run_id": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-31-s2-a1",
+          "status": "scored",
+          "score": 0.8204190476190477,
+          "v1_score": 0.8204190476190477,
+          "ended": "finished",
+          "refused_calls": 3,
+          "loop_tunes": 1
+        },
+        {
+          "run_id": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-151-s0-a1",
+          "status": "scored",
+          "score": 0.9874626278366504,
+          "v1_score": 0.9874626278366504,
+          "ended": "finished",
+          "refused_calls": 3,
+          "loop_tunes": 1
+        },
+        {
+          "run_id": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-151-s1-a1",
+          "status": "scored",
+          "score": 0.9883543061469058,
+          "v1_score": 0.9883543061469058,
+          "ended": "finished",
+          "refused_calls": 3,
+          "loop_tunes": 1
+        },
+        {
+          "run_id": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-151-s2-a1",
+          "status": "scored",
+          "score": 0.9863129261361236,
+          "v1_score": 0.9863129261361236,
+          "ended": "finished",
+          "refused_calls": 3,
+          "loop_tunes": 0
+        }
+      ],
+      "unfinished_attempts": [],
+      "fixes_shown": {},
+      "measured": "2026-11-21T07:54:07"
+    }
+  ]
+}

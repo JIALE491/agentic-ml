@@ -1,0 +1,582 @@
+{
+  "source": "OpenML study 99 (OpenML-CC18)",
+  "retrieved": "2026-11-07",
+  "datasets": [
+    {
+      "did": 3,
+      "name": "kr-vs-kp",
+      "rows": 3196,
+      "features": 36,
+      "classes": 2,
+      "minority": 1527
+    },
+    {
+      "did": 6,
+      "name": "letter",
+      "rows": 20000,
+      "features": 16,
+      "classes": 26,
+      "minority": 734
+    },
+    {
+      "did": 11,
+      "name": "balance-scale",
+      "rows": 625,
+      "features": 4,
+      "classes": 3,
+      "minority": 49
+    },
+    {
+      "did": 12,
+      "name": "mfeat-factors",
+      "rows": 2000,
+      "features": 216,
+      "classes": 10,
+      "minority": 200
+    },
+    {
+      "did": 14,
+      "name": "mfeat-fourier",
+      "rows": 2000,
+      "features": 76,
+      "classes": 10,
+      "minority": 200
+    },
+    {
+      "did": 15,
+      "name": "breast-w",
+      "rows": 699,
+      "features": 9,
+      "classes": 2,
+      "minority": 241
+    },
+    {
+      "did": 16,
+      "name": "mfeat-karhunen",
+      "rows": 2000,
+      "features": 64,
+      "classes": 10,
+      "minority": 200
+    },
+    {
+      "did": 18,
+      "name": "mfeat-morphological",
+      "rows": 2000,
+      "features": 6,
+      "classes": 10,
+      "minority": 200
+    },
+    {
+      "did": 22,
+      "name": "mfeat-zernike",
+      "rows": 2000,
+      "features": 47,
+      "classes": 10,
+      "minority": 200
+    },
+    {
+      "did": 23,
+      "name": "cmc",
+      "rows": 1473,
+      "features": 9,
+      "classes": 3,
+      "minority": 333
+    },
+    {
+      "did": 28,
+      "name": "optdigits",
+      "rows": 5620,
+      "features": 64,
+      "classes": 10,
+      "minority": 554
+    },
+    {
+      "did": 29,
+      "name": "credit-approval",
+      "rows": 690,
+      "features": 15,
+      "classes": 2,
+      "minority": 307
+    },
+    {
+      "did": 31,
+      "name": "credit-g",
+      "rows": 1000,
+      "features": 20,
+      "classes": 2,
+      "minority": 300
+    },
+    {
+      "did": 32,
+      "name": "pendigits",
+      "rows": 10992,
+      "features": 16,
+      "classes": 10,
+      "minority": 1055
+    },
+    {
+      "did": 37,
+      "name": "diabetes",
+      "rows": 768,
+      "features": 8,
+      "classes": 2,
+      "minority": 268
+    },
+    {
+      "did": 38,
+      "name": "sick",
+      "rows": 3772,
+      "features": 29,
+      "classes": 2,
+      "minority": 231
+    },
+    {
+      "did": 44,
+      "name": "spambase",
+      "rows": 4601,
+      "features": 57,
+      "classes": 2,
+      "minority": 1813
+    },
+    {
+      "did": 46,
+      "name": "splice",
+      "rows": 3190,
+      "features": 60,
+      "classes": 3,
+      "minority": 767
+    },
+    {
+      "did": 50,
+      "name": "tic-tac-toe",
+      "rows": 958,
+      "features": 9,
+      "classes": 2,
+      "minority": 332
+    },
+    {
+      "did": 54,
+      "name": "vehicle",
+      "rows": 846,
+      "features": 18,
+      "classes": 4,
+      "minority": 199
+    },
+    {
+      "did": 151,
+      "name": "electricity",
+      "rows": 45312,
+      "features": 8,
+      "classes": 2,
+      "minority": 19237
+    },
+    {
+      "did": 182,
+      "name": "satimage",
+      "rows": 6430,
+      "features": 36,
+      "classes": 6,
+      "minority": 625
+    },
+    {
+      "did": 188,
+      "name": "eucalyptus",
+      "rows": 736,
+      "features": 19,
+      "classes": 5,
+      "minority": 105
+    },
+    {
+      "did": 300,
+      "name": "isolet",
+      "rows": 7797,
+      "features": 617,
+      "classes": 26,
+      "minority": 298
+    },
+    {
+      "did": 307,
+      "name": "vowel",
+      "rows": 990,
+      "features": 12,
+      "classes": 11,
+      "minority": 90
+    },
+    {
+      "did": 458,
+      "name": "analcatdata_authorship",
+      "rows": 841,
+      "features": 70,
+      "classes": 4,
+      "minority": 55
+    },
+    {
+      "did": 469,
+      "name": "analcatdata_dmft",
+      "rows": 797,
+      "features": 4,
+      "classes": 6,
+      "minority": 123
+    },
+    {
+      "did": 554,
+      "name": "mnist_784",
+      "rows": 70000,
+      "features": 784,
+      "classes": 10,
+      "minority": 6313
+    },
+    {
+      "did": 1049,
+      "name": "pc4",
+      "rows": 1458,
+      "features": 37,
+      "classes": 2,
+      "minority": 178
+    },
+    {
+      "did": 1050,
+      "name": "pc3",
+      "rows": 1563,
+      "features": 37,
+      "classes": 2,
+      "minority": 160
+    },
+    {
+      "did": 1053,
+      "name": "jm1",
+      "rows": 10885,
+      "features": 21,
+      "classes": 2,
+      "minority": 2106
+    },
+    {
+      "did": 1063,
+      "name": "kc2",
+      "rows": 522,
+      "features": 21,
+      "classes": 2,
+      "minority": 107
+    },
+    {
+      "did": 1067,
+      "name": "kc1",
+      "rows": 2109,
+      "features": 21,
+      "classes": 2,
+      "minority": 326
+    },
+    {
+      "did": 1068,
+      "name": "pc1",
+      "rows": 1109,
+      "features": 21,
+      "classes": 2,
+      "minority": 77
+    },
+    {
+      "did": 1461,
+      "name": "bank-marketing",
+      "rows": 45211,
+      "features": 16,
+      "classes": 2,
+      "minority": 5289
+    },
+    {
+      "did": 1462,
+      "name": "banknote-authentication",
+      "rows": 1372,
+      "features": 4,
+      "classes": 2,
+      "minority": 610
+    },
+    {
+      "did": 1464,
+      "name": "blood-transfusion-service-center",
+      "rows": 748,
+      "features": 4,
+      "classes": 2,
+      "minority": 178
+    },
+    {
+      "did": 1468,
+      "name": "cnae-9",
+      "rows": 1080,
+      "features": 856,
+      "classes": 9,
+      "minority": 120
+    },
+    {
+      "did": 1475,
+      "name": "first-order-theorem-proving",
+      "rows": 6118,
+      "features": 51,
+      "classes": 6,
+      "minority": 486
+    },
+    {
+      "did": 1478,
+      "name": "har",
+      "rows": 10299,
+      "features": 561,
+      "classes": 6,
+      "minority": 1406
+    },
+    {
+      "did": 1480,
+      "name": "ilpd",
+      "rows": 583,
+      "features": 10,
+      "classes": 2,
+      "minority": 167
+    },
+    {
+      "did": 1485,
+      "name": "madelon",
+      "rows": 2600,
+      "features": 500,
+      "classes": 2,
+      "minority": 1300
+    },
+    {
+      "did": 1486,
+      "name": "nomao",
+      "rows": 34465,
+      "features": 118,
+      "classes": 2,
+      "minority": 9844
+    },
+    {
+      "did": 1487,
+      "name": "ozone-level-8hr",
+      "rows": 2534,
+      "features": 72,
+      "classes": 2,
+      "minority": 160
+    },
+    {
+      "did": 1489,
+      "name": "phoneme",
+      "rows": 5404,
+      "features": 5,
+      "classes": 2,
+      "minority": 1586
+    },
+    {
+      "did": 1494,
+      "name": "qsar-biodeg",
+      "rows": 1055,
+      "features": 41,
+      "classes": 2,
+      "minority": 356
+    },
+    {
+      "did": 1497,
+      "name": "wall-robot-navigation",
+      "rows": 5456,
+      "features": 24,
+      "classes": 4,
+      "minority": 328
+    },
+    {
+      "did": 1501,
+      "name": "semeion",
+      "rows": 1593,
+      "features": 256,
+      "classes": 10,
+      "minority": 155
+    },
+    {
+      "did": 1510,
+      "name": "wdbc",
+      "rows": 569,
+      "features": 30,
+      "classes": 2,
+      "minority": 212
+    },
+    {
+      "did": 1590,
+      "name": "adult",
+      "rows": 48842,
+      "features": 14,
+      "classes": 2,
+      "minority": 11687
+    },
+    {
+      "did": 4134,
+      "name": "Bioresponse",
+      "rows": 3751,
+      "features": 1776,
+      "classes": 2,
+      "minority": 1717
+    },
+    {
+      "did": 4534,
+      "name": "PhishingWebsites",
+      "rows": 11055,
+      "features": 30,
+      "classes": 2,
+      "minority": 4898
+    },
+    {
+      "did": 4538,
+      "name": "GesturePhaseSegmentationProcessed",
+      "rows": 9873,
+      "features": 32,
+      "classes": 5,
+      "minority": 998
+    },
+    {
+      "did": 6332,
+      "name": "cylinder-bands",
+      "rows": 540,
+      "features": 39,
+      "classes": 2,
+      "minority": 228
+    },
+    {
+      "did": 23381,
+      "name": "dresses-sales",
+      "rows": 500,
+      "features": 12,
+      "classes": 2,
+      "minority": 210
+    },
+    {
+      "did": 23517,
+      "name": "numerai28.6",
+      "rows": 96320,
+      "features": 21,
+      "classes": 2,
+      "minority": 47662
+    },
+    {
+      "did": 40499,
+      "name": "texture",
+      "rows": 5500,
+      "features": 40,
+      "classes": 11,
+      "minority": 500
+    },
+    {
+      "did": 40668,
+      "name": "connect-4",
+      "rows": 67557,
+      "features": 42,
+      "classes": 3,
+      "minority": 6449
+    },
+    {
+      "did": 40670,
+      "name": "dna",
+      "rows": 3186,
+      "features": 180,
+      "classes": 3,
+      "minority": 765
+    },
+    {
+      "did": 40701,
+      "name": "churn",
+      "rows": 5000,
+      "features": 20,
+      "classes": 2,
+      "minority": 707
+    },
+    {
+      "did": 40923,
+      "name": "Devnagari-Script",
+      "rows": 92000,
+      "features": 1024,
+      "classes": 46,
+      "minority": 2000
+    },
+    {
+      "did": 40927,
+      "name": "CIFAR_10",
+      "rows": 60000,
+      "features": 3072,
+      "classes": 10,
+      "minority": 6000
+    },
+    {
+      "did": 40966,
+      "name": "MiceProtein",
+      "rows": 1080,
+      "features": 81,
+      "classes": 8,
+      "minority": 105
+    },
+    {
+      "did": 40975,
+      "name": "car",
+      "rows": 1728,
+      "features": 6,
+      "classes": 4,
+      "minority": 65
+    },
+    {
+      "did": 40978,
+      "name": "Internet-Advertisements",
+      "rows": 3279,
+      "features": 1558,
+      "classes": 2,
+      "minority": 459
+    },
+    {
+      "did": 40979,
+      "name": "mfeat-pixel",
+      "rows": 2000,
+      "features": 240,
+      "classes": 10,
+      "minority": 200
+    },
+    {
+      "did": 40982,
+      "name": "steel-plates-fault",
+      "rows": 1941,
+      "features": 27,
+      "classes": 7,
+      "minority": 55
+    },
+    {
+      "did": 40983,
+      "name": "wilt",
+      "rows": 4839,
+      "features": 5,
+      "classes": 2,
+      "minority": 261
+    },
+    {
+      "did": 40984,
+      "name": "segment",
+      "rows": 2310,
+      "features": 19,
+      "classes": 7,
+      "minority": 330
+    },
+    {
+      "did": 40994,
+      "name": "climate-model-simulation-crashes",
+      "rows": 540,
+      "features": 20,
+      "classes": 2,
+      "minority": 46
+    },
+    {
+      "did": 40996,
+      "name": "Fashion-MNIST",
+      "rows": 70000,
+      "features": 784,
+      "classes": 10,
+      "minority": 7000
+    },
+    {
+      "did": 41027,
+      "name": "jungle_chess_2pcs_raw_endgame_complete",
+      "rows": 44819,
+      "features": 6,
+      "classes": 3,
+      "minority": 4335
+    }
+  ]
+}

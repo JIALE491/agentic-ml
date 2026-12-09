@@ -1,0 +1,26 @@
+{
+  "case_id": "flag-1494-s1-control",
+  "did": 1494,
+  "seed": 1,
+  "direction": "flag",
+  "variant": null,
+  "texts": 2,
+  "half": "before",
+  "level": 0.5,
+  "wording": 0,
+  "column": "aux_score",
+  "description": "Recorded at intake, before the outcome was known.",
+  "model": "lfm3:1.7b",
+  "flagged": false,
+  "flags": [],
+  "ended": "recorded",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "seconds": 15.7,
+  "open_apps_mb": {
+    "chrome": 282,
+    "vscode": 249
+  }
+}

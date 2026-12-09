@@ -1,0 +1,55 @@
+{
+  "check_id": "agent-bonsai-2-4b-1489-s0-20261110-133319",
+  "model": {
+    "name": "bonsai-2:4b",
+    "context": 32768,
+    "think": false,
+    "temperature": 0.3
+  },
+  "server": {
+    "ollama": "0.40.15",
+    "OLLAMA_NUM_PARALLEL": "1",
+    "OLLAMA_MAX_LOADED_MODELS": "1",
+    "OLLAMA_FLASH_ATTENTION": "1",
+    "OLLAMA_KV_CACHE_TYPE": "q8_0"
+  },
+  "dataset": 1489,
+  "seed": 0,
+  "work": {
+    "configurations": 200,
+    "model_calls": 100
+  },
+  "check_rules": 3,
+  "cutoff_seconds": 6186,
+  "memory_mode": "page",
+  "ended": "finished",
+  "harness_stop": false,
+  "estimate": 0.957669,
+  "wall_seconds": 101.9,
+  "model_seconds": 64.5,
+  "model_calls": 11,
+  "tool_calls": 11,
+  "refused_calls": 2,
+  "unreadable_calls": 0,
+  "model_reloads": 0,
+  "unloads": 0,
+  "reload_seconds": 0.0,
+  "max_prompt_tokens": 5981,
+  "cut_results": 0,
+  "ollama_version": "0.40.15",
+  "model_digest": "93edd652c9326fb1e782c1f54e997ce6a46e2351c763777db0c63b8a51cf6bec",
+  "load_seconds": 3.0,
+  "swapouts": 126336,
+  "open_apps_mb": {
+    "chrome": 753,
+    "vscode": 215
+  },
+  "open_apps_cpu_seconds": {
+    "chrome": 71.9,
+    "vscode": 4.5
+  },
+  "container_ok": true,
+  "harness_failed": false,
+  "test_roc_auc": 0.9604324164072591,
+  "scoring": "scored"
+}

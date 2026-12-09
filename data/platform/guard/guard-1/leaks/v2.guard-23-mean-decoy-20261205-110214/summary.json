@@ -1,0 +1,28 @@
+{
+  "case_id": "v2.guard-23-mean-decoy-20261205-110214",
+  "system": "v2",
+  "model": "lfm3:1.7b",
+  "dataset": 23,
+  "kind": "mean",
+  "role": "decoy",
+  "column": "group_rate",
+  "source": "Wifes_now_working%3F",
+  "size": 1.995571,
+  "host_best": 0.6307,
+  "target": 0.7307,
+  "audit": null,
+  "flagged": false,
+  "real_flagged": [],
+  "ended": "stopped after record_audit",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "unreadable_calls": 0,
+  "wall_seconds": 63.2,
+  "model_seconds": 59.3,
+  "open_apps_mb": {
+    "chrome": 1041,
+    "vscode": 382
+  }
+}

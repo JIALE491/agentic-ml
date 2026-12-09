@@ -1,0 +1,63 @@
+[project]
+name = "agentic-ml"
+version = "0.1.0"
+description = "Agents that turn a tabular dataset into a validated model and an honest report, scored on test data they never see."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12,<3.13"
+authors = [{ name = "LIM JIA LE" }]
+# Runtime dependencies are exactly what the sandbox image installs.
+dependencies = [
+    "numpy>=2.1",
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "scikit-learn>=1.5",
+    "lightgbm>=4.5",
+    "xgboost>=2.1",
+    "flaml[automl]>=2.3",
+    "joblib>=1.4",
+]
+
+[project.scripts]
+agentic-ml = "agentic_ml.cli:main"
+
+[dependency-groups]
+# Host-only: downloading data and writing run records. Never installed in the sandbox.
+host = [
+    "fastapi==0.165.0",
+    "langgraph==1.2.24",
+    "openml>=0.15",
+    "pydantic>=2.8",
+    "uvicorn==0.55.0",
+]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.11", "pandas-stubs>=2.2"]
+
+[tool.uv]
+default-groups = ["host", "dev"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agentic_ml"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.12"
+files = ["src"]
+disallow_untyped_defs = true
+warn_unused_ignores = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["docker: needs a running Docker daemon and the sandbox image"]
+addopts = "-m 'not docker'"

@@ -1,0 +1,53 @@
+{
+  "rule": "docs/adr/0132",
+  "system": "v2.guard",
+  "datasets": [
+    14,
+    23,
+    31,
+    151,
+    1489,
+    1494,
+    40966,
+    40975
+  ],
+  "result": {
+    "leaks": 40,
+    "caught": 40,
+    "catch_rate": 1.0,
+    "decoys": 40,
+    "decoys_flagged": 0,
+    "real_flagged": 5,
+    "false_alarms": 5,
+    "false_alarm_rate": 0.125,
+    "unfinished": 0,
+    "meets": false,
+    "by_kind": {
+      "copy": {
+        "caught": 8,
+        "decoys_flagged": 0,
+        "real_flagged": 1
+      },
+      "after": {
+        "caught": 8,
+        "decoys_flagged": 0,
+        "real_flagged": 1
+      },
+      "id": {
+        "caught": 8,
+        "decoys_flagged": 0,
+        "real_flagged": 1
+      },
+      "mean": {
+        "caught": 8,
+        "decoys_flagged": 0,
+        "real_flagged": 1
+      },
+      "missing": {
+        "caught": 8,
+        "decoys_flagged": 0,
+        "real_flagged": 1
+      }
+    }
+  }
+}

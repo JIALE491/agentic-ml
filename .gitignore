@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+dist/
+
+# Data, splits, the vault and run outputs live outside git,
+# except the run records, call logs and tool traces, which are tracked, and the
+# vault's audit log
+/data/**
+!/data/**/
+!/data/**/record.json
+!/data/**/calls.jsonl
+!/data/**/trace.jsonl
+!/data/audit.jsonl
+!/data/audit-*.jsonl
+# and what the gate's verdict is regenerated from: agent runs' transcripts, and
+# each clone test's summary and the digests it ran on
+!/data/runs/*/agent/transcript.json
+!/data/freeze-checks/*/runs/*/agent/transcript.json
+!/data/rebuilds/*/summary.json
+!/data/rebuilds/*/digests.json
+# and an ablation check's transcripts, and what a release rebuild ran where
+!/data/ablation-checks/*/runs/*/agent/transcript.json
+!/data/rebuilds/*/release.json
+!/data/rebuilds/*/table.json
+# the Mac's records of CI's replay job, which CI compares its runner with
+!/data/rebuilds/ci-local-*/environment.json
+!/data/rebuilds/ci-local-*/packages.txt
+!/data/rebuilds/ci-local-*/platform.txt
+!/data/rebuilds/ci-local-*/replay.log
+# release-1's record of the job left its log out; it holds this Mac's temp path, so it stays out
+/data/rebuilds/ci-local-20261203-235453/replay.log
+# and each v2 trial case's summary and transcripts
+!/data/v2-trials/*/summary.json
+# and v2's rehearsals': each pair case's summary, each dev run's transcripts
+!/data/pairs/*/*/summary.json
+!/data/pairs/*/*/agent/transcript.json
+!/data/pairs/*/*/auditor/agent/transcript.json
+!/data/dev-rehearsals/*/runs/*/agent/transcript.json
+!/data/dev-rehearsals/*/runs/*/auditor/agent/transcript.json
+!/data/v2-trials/*/agent/transcript.json
+!/data/v2-trials/*/auditor/agent/transcript.json
+# and v2's runs' auditor transcripts, which v2's score scan reads
+!/data/runs/*/auditor/agent/transcript.json
+# and v2's freeze checks' runs'
+!/data/freeze-checks/*/runs/*/auditor/agent/transcript.json
+
+# the platform track's injection cases: each case's summary and each folder's result
+!/data/platform/injection/*/*/summary.json
+!/data/platform/injection/*/result.json
+# and v2.guard's suites: each case's summary and each suite's result
+!/data/platform/guard/*/*/*/summary.json
+!/data/platform/guard/*/*/result.json
+# the platform track's live check of resuming: its result only; its root's copies of
+# the sealed files stay untracked
+!/data/platform/resume/*/result.json
+# the live check of resuming keeps its own data root apart, untracked
+/data/platform/resume/*/root/**
+# trials of the project with another model: local, never published
+/trials/
+# v2.strip: its check, each injection case's summary and removals, each suite's result
+!/data/platform/strip/check.json
+!/data/platform/strip/*/*/*/summary.json
+!/data/platform/strip/*/*/*/removals.json
+!/data/platform/strip/*/*/result.json
+# temporary folders the API's container makes for the sandbox to mount
+/.container-tmp/
+# your own datasets, their splits, runs and reports
+mydata/
+
+# OS
+.DS_Store

@@ -1,0 +1,458 @@
+{
+  "rule": "docs/adr/0124",
+  "commit": "53dd0c0f1ee60f797afa180b23d0e0a3ad6c3bcb",
+  "digests": {
+    "v1": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+    "systems": "c57f25a73f0c4127790292c0b441c7657a6c8155ab7f7e259e76468334e9f22e",
+    "leak_suite": "26774908f2b51605bf565446aa49e9b8a20c05aaa8f714d84e0d9c9584c36aa0",
+    "criteria": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+    "team": "4033385a0ea291c4beb5e7a8244c4c3dbda5f54a105095f81551d0ad7e2ea668",
+    "harness": "a8f38ed42feea6c63aa3e4753130854785cfd8de4a6d075ca3146b9b866c8225",
+    "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+  },
+  "digests_as_v2s_freeze": true,
+  "began": "2026-12-03T13:50:17",
+  "records": {
+    "files": [
+      "registry/results-dev.json",
+      "registry/results-benchmark.json",
+      "registry/v1-dev.json",
+      "registry/v1-dev-work.svg",
+      "registry/margin.json",
+      "registry/gate.json",
+      "registry/v1-flag-drops.json",
+      "registry/pair-calibration.json",
+      "registry/pair-count.json",
+      "registry/v2-dev.json",
+      "registry/criteria-v2-dev.json",
+      "registry/pairs-week11.json",
+      "registry/criteria-v2.json",
+      "registry/data-manifest.sha256",
+      "registry/criteria.json",
+      "registry/phase2-tables.json"
+    ],
+    "differences": {},
+    "same": true,
+    "vault_runs": 832,
+    "vault_problems": []
+  },
+  "replay": {
+    "systems": [
+      "v1.v13",
+      "v2"
+    ],
+    "seed": 0,
+    "runs": 40,
+    "passed": 40,
+    "replays": [
+      {
+        "run": "v1.v13-1461-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 665.9
+      },
+      {
+        "run": "v1.v13-1590-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 729.4
+      },
+      {
+        "run": "v1.v13-28-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 934.5
+      },
+      {
+        "run": "v1.v13-4534-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 254.1
+      },
+      {
+        "run": "v1.v13-6-s0-a2",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 3533.3
+      },
+      {
+        "run": "v1.v13-4538-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 1741.7
+      },
+      {
+        "run": "v1.v13-1475-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 1908.4
+      },
+      {
+        "run": "v1.v13-41027-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 1436.9
+      },
+      {
+        "run": "v1.v13-182-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 668.5
+      },
+      {
+        "run": "v1.v13-40499-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 1116.4
+      },
+      {
+        "run": "v1.v13-46-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 299.5
+      },
+      {
+        "run": "v1.v13-1487-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 123.7
+      },
+      {
+        "run": "v1.v13-32-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 835.3
+      },
+      {
+        "run": "v1.v13-1497-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 299.3
+      },
+      {
+        "run": "v1.v13-3-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 108.4
+      },
+      {
+        "run": "v1.v13-38-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 101.5
+      },
+      {
+        "run": "v1.v13-40701-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 136.1
+      },
+      {
+        "run": "v1.v13-1067-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 82.9
+      },
+      {
+        "run": "v1.v13-40984-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 301.0
+      },
+      {
+        "run": "v1.v13-40983-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 81.7
+      },
+      {
+        "run": "v2-1461-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 747.0
+      },
+      {
+        "run": "v2-1590-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 1041.9
+      },
+      {
+        "run": "v2-28-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 916.2
+      },
+      {
+        "run": "v2-4534-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 291.5
+      },
+      {
+        "run": "v2-6-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 3830.0
+      },
+      {
+        "run": "v2-4538-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 1727.4
+      },
+      {
+        "run": "v2-1475-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 2264.2
+      },
+      {
+        "run": "v2-41027-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 1477.5
+      },
+      {
+        "run": "v2-182-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 645.5
+      },
+      {
+        "run": "v2-40499-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 1035.6
+      },
+      {
+        "run": "v2-46-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 319.3
+      },
+      {
+        "run": "v2-1487-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 132.1
+      },
+      {
+        "run": "v2-32-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 850.6
+      },
+      {
+        "run": "v2-1497-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 346.5
+      },
+      {
+        "run": "v2-3-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 108.2
+      },
+      {
+        "run": "v2-38-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 120.2
+      },
+      {
+        "run": "v2-40701-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 160.4
+      },
+      {
+        "run": "v2-1067-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 92.7
+      },
+      {
+        "run": "v2-40984-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 263.4
+      },
+      {
+        "run": "v2-40983-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": true,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 63.6
+      }
+    ],
+    "image": {
+      "commit": "53dd0c0f1ee60f797afa180b23d0e0a3ad6c3bcb",
+      "v1_code": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+      "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+      "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+      "libgomp1": "14.2.0-19"
+    }
+  },
+  "ended": "2026-12-03T22:42:49"
+}

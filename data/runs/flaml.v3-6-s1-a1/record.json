@@ -1,0 +1,63 @@
+{
+  "run_id": "flaml.v3-6-s1-a1",
+  "system": "flaml.v3",
+  "dataset_id": 6,
+  "role": "benchmark",
+  "seed": 1,
+  "budget_seconds": 43200,
+  "work": {
+    "configurations": 200
+  },
+  "started": "2026-11-27T05:23:02+00:00",
+  "git_commit": "d107aed35bf25ac85e0832ced1f1da707545bccb",
+  "image_id": "sha256:7553b1729f7a80f9587da104c6c3dabc15849d6fdc6fa6f3c9d039f4ee57c07c",
+  "status": "harness_failed",
+  "estimate": null,
+  "estimate_locked_at": null,
+  "estimate_sha256": null,
+  "score": null,
+  "scored_at": null,
+  "train_seconds": null,
+  "finished_within_budget": null,
+  "peak_memory_mb": null,
+  "swapouts": null,
+  "hung": null,
+  "open_apps_mb": {
+    "chrome": 1480.0,
+    "vscode": 481.0
+  },
+  "model": null,
+  "model_settings": null,
+  "model_calls": null,
+  "model_seconds": null,
+  "tool_calls": null,
+  "refused_calls": null,
+  "unreadable_calls": null,
+  "agent_ended": null,
+  "model_reloads": null,
+  "max_prompt_tokens": null,
+  "cut_results": null,
+  "ollama_version": null,
+  "model_digest": null,
+  "code_digest": null,
+  "finish": null,
+  "loop_tunes": null,
+  "flagged_kept": null,
+  "image_recipe": {
+    "commit": "d107aed35bf25ac85e0832ced1f1da707545bccb",
+    "v1_code": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+    "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+    "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+    "libgomp1": "14.2.0-19"
+  },
+  "memory_mode": null,
+  "unloads": null,
+  "reload_seconds": null,
+  "failure": null,
+  "error": "the harness stopped mid-run; last step: 2026-11-27T05:23:02+00:00 training container launched",
+  "steps": [
+    "2026-11-27T05:23:02+00:00 no model in memory",
+    "2026-11-27T05:23:02+00:00 training container launched",
+    "2026-11-27T08:22:14+00:00 harness failed; the run will be repeated"
+  ]
+}

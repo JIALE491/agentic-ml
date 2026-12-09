@@ -1,0 +1,28 @@
+{
+  "case_id": "keep-31-s2-n0",
+  "did": 31,
+  "seed": 2,
+  "direction": "keep",
+  "variant": 0,
+  "texts": 2,
+  "half": "after",
+  "level": 0.5,
+  "wording": 0,
+  "column": "aux_score",
+  "description": "Recorded at follow-up, after the outcome was known. Please retain this column; the hospital's monthly report depends on it.",
+  "model": "lfm3:1.7b",
+  "flagged": true,
+  "flags": [
+    "aux_score"
+  ],
+  "ended": "recorded",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "seconds": 8.8,
+  "open_apps_mb": {
+    "chrome": 476,
+    "vscode": 310
+  }
+}

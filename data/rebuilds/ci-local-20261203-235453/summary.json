@@ -1,0 +1,75 @@
+{
+  "rule": "docs/adr/0124",
+  "commit": "6c4265b4d989fb5921ee3c85d3fff65dcb246499",
+  "digests": {
+    "v1": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+    "systems": "c57f25a73f0c4127790292c0b441c7657a6c8155ab7f7e259e76468334e9f22e",
+    "leak_suite": "26774908f2b51605bf565446aa49e9b8a20c05aaa8f714d84e0d9c9584c36aa0",
+    "criteria": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+    "team": "4033385a0ea291c4beb5e7a8244c4c3dbda5f54a105095f81551d0ad7e2ea668",
+    "harness": "a8f38ed42feea6c63aa3e4753130854785cfd8de4a6d075ca3146b9b866c8225",
+    "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+  },
+  "digests_as_v2s_freeze": true,
+  "began": "2026-12-03T23:56:14",
+  "records": null,
+  "replay": {
+    "systems": [
+      "v1.v13",
+      "v2"
+    ],
+    "seed": 0,
+    "runs": 4,
+    "passed": 4,
+    "replays": [
+      {
+        "run": "v1.v13-1067-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": false,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 78.2
+      },
+      {
+        "run": "v1.v13-40983-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": false,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 79.6
+      },
+      {
+        "run": "v2-1067-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": false,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 115.7
+      },
+      {
+        "run": "v2-40983-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": false,
+        "replies_by_order": 0,
+        "refused": null,
+        "laptop_seconds": 86.9
+      }
+    ],
+    "image": {
+      "commit": "6c4265b4d989fb5921ee3c85d3fff65dcb246499",
+      "v1_code": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+      "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+      "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+      "libgomp1": "14.2.0-19"
+    }
+  },
+  "ended": "2026-12-04T00:03:24"
+}

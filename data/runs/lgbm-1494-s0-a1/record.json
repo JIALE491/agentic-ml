@@ -1,0 +1,21 @@
+{
+  "run_id": "lgbm-1494-s0-a1",
+  "system": "lgbm",
+  "dataset_id": 1494,
+  "role": "dev",
+  "seed": 0,
+  "budget_seconds": 900,
+  "started": "2026-11-06T18:22:04+00:00",
+  "git_commit": "1dbd82ee55351bb5389611318b4b2e6499bfc4e3",
+  "image_id": "sha256:4081264a4d085a8ecd5e30fbb974da16a7ab16eb14221081d30258ae07ed9a3e",
+  "status": "scored",
+  "estimate": 0.9238427301792083,
+  "estimate_locked_at": "2026-11-06T18:22:06+00:00",
+  "estimate_sha256": "273d3cf7bf966c17afaaca4ce44fb2db4da0be67a98043622c1df556940c45de",
+  "score": 0.9182664526484752,
+  "scored_at": "2026-11-06T18:22:07+00:00",
+  "train_seconds": 2.1,
+  "finished_within_budget": true,
+  "peak_memory_mb": 130.8,
+  "error": null
+}

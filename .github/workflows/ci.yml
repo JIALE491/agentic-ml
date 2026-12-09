@@ -1,0 +1,109 @@
+name: ci
+
+on:
+  push:
+    # A version tag starts the replay job. Push it on its own, after its branch: a tag pushed
+    # in the same `git push` as a new branch started no run for v1.0.0's first push.
+    branches: ['**']
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+# The jobs only read the repository; the artifact upload uses its own runtime token.
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    if: github.event_name != 'workflow_dispatch'
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4 (v4.4.0)
+        with:
+          fetch-depth: 2 # the commit and its parent, for the list of checks its changes need
+      - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e  # v6 (v6.8.0)
+      - name: libgomp1, which LightGBM loads, and zsh, which the scripts' tests run
+        run: sudo apt-get update -q && sudo apt-get install -y -q libgomp1 zsh
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run mypy
+      - run: uv run pytest
+      - name: The checks this commit's changes need (docs/evals.md)
+        # against the parent, or the empty tree for a first commit, which has none
+        run: zsh scripts/which-evals.sh "$(git rev-parse -q --verify HEAD~1 || git hash-object -t tree /dev/null)"
+
+  # CI's replay: wilt and kc1, seed 0, for v1.v13 and v2, judged by
+  # scripts/compare_runs.py under the exact rule. It passes only if all four replay exactly.
+  replay:
+    if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 180
+    env:
+      RUNS: v1.v13-40983-s0-a1 v1.v13-1067-s0-a1 v2-40983-s0-a1 v2-1067-s0-a1
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4 (v4.4.0)
+        with:
+          fetch-depth: 1 # the replay reads old commits' recipes from docker/recorded-commits.json
+      - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e  # v6 (v6.8.0)
+      - name: zsh, which the release scripts use
+        run: sudo apt-get update -q && sudo apt-get install -y -q zsh
+      - run: uv sync --locked
+      - name: The result's folder
+        run: |
+          echo "OUT=$RUNNER_TEMP/ci-replay" >> "$GITHUB_ENV"
+          mkdir -p "$RUNNER_TEMP/ci-replay"
+
+      - name: The runner's environment record
+        env:
+          AGENTIC_ML_IMAGE: docker.io/library/agentic-ml-sandbox:ci
+        run: |
+          uv run agentic-ml build-sandbox
+          uv run python -m agentic_ml.harness.environment snapshot > "$OUT/environment.json"
+          docker run --rm --network none --entrypoint python \
+            "$AGENTIC_ML_IMAGE" -c \
+            "import importlib.metadata as m; print('\n'.join(sorted(f'{d.metadata[\"Name\"]}=={d.version}' for d in m.distributions())))" \
+            > "$OUT/packages.txt"
+          uname -srm > "$OUT/platform.txt"
+          docker version --format '{{.Server.Version}} {{.Server.Arch}}' >> "$OUT/platform.txt"
+
+      - name: Against the Mac's record of the same recipe
+        run: |
+          ref=$(dirname "$(ls -d data/rebuilds/ci-local-*/packages.txt | tail -1)")
+          echo "the Mac's record: $ref"
+          diff "$ref/packages.txt" "$OUT/packages.txt" > "$OUT/packages-diff.txt" \
+            && echo "packages: the same as the Mac's" \
+            || { echo "packages that differ from the Mac's:"; cat "$OUT/packages-diff.txt"; }
+          uv run python -m agentic_ml.harness.environment compare \
+            "$ref/environment.json" "$OUT/environment.json" > "$OUT/environment-diff.txt" \
+            && echo "environment: the same as the Mac's" \
+            || { echo "environment entries that differ from the Mac's:"; cat "$OUT/environment-diff.txt"; }
+
+      - name: The replay, from a fresh clone, on an image built without the cache
+        run: |
+          zsh scripts/release.sh $RUNS 2>&1 | tee "$OUT/replay.log"
+          code=${PIPESTATUS[0]}
+          echo "$code" > "$OUT/exit.txt"
+          exit "$code"
+
+      - name: The result, and the first difference if any
+        if: always()
+        run: |
+          dry=$(ls -d "${TMPDIR:-/tmp}"/release-dry-run-* 2>/dev/null | tail -1)
+          [ -n "$dry" ] && cp -p "$dry"/* "$OUT/"
+          [ -f "$OUT/summary.json" ] && python3 -c "
+          import json, sys
+          s = json.load(open(sys.argv[1]))['replay']
+          print(f\"replays: {s['passed']} of {s['runs']} pass\")
+          for e in s['replays']:
+              if not e['passes']:
+                  print('first difference:', e['run'])
+                  print(e['compare'] or e['refused'])
+                  break
+          " "$OUT/summary.json"
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02  # v4 (v4.6.2)
+        if: always()
+        with:
+          name: ci-replay
+          path: ${{ runner.temp }}/ci-replay

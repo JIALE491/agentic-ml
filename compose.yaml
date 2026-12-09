@@ -1,0 +1,28 @@
+# The API in a container (docs/docker.md). From the checkout's root:
+#
+#   docker compose up --build -d      then http://127.0.0.1:8000/health
+#   docker compose run --rm api doctor
+#
+# The service uses the host's Docker for the sandbox and the host's Ollama for the model, as
+# `agentic-ml serve` does. It answers on 127.0.0.1 only, with no authentication.
+services:
+  api:
+    build:
+      context: .
+      dockerfile: docker/api.Dockerfile
+    image: agentic-ml-api:local
+    # 127.0.0.1 only: the API has no authentication
+    ports:
+      - "127.0.0.1:${AGENTIC_ML_API_PORT:-8000}:8000"
+    # The checkout at its own path: the sandbox's mounts are paths the host's Docker reads.
+    working_dir: ${PWD}
+    volumes:
+      - ${PWD}:${PWD}
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      AGENTIC_ML_API_BIND: 0.0.0.0  # inside the container; the port above is 127.0.0.1's
+      OLLAMA_UPSTREAM: ${OLLAMA_UPSTREAM:-host.docker.internal:11434}
+      AGENTIC_ML_IMAGE: ${AGENTIC_ML_IMAGE:-docker.io/library/agentic-ml-sandbox:dev}
+      TMPDIR: ${PWD}/.container-tmp  # temporary folders the sandbox mounts must be the host's
+    extra_hosts:
+      - "host.docker.internal:host-gateway"  # Linux; Docker Desktop has it already

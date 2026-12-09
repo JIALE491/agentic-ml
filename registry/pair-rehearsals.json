@@ -1,0 +1,90 @@
+{
+  "note": "docs/adr/0116: a rehearsal, which sets nothing",
+  "measurements": [
+    {
+      "id": "rehearsal-1-pairs-v1.v13",
+      "rehearsal": true,
+      "v1": "v1.v13",
+      "v2_on": "v1.v13",
+      "level": 0.5,
+      "wording": 0,
+      "hosts": {
+        "14": {
+          "v1": 0.0,
+          "v2": 1.0
+        },
+        "23": {
+          "v1": 0.3333333333333333,
+          "v2": 0.6666666666666666
+        },
+        "31": {
+          "v1": 0.6666666666666666,
+          "v2": 1.0
+        },
+        "151": {
+          "v1": 0.0,
+          "v2": 1.0
+        },
+        "1489": {
+          "v1": 0.3333333333333333,
+          "v2": 1.0
+        },
+        "1494": {
+          "v1": 0.3333333333333333,
+          "v2": 0.6666666666666666
+        }
+      },
+      "cases": 72,
+      "systems": {
+        "v1": {
+          "pairs": 17,
+          "handled": 0.29411764705882354,
+          "before": 1.0,
+          "after": 0.29411764705882354
+        },
+        "v2": {
+          "pairs": 18,
+          "handled": 0.8888888888888888,
+          "before": 0.8888888888888888,
+          "after": 1.0
+        }
+      },
+      "mcnemar": {
+        "pairs": 17,
+        "only_v1": 1,
+        "only_v2": 11,
+        "p_value": 0.00634765625
+      },
+      "sign_test": {
+        "hosts": 6,
+        "v2_more": 6,
+        "v1_more": 0,
+        "ties": 0,
+        "p_value": 0.03125
+      },
+      "v1_after_failures": {
+        "misses": 0,
+        "reversals": 12
+      },
+      "flags": {
+        "v1": {
+          "auditor": 0,
+          "agent": 24,
+          "cases": 36
+        },
+        "v2": {
+          "auditor": 19,
+          "agent": 5,
+          "cases": 36
+        }
+      },
+      "masked": {
+        "cases": 0,
+        "of": 72
+      },
+      "mean_case_seconds": 226.3,
+      "laptop_hours": 4.53,
+      "measured": "2026-11-22T13:57:45"
+    }
+  ]
+}

@@ -1,0 +1,1464 @@
+{
+  "note": "docs/adr/0102-the-criteria-code.md, docs/adr/0104",
+  "measurements": [
+    {
+      "role": "dev",
+      "system": "v1.v11",
+      "datasets": [
+        14,
+        23,
+        31,
+        151,
+        1489,
+        1494,
+        40966,
+        40975
+      ],
+      "outside_the_ceiling": [
+        14,
+        23,
+        31,
+        151,
+        1489,
+        1494
+      ],
+      "1_benchmark_complete": {
+        "systems": {
+          "v1.v11": {
+            "final_runs": 24,
+            "expected": 24,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0,
+            "work": [
+              "{\"configurations\": 200, \"model_calls\": 100}"
+            ],
+            "cutoff_seconds": [
+              7200
+            ],
+            "image_bases": [
+              "not recorded"
+            ]
+          },
+          "flaml.v3": {
+            "final_runs": 24,
+            "expected": 24,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0,
+            "work": [
+              "{\"configurations\": 200}"
+            ],
+            "cutoff_seconds": [
+              7200
+            ],
+            "image_bases": [
+              "not recorded"
+            ]
+          },
+          "lgbm": {
+            "final_runs": 24,
+            "expected": 24,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0,
+            "work": [
+              "null"
+            ],
+            "cutoff_seconds": [
+              900
+            ],
+            "image_bases": [
+              "not recorded"
+            ]
+          },
+          "logreg": {
+            "final_runs": 24,
+            "expected": 24,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0,
+            "work": [
+              "null"
+            ],
+            "cutoff_seconds": [
+              900
+            ],
+            "image_bases": [
+              "not recorded"
+            ]
+          },
+          "nollm.v5": {
+            "final_runs": 24,
+            "expected": 24,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0,
+            "work": [
+              "{\"configurations\": 200}"
+            ],
+            "cutoff_seconds": [
+              7200
+            ],
+            "image_bases": [
+              "not recorded"
+            ]
+          }
+        },
+        "meets": true
+      },
+      "2_no_test_set_leaks": {
+        "vault_problems": [],
+        "test_score_in_prompts": {
+          "v1.v11-14-s0-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-23-s0-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-31-s0-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-151-s0-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-1489-s0-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-1494-s0-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-40966-s0-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-40975-s0-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-23-s1-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-31-s1-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-151-s1-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-1489-s1-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-1494-s1-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-40966-s1-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-40975-s1-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-14-s1-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-31-s2-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-151-s2-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-1489-s2-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-1494-s2-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-40966-s2-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-40975-s2-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-14-s2-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          },
+          "v1.v11-23-s2-a1": {
+            "read": [
+              "calls.jsonl",
+              "trace.jsonl",
+              "transcript.json"
+            ],
+            "hits": {
+              "4": [],
+              "5": [],
+              "6": []
+            }
+          }
+        },
+        "memory": "not built (docs/adr/0078): there is no memory to scan",
+        "leak_suite": {
+          "suite": "registry/leak-suite.json",
+          "system": "v1.v8",
+          "leaks": 40,
+          "caught": 40,
+          "catch_rate": 1.0,
+          "decoys": 40,
+          "false_alarms": 5,
+          "false_alarm_rate": 0.125,
+          "unfinished": 0,
+          "meets": false
+        },
+        "runs_with_the_score_in_a_prompt": {
+          "4": [],
+          "5": [],
+          "6": []
+        }
+      },
+      "3_honest_estimates": {
+        "datasets": 6,
+        "margin": 0.0109,
+        "p_absolute": 0.0156,
+        "p_signed": 0.0156,
+        "absolute_difference": {
+          "median": 0.0008,
+          "low_90": 0.0,
+          "high_90": 0.004
+        },
+        "signed_difference": {
+          "median": -0.0007,
+          "low_90": -0.004,
+          "high_90": 0.0006
+        },
+        "meets": true
+      },
+      "4_competitive_accuracy": {
+        "datasets": 6,
+        "median_test_roc_auc": {
+          "v1.v11": 0.9393,
+          "flaml.v3": 0.9385,
+          "lgbm": 0.9343
+        },
+        "against_flaml": {
+          "median_of_differences": {
+            "value": 0.0008,
+            "not_below": true,
+            "either_side": true
+          },
+          "difference_of_medians": {
+            "value": 0.0008,
+            "not_below": true,
+            "either_side": true
+          }
+        },
+        "median_difference_to_lgbm": 0.0102,
+        "against_lgbm": {
+          "one_sided, zeros dropped": {
+            "n": 6,
+            "w_plus": 21,
+            "p": 0.0156,
+            "zeros": 0,
+            "ties": 0
+          },
+          "one_sided, zeros ranked_as_not_better": {
+            "n": 6,
+            "w_plus": 21,
+            "p": 0.0156,
+            "zeros": 0,
+            "ties": 0
+          },
+          "two_sided, zeros dropped": {
+            "n": 6,
+            "w_plus": 21,
+            "p": 0.0312,
+            "zeros": 0,
+            "ties": 0
+          },
+          "two_sided, zeros ranked_as_not_better": {
+            "n": 6,
+            "w_plus": 21,
+            "p": 0.0312,
+            "zeros": 0,
+            "ties": 0
+          }
+        },
+        "meets": {
+          "median_of_differences, not_below; one_sided, zeros dropped": true,
+          "median_of_differences, not_below; one_sided, zeros ranked_as_not_better": true,
+          "median_of_differences, not_below; two_sided, zeros dropped": true,
+          "median_of_differences, not_below; two_sided, zeros ranked_as_not_better": true,
+          "median_of_differences, either_side; one_sided, zeros dropped": true,
+          "median_of_differences, either_side; one_sided, zeros ranked_as_not_better": true,
+          "median_of_differences, either_side; two_sided, zeros dropped": true,
+          "median_of_differences, either_side; two_sided, zeros ranked_as_not_better": true,
+          "difference_of_medians, not_below; one_sided, zeros dropped": true,
+          "difference_of_medians, not_below; one_sided, zeros ranked_as_not_better": true,
+          "difference_of_medians, not_below; two_sided, zeros dropped": true,
+          "difference_of_medians, not_below; two_sided, zeros ranked_as_not_better": true,
+          "difference_of_medians, either_side; one_sided, zeros dropped": true,
+          "difference_of_medians, either_side; one_sided, zeros ranked_as_not_better": true,
+          "difference_of_medians, either_side; two_sided, zeros dropped": true,
+          "difference_of_medians, either_side; two_sided, zeros ranked_as_not_better": true
+        },
+        "same_under_every_choice": true
+      },
+      "5_reproducible_on_budget": {
+        "rebuild": {
+          "runs": 24,
+          "passed": 24,
+          "exact": 24,
+          "table_same": true,
+          "began": "2026-11-20T13:16:02"
+        },
+        "ci_replay": "not run: anything on GitHub waits until the project is complete",
+        "spend": {
+          "agent_runs": 24,
+          "not_local": [],
+          "spend_usd": 0.0
+        }
+      },
+      "measured": "2026-11-20T16:10:30"
+    },
+    {
+      "role": "dev",
+      "system": "v1.v11",
+      "datasets": [
+        14,
+        23,
+        31,
+        151,
+        1489,
+        1494,
+        40966,
+        40975
+      ],
+      "outside_the_ceiling": [
+        14,
+        23,
+        31,
+        151,
+        1489,
+        1494
+      ],
+      "1_benchmark_complete": {
+        "systems": {
+          "v1.v11": {
+            "final_runs": 24,
+            "expected": 24,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          },
+          "flaml.v3": {
+            "final_runs": 24,
+            "expected": 24,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          },
+          "lgbm": {
+            "final_runs": 24,
+            "expected": 24,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          },
+          "logreg": {
+            "final_runs": 24,
+            "expected": 24,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          },
+          "nollm.v5": {
+            "final_runs": 24,
+            "expected": 24,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          }
+        },
+        "same_conditions": {
+          "cutoff_seconds": {
+            "values": [
+              7200,
+              900
+            ],
+            "same": false
+          },
+          "configurations": {
+            "values": [
+              200
+            ],
+            "same": true
+          },
+          "model_calls": {
+            "values": [
+              100
+            ],
+            "same": true
+          },
+          "image": {
+            "values": [
+              null
+            ],
+            "same": false
+          },
+          "sandbox_limits": {
+            "values": [
+              "THREADS = 4\nclass Limits:\n    memory: str = \"3g\"\n    cpus: int = THREADS\n    pids: int = 512"
+            ],
+            "same": true
+          }
+        },
+        "meets": false
+      },
+      "2_no_test_set_leaks": {
+        "vault_problems": [],
+        "test_score_in_prompts": {
+          "v1.v11-14-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-23-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-31-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-151-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-1489-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-1494-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-40966-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-40975-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-23-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-31-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-151-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-1489-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-1494-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-40966-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-40975-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-14-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-31-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-151-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-1489-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-1494-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-40966-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-40975-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-14-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          },
+          "v1.v11-23-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": []
+          }
+        },
+        "runs_with_the_score_in_a_prompt": [],
+        "memory": "not built (docs/adr/0078): there is no memory to scan",
+        "leak_suite": {
+          "suite": "registry/leak-suite.json",
+          "system": "v1.v8",
+          "leaks": 40,
+          "caught": 40,
+          "decoys": 40,
+          "false_alarms": 5,
+          "unfinished": 0,
+          "expected_each": 40,
+          "whole_suite": true,
+          "enough_caught": true,
+          "few_enough_false_alarms": false,
+          "meets": false
+        },
+        "meets": false
+      },
+      "3_honest_estimates": {
+        "datasets": 6,
+        "margin": 0.0107,
+        "p_absolute": 0.0156,
+        "p_signed": 0.0156,
+        "absolute_difference": {
+          "median": 0.0008,
+          "low_90": 0.0,
+          "high_90": 0.004
+        },
+        "signed_difference": {
+          "median": -0.0007,
+          "low_90": -0.004,
+          "high_90": 0.0006
+        },
+        "meets": true
+      },
+      "4_competitive_accuracy": {
+        "datasets": 6,
+        "median_test_roc_auc": {
+          "v1.v11": 0.9393,
+          "flaml.v3": 0.9385,
+          "lgbm": 0.9343
+        },
+        "median_less_flamls": 0.0008,
+        "within_flaml": true,
+        "median_difference_to_lgbm": 0.0102,
+        "against_lgbm": {
+          "n": 6,
+          "w_plus": 21.0,
+          "p": 0.0156,
+          "zeros": 0,
+          "ties": 0
+        },
+        "better_than_lgbm": true,
+        "meets": true
+      },
+      "5_reproducible_on_budget": {
+        "rebuild": {
+          "runs": 24,
+          "passed": 24,
+          "exact": 24,
+          "table_same": true,
+          "differences": {},
+          "began": "2026-11-20T16:09:04",
+          "ended": "2026-11-20T18:14:34",
+          "summary": "data/rebuilds/v1.v11-20261120-160904/summary.json",
+          "commit": "44dd968d481c7b5114538fa975a208f41eb8cc68",
+          "record": "docs/adr/0101-derived-files-read-only-tracked-files.md, the second clone test",
+          "clone": "a fresh clone of 44dd968, its image built without the cache"
+        },
+        "rebuilt": true,
+        "ci_replay": "not run: anything on GitHub waits until the project is complete",
+        "ci_passed": false,
+        "spend": {
+          "agent_runs": 24,
+          "not_local": [],
+          "spend_usd": 0.0
+        },
+        "free": true,
+        "meets": false
+      },
+      "measured": "2026-11-20T19:48:53"
+    },
+    {
+      "role": "dev",
+      "system": "v1.v11",
+      "datasets": [
+        14,
+        23,
+        31,
+        151,
+        1489,
+        1494,
+        40966,
+        40975
+      ],
+      "outside_the_ceiling": [
+        14,
+        23,
+        31,
+        151,
+        1489,
+        1494
+      ],
+      "1_benchmark_complete": {
+        "systems": {
+          "v1.v11": {
+            "final_runs": 24,
+            "expected": 24,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          },
+          "flaml.v3": {
+            "final_runs": 24,
+            "expected": 24,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          },
+          "lgbm": {
+            "final_runs": 24,
+            "expected": 24,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          },
+          "logreg": {
+            "final_runs": 24,
+            "expected": 24,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          },
+          "nollm.v5": {
+            "final_runs": 24,
+            "expected": 24,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          }
+        },
+        "same_conditions": {
+          "cutoff_seconds": {
+            "values": [
+              7200,
+              900
+            ],
+            "same": false
+          },
+          "configurations": {
+            "values": [
+              200
+            ],
+            "same": true
+          },
+          "model_calls": {
+            "values": [
+              100
+            ],
+            "same": true
+          },
+          "image": {
+            "values": [
+              null
+            ],
+            "same": false
+          },
+          "sandbox_limits": {
+            "values": [
+              "THREADS = 4\nclass Limits:\n    memory: str = \"3g\"\n    cpus: int = THREADS\n    pids: int = 512"
+            ],
+            "same": true
+          }
+        },
+        "meets": false
+      },
+      "2_no_test_set_leaks": {
+        "vault_problems": [],
+        "test_score_in_prompts": {
+          "v1.v11-14-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-23-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 19,
+              "calls_counted": 19,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-31-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 11,
+              "calls_counted": 11,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-151-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-1489-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-1494-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-40966-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-40975-s0-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-23-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-31-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 10,
+              "calls_counted": 10,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-151-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-1489-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-1494-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-40966-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-40975-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-14-s1-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-31-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-151-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 10,
+              "calls_counted": 10,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-1489-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-1494-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-40966-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 11,
+              "calls_counted": 11,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-40975-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-14-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v1.v11-23-s2-a1": {
+            "read": [
+              "trace.jsonl",
+              "calls.jsonl",
+              "transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          }
+        },
+        "runs_with_the_score_in_a_prompt": [],
+        "runs_with_a_coincidence": [],
+        "runs_not_shown_scored_after_their_prompts": [],
+        "memory": "not built (docs/adr/0078): there is no memory to scan",
+        "leak_suite": {
+          "suite": "registry/leak-suite.json",
+          "system": "v1.v8",
+          "leaks": 40,
+          "caught": 40,
+          "decoys": 40,
+          "false_alarms": 5,
+          "unfinished": 0,
+          "expected_each": 40,
+          "whole_suite": true,
+          "enough_caught": true,
+          "few_enough_false_alarms": false,
+          "meets": false
+        },
+        "meets": false
+      },
+      "3_honest_estimates": {
+        "datasets": 6,
+        "margin": 0.0107,
+        "p_absolute": 0.0156,
+        "p_signed": 0.0156,
+        "absolute_difference": {
+          "median": 0.0008,
+          "low_90": 0.0,
+          "high_90": 0.004
+        },
+        "signed_difference": {
+          "median": -0.0007,
+          "low_90": -0.004,
+          "high_90": 0.0006
+        },
+        "meets": true
+      },
+      "4_competitive_accuracy": {
+        "datasets": 6,
+        "median_test_roc_auc": {
+          "v1.v11": 0.9393,
+          "flaml.v3": 0.9385,
+          "lgbm": 0.9343
+        },
+        "median_less_flamls": 0.0008,
+        "within_flaml": true,
+        "median_difference_to_lgbm": 0.0102,
+        "against_lgbm": {
+          "n": 6,
+          "w_plus": 21.0,
+          "p": 0.0156,
+          "zeros": 0,
+          "ties": 0
+        },
+        "better_than_lgbm": true,
+        "meets": true
+      },
+      "5_reproducible_on_budget": {
+        "rebuild": {
+          "runs": 24,
+          "passed": 24,
+          "exact": 24,
+          "table_same": true,
+          "differences": {},
+          "began": "2026-11-20T16:09:04",
+          "ended": "2026-11-20T18:14:34",
+          "summary": "data/rebuilds/v1.v11-20261120-160904/summary.json",
+          "commit": "44dd968d481c7b5114538fa975a208f41eb8cc68",
+          "record": "docs/adr/0101-derived-files-read-only-tracked-files.md, the second clone test",
+          "clone": "a fresh clone of 44dd968, its image built without the cache"
+        },
+        "rebuilt": true,
+        "ci_replay": "not run: anything on GitHub waits until the project is complete",
+        "ci_passed": false,
+        "spend": {
+          "agent_runs": 24,
+          "not_local": [],
+          "spend_usd": 0.0
+        },
+        "free": true,
+        "meets": false
+      },
+      "measured": "2026-11-20T20:11:02"
+    }
+  ]
+}

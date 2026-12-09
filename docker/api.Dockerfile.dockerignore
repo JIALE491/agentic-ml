@@ -1,0 +1,7 @@
+# The API's build context (BuildKit reads this file for docker/api.Dockerfile only, so the
+# sandbox's build is unchanged): the three files it copies and its entrypoint, not data/.
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!docker/api-entrypoint.sh

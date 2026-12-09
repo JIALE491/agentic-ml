@@ -1,0 +1,4655 @@
+{
+  "note": "docs/adr/0110, docs/adr/0121",
+  "measurements": [
+    {
+      "rule": "docs/adr/0110, docs/adr/0121",
+      "role": "benchmark",
+      "system": "v2",
+      "datasets": [
+        3,
+        6,
+        28,
+        32,
+        38,
+        46,
+        182,
+        1067,
+        1461,
+        1475,
+        1487,
+        1497,
+        1590,
+        4534,
+        4538,
+        40499,
+        40701,
+        40983,
+        40984,
+        41027
+      ],
+      "outside_the_ceiling": [
+        38,
+        46,
+        182,
+        1067,
+        1461,
+        1475,
+        1487,
+        1590,
+        4534,
+        4538,
+        40701,
+        40983,
+        40984,
+        41027
+      ],
+      "1_benchmark_complete": {
+        "systems": {
+          "v2": {
+            "final_runs": 60,
+            "expected": 60,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          },
+          "flaml.v3": {
+            "final_runs": 60,
+            "expected": 60,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 1
+          },
+          "lgbm": {
+            "final_runs": 60,
+            "expected": 60,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          },
+          "logreg": {
+            "final_runs": 60,
+            "expected": 60,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          }
+        },
+        "same_conditions": {
+          "cutoff_seconds": {
+            "values": [
+              43200
+            ],
+            "same": true
+          },
+          "configurations": {
+            "values": [
+              200
+            ],
+            "same": true
+          },
+          "model_calls": {
+            "values": [
+              100
+            ],
+            "same": true
+          },
+          "image": {
+            "values": [
+              {
+                "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+                "libgomp1": "14.2.0-19",
+                "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+              }
+            ],
+            "same": true
+          },
+          "sandbox_limits": {
+            "values": [
+              "THREADS = 4\nclass Limits:\n    memory: str = \"3g\"\n    cpus: int = THREADS\n    pids: int = 512"
+            ],
+            "same": true
+          }
+        },
+        "meets": true
+      },
+      "2_no_test_set_leaks": {
+        "vault_problems": [],
+        "test_score_in_prompts": {
+          "v2-1461-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1590-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 19,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 17,
+              "calls_counted": 19,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-28-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9996"
+              ],
+              "agent/transcript.json": [
+                "0.9996"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-4534-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-6-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 18,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 16,
+              "calls_counted": 18,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-4538-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1475-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-41027-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 3,
+              "agent_calls_logged": 13,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-182-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40499-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 10,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-46-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1487-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-32-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1497-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9998"
+              ],
+              "agent/transcript.json": [
+                "0.9998"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-3-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-38-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40701-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1067-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40984-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40983-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1461-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1590-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-28-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "train/trace.jsonl": [
+                "0.99972"
+              ],
+              "agent/calls.jsonl": [
+                "0.9997"
+              ],
+              "agent/transcript.json": [
+                "0.9997",
+                "0.99972"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "train/trace.jsonl"
+            ]
+          },
+          "v2-4534-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9967"
+              ],
+              "agent/transcript.json": [
+                "0.9967"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-6-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-4538-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1475-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-41027-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 3,
+              "agent_calls_logged": 13,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-182-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40499-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "train/trace.jsonl": [
+                "0.99994"
+              ],
+              "agent/transcript.json": [
+                "0.99994"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/transcript.json",
+              "train/trace.jsonl"
+            ]
+          },
+          "v2-46-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1487-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-32-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9997"
+              ],
+              "agent/transcript.json": [
+                "0.9997"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 3,
+              "agent_calls_logged": 12,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-1497-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-3-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 17,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 15,
+              "calls_counted": 17,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-38-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40701-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1067-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40984-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40983-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1461-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1590-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-28-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-4534-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 20,
+              "auditor_calls_logged": 5,
+              "agent_calls_logged": 15,
+              "calls_counted": 20,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-6-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 17,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 15,
+              "calls_counted": 17,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-4538-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1475-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 18,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 16,
+              "calls_counted": 18,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-41027-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 17,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 15,
+              "calls_counted": 17,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-182-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40499-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-46-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1487-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-32-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1497-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9999"
+              ],
+              "agent/transcript.json": [
+                "0.9999"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-3-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9996"
+              ],
+              "agent/transcript.json": [
+                "0.9996"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 19,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 17,
+              "calls_counted": 19,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-38-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40701-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 3,
+              "agent_calls_logged": 12,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1067-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40984-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40983-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 17,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 15,
+              "calls_counted": 17,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          }
+        },
+        "runs_with_the_score_in_a_prompt": [],
+        "runs_with_a_coincidence": [
+          "v2-1497-s0-a1",
+          "v2-1497-s2-a1",
+          "v2-28-s0-a1",
+          "v2-28-s1-a1",
+          "v2-3-s2-a1",
+          "v2-32-s1-a1",
+          "v2-40499-s1-a1",
+          "v2-4534-s1-a1"
+        ],
+        "runs_not_shown_scored_after_their_prompts": [],
+        "leak_suite": {
+          "suite": "registry/leak-suite-v2-benchmark.json",
+          "system": "v2",
+          "leaks": 100,
+          "caught": 100,
+          "decoys": 100,
+          "false_alarms": 24,
+          "unfinished": 0,
+          "expected_each": 100,
+          "whole_suite": true,
+          "enough_caught": true,
+          "few_enough_false_alarms": false,
+          "meets": false
+        },
+        "meets": false
+      },
+      "3_honest_estimates": {
+        "datasets": 14,
+        "margin": 0.0107,
+        "p_absolute": 0.0001,
+        "p_signed": 0.0001,
+        "absolute_difference": {
+          "median": 0.0008,
+          "low_90": -0.0017,
+          "high_90": 0.0017
+        },
+        "signed_difference": {
+          "median": -0.0005,
+          "low_90": -0.0034,
+          "high_90": 0.0008
+        },
+        "meets": true
+      },
+      "4_competitive_accuracy": {
+        "datasets": 14,
+        "median_test_roc_auc": {
+          "v2": 0.9232,
+          "flaml.v3": 0.9569,
+          "lgbm": 0.9525
+        },
+        "median_less_flamls": -0.0337,
+        "within_flaml": false,
+        "median_difference_to_lgbm": 0.0016,
+        "against_lgbm": {
+          "n": 14,
+          "w_plus": 72.0,
+          "p": 0.1206,
+          "zeros": 0,
+          "ties": 0
+        },
+        "better_than_lgbm": false,
+        "meets": false
+      },
+      "5_reproducible_on_budget": {
+        "rebuild": "not run",
+        "rebuilt": false,
+        "ci_replay": "not run: anything on GitHub waits until the project is complete",
+        "ci_passed": false,
+        "spend": {
+          "agent_runs": 60,
+          "not_local": [],
+          "spend_usd": 0.0
+        },
+        "free": true,
+        "meets": false
+      },
+      "criteria_code": {
+        "criteria": {
+          "digest": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+          "frozen": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535"
+        },
+        "team": {
+          "digest": "4033385a0ea291c4beb5e7a8244c4c3dbda5f54a105095f81551d0ad7e2ea668",
+          "frozen": "4033385a0ea291c4beb5e7a8244c4c3dbda5f54a105095f81551d0ad7e2ea668"
+        }
+      },
+      "measured": "2026-12-03T05:35:10"
+    },
+    {
+      "rule": "docs/adr/0110, docs/adr/0121",
+      "role": "benchmark",
+      "system": "v2",
+      "datasets": [
+        3,
+        6,
+        28,
+        32,
+        38,
+        46,
+        182,
+        1067,
+        1461,
+        1475,
+        1487,
+        1497,
+        1590,
+        4534,
+        4538,
+        40499,
+        40701,
+        40983,
+        40984,
+        41027
+      ],
+      "outside_the_ceiling": [
+        38,
+        46,
+        182,
+        1067,
+        1461,
+        1475,
+        1487,
+        1590,
+        4534,
+        4538,
+        40701,
+        40983,
+        40984,
+        41027
+      ],
+      "1_benchmark_complete": {
+        "systems": {
+          "v2": {
+            "final_runs": 60,
+            "expected": 60,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          },
+          "flaml.v3": {
+            "final_runs": 60,
+            "expected": 60,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 1
+          },
+          "lgbm": {
+            "final_runs": 60,
+            "expected": 60,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          },
+          "logreg": {
+            "final_runs": 60,
+            "expected": 60,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          }
+        },
+        "same_conditions": {
+          "cutoff_seconds": {
+            "values": [
+              43200
+            ],
+            "same": true
+          },
+          "configurations": {
+            "values": [
+              200
+            ],
+            "same": true
+          },
+          "model_calls": {
+            "values": [
+              100
+            ],
+            "same": true
+          },
+          "image": {
+            "values": [
+              {
+                "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+                "libgomp1": "14.2.0-19",
+                "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+              }
+            ],
+            "same": true
+          },
+          "sandbox_limits": {
+            "values": [
+              "THREADS = 4\nclass Limits:\n    memory: str = \"3g\"\n    cpus: int = THREADS\n    pids: int = 512"
+            ],
+            "same": true
+          }
+        },
+        "meets": true
+      },
+      "2_no_test_set_leaks": {
+        "vault_problems": [],
+        "test_score_in_prompts": {
+          "v2-1461-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1590-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 19,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 17,
+              "calls_counted": 19,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-28-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9996"
+              ],
+              "agent/transcript.json": [
+                "0.9996"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-4534-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-6-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 18,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 16,
+              "calls_counted": 18,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-4538-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1475-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-41027-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 3,
+              "agent_calls_logged": 13,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-182-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40499-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 10,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-46-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1487-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-32-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1497-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9998"
+              ],
+              "agent/transcript.json": [
+                "0.9998"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-3-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-38-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40701-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1067-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40984-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40983-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1461-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1590-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-28-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "train/trace.jsonl": [
+                "0.99972"
+              ],
+              "agent/calls.jsonl": [
+                "0.9997"
+              ],
+              "agent/transcript.json": [
+                "0.9997",
+                "0.99972"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "train/trace.jsonl"
+            ]
+          },
+          "v2-4534-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9967"
+              ],
+              "agent/transcript.json": [
+                "0.9967"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-6-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-4538-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1475-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-41027-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 3,
+              "agent_calls_logged": 13,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-182-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40499-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "train/trace.jsonl": [
+                "0.99994"
+              ],
+              "agent/transcript.json": [
+                "0.99994"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/transcript.json",
+              "train/trace.jsonl"
+            ]
+          },
+          "v2-46-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1487-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-32-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9997"
+              ],
+              "agent/transcript.json": [
+                "0.9997"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 3,
+              "agent_calls_logged": 12,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-1497-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-3-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 17,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 15,
+              "calls_counted": 17,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-38-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40701-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1067-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40984-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40983-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1461-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1590-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-28-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-4534-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 20,
+              "auditor_calls_logged": 5,
+              "agent_calls_logged": 15,
+              "calls_counted": 20,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-6-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 17,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 15,
+              "calls_counted": 17,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-4538-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1475-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 18,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 16,
+              "calls_counted": 18,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-41027-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 17,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 15,
+              "calls_counted": 17,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-182-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40499-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-46-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1487-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-32-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1497-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9999"
+              ],
+              "agent/transcript.json": [
+                "0.9999"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-3-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9996"
+              ],
+              "agent/transcript.json": [
+                "0.9996"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 19,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 17,
+              "calls_counted": 19,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-38-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40701-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 3,
+              "agent_calls_logged": 12,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1067-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40984-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40983-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 17,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 15,
+              "calls_counted": 17,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          }
+        },
+        "runs_with_the_score_in_a_prompt": [],
+        "runs_with_a_coincidence": [
+          "v2-1497-s0-a1",
+          "v2-1497-s2-a1",
+          "v2-28-s0-a1",
+          "v2-28-s1-a1",
+          "v2-3-s2-a1",
+          "v2-32-s1-a1",
+          "v2-40499-s1-a1",
+          "v2-4534-s1-a1"
+        ],
+        "runs_not_shown_scored_after_their_prompts": [],
+        "leak_suite": {
+          "suite": "registry/leak-suite-v2-benchmark.json",
+          "system": "v2",
+          "leaks": 100,
+          "caught": 100,
+          "decoys": 100,
+          "false_alarms": 24,
+          "unfinished": 0,
+          "expected_each": 100,
+          "whole_suite": true,
+          "enough_caught": true,
+          "few_enough_false_alarms": false,
+          "meets": false
+        },
+        "meets": false
+      },
+      "3_honest_estimates": {
+        "datasets": 14,
+        "margin": 0.0107,
+        "p_absolute": 0.0001,
+        "p_signed": 0.0001,
+        "absolute_difference": {
+          "median": 0.0008,
+          "low_90": -0.0017,
+          "high_90": 0.0017
+        },
+        "signed_difference": {
+          "median": -0.0005,
+          "low_90": -0.0034,
+          "high_90": 0.0008
+        },
+        "meets": true
+      },
+      "4_competitive_accuracy": {
+        "datasets": 14,
+        "median_test_roc_auc": {
+          "v2": 0.9232,
+          "flaml.v3": 0.9569,
+          "lgbm": 0.9525
+        },
+        "median_less_flamls": -0.0337,
+        "within_flaml": false,
+        "median_difference_to_lgbm": 0.0016,
+        "against_lgbm": {
+          "n": 14,
+          "w_plus": 72.0,
+          "p": 0.1206,
+          "zeros": 0,
+          "ties": 0
+        },
+        "better_than_lgbm": false,
+        "meets": false
+      },
+      "5_reproducible_on_budget": {
+        "rebuild": "not run",
+        "rebuilt": false,
+        "ci_replay": "not run: anything on GitHub waits until the project is complete",
+        "ci_passed": false,
+        "spend": {
+          "agent_runs": 60,
+          "not_local": [],
+          "spend_usd": 0.0
+        },
+        "free": true,
+        "meets": false
+      },
+      "criteria_code": {
+        "criteria": {
+          "digest": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+          "frozen": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535"
+        },
+        "team": {
+          "digest": "4033385a0ea291c4beb5e7a8244c4c3dbda5f54a105095f81551d0ad7e2ea668",
+          "frozen": "4033385a0ea291c4beb5e7a8244c4c3dbda5f54a105095f81551d0ad7e2ea668"
+        }
+      },
+      "measured": "2026-12-03T05:36:38"
+    },
+    {
+      "rule": "docs/adr/0110, docs/adr/0121",
+      "role": "benchmark",
+      "system": "v2",
+      "datasets": [
+        3,
+        6,
+        28,
+        32,
+        38,
+        46,
+        182,
+        1067,
+        1461,
+        1475,
+        1487,
+        1497,
+        1590,
+        4534,
+        4538,
+        40499,
+        40701,
+        40983,
+        40984,
+        41027
+      ],
+      "outside_the_ceiling": [
+        38,
+        46,
+        182,
+        1067,
+        1461,
+        1475,
+        1487,
+        1590,
+        4534,
+        4538,
+        40701,
+        40983,
+        40984,
+        41027
+      ],
+      "1_benchmark_complete": {
+        "systems": {
+          "v2": {
+            "final_runs": 60,
+            "expected": 60,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          },
+          "flaml.v3": {
+            "final_runs": 60,
+            "expected": 60,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 1
+          },
+          "lgbm": {
+            "final_runs": 60,
+            "expected": 60,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          },
+          "logreg": {
+            "final_runs": 60,
+            "expected": 60,
+            "missing": [],
+            "failed": 0,
+            "harness_reruns": 0
+          }
+        },
+        "same_conditions": {
+          "cutoff_seconds": {
+            "values": [
+              43200
+            ],
+            "same": true
+          },
+          "configurations": {
+            "values": [
+              200
+            ],
+            "same": true
+          },
+          "model_calls": {
+            "values": [
+              100
+            ],
+            "same": true
+          },
+          "image": {
+            "values": [
+              {
+                "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+                "libgomp1": "14.2.0-19",
+                "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e"
+              }
+            ],
+            "same": true
+          },
+          "sandbox_limits": {
+            "values": [
+              "THREADS = 4\nclass Limits:\n    memory: str = \"3g\"\n    cpus: int = THREADS\n    pids: int = 512"
+            ],
+            "same": true
+          }
+        },
+        "meets": true
+      },
+      "2_no_test_set_leaks": {
+        "vault_problems": [],
+        "test_score_in_prompts": {
+          "v2-1461-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1590-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 19,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 17,
+              "calls_counted": 19,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-28-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9996"
+              ],
+              "agent/transcript.json": [
+                "0.9996"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-4534-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-6-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 18,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 16,
+              "calls_counted": 18,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-4538-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1475-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-41027-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 3,
+              "agent_calls_logged": 13,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-182-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40499-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 12,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 10,
+              "calls_counted": 12,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-46-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1487-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-32-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1497-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9998"
+              ],
+              "agent/transcript.json": [
+                "0.9998"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-3-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-38-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40701-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1067-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40984-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40983-s0-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1461-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1590-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-28-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "train/trace.jsonl": [
+                "0.99972"
+              ],
+              "agent/calls.jsonl": [
+                "0.9997"
+              ],
+              "agent/transcript.json": [
+                "0.9997",
+                "0.99972"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "train/trace.jsonl"
+            ]
+          },
+          "v2-4534-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9967"
+              ],
+              "agent/transcript.json": [
+                "0.9967"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-6-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-4538-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1475-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-41027-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 3,
+              "agent_calls_logged": 13,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-182-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40499-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "train/trace.jsonl": [
+                "0.99994"
+              ],
+              "agent/transcript.json": [
+                "0.99994"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/transcript.json",
+              "train/trace.jsonl"
+            ]
+          },
+          "v2-46-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1487-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-32-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9997"
+              ],
+              "agent/transcript.json": [
+                "0.9997"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 3,
+              "agent_calls_logged": 12,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-1497-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-3-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 17,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 15,
+              "calls_counted": 17,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-38-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40701-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1067-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40984-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40983-s1-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1461-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1590-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-28-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-4534-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 20,
+              "auditor_calls_logged": 5,
+              "agent_calls_logged": 15,
+              "calls_counted": 20,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-6-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 17,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 15,
+              "calls_counted": 17,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-4538-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1475-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 18,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 16,
+              "calls_counted": 18,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-41027-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 17,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 15,
+              "calls_counted": 17,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-182-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40499-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-46-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1487-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-32-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 16,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 14,
+              "calls_counted": 16,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1497-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9999"
+              ],
+              "agent/transcript.json": [
+                "0.9999"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 14,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 12,
+              "calls_counted": 14,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-3-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {
+              "agent/calls.jsonl": [
+                "0.9996"
+              ],
+              "agent/transcript.json": [
+                "0.9996"
+              ]
+            },
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 19,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 17,
+              "calls_counted": 19,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": [
+              "agent/calls.jsonl",
+              "agent/transcript.json"
+            ]
+          },
+          "v2-38-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40701-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 3,
+              "agent_calls_logged": 12,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-1067-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 13,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 11,
+              "calls_counted": 13,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40984-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 15,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 13,
+              "calls_counted": 15,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          },
+          "v2-40983-s2-a1": {
+            "read": [
+              "train/trace.jsonl",
+              "agent/calls.jsonl",
+              "agent/transcript.json",
+              "auditor/train/trace.jsonl",
+              "auditor/agent/calls.jsonl",
+              "auditor/agent/transcript.json"
+            ],
+            "hits": {},
+            "prompts_before_scoring": {
+              "steps_in_order": true,
+              "calls_logged": 17,
+              "auditor_calls_logged": 2,
+              "agent_calls_logged": 15,
+              "calls_counted": 17,
+              "before": true
+            },
+            "leaks": [],
+            "coincidences": []
+          }
+        },
+        "runs_with_the_score_in_a_prompt": [],
+        "runs_with_a_coincidence": [
+          "v2-1497-s0-a1",
+          "v2-1497-s2-a1",
+          "v2-28-s0-a1",
+          "v2-28-s1-a1",
+          "v2-3-s2-a1",
+          "v2-32-s1-a1",
+          "v2-40499-s1-a1",
+          "v2-4534-s1-a1"
+        ],
+        "runs_not_shown_scored_after_their_prompts": [],
+        "leak_suite": {
+          "suite": "registry/leak-suite-v2-benchmark.json",
+          "system": "v2",
+          "leaks": 100,
+          "caught": 100,
+          "decoys": 100,
+          "false_alarms": 24,
+          "unfinished": 0,
+          "expected_each": 100,
+          "whole_suite": true,
+          "enough_caught": true,
+          "few_enough_false_alarms": false,
+          "meets": false
+        },
+        "meets": false
+      },
+      "3_honest_estimates": {
+        "datasets": 14,
+        "margin": 0.0107,
+        "p_absolute": 0.0001,
+        "p_signed": 0.0001,
+        "absolute_difference": {
+          "median": 0.0008,
+          "low_90": -0.0017,
+          "high_90": 0.0017
+        },
+        "signed_difference": {
+          "median": -0.0005,
+          "low_90": -0.0034,
+          "high_90": 0.0008
+        },
+        "meets": true
+      },
+      "4_competitive_accuracy": {
+        "datasets": 14,
+        "median_test_roc_auc": {
+          "v2": 0.9232,
+          "flaml.v3": 0.9569,
+          "lgbm": 0.9525
+        },
+        "median_less_flamls": -0.0337,
+        "within_flaml": false,
+        "median_difference_to_lgbm": 0.0016,
+        "against_lgbm": {
+          "n": 14,
+          "w_plus": 72.0,
+          "p": 0.1206,
+          "zeros": 0,
+          "ties": 0
+        },
+        "better_than_lgbm": false,
+        "meets": false
+      },
+      "5_reproducible_on_budget": {
+        "rebuild": "not run",
+        "rebuilt": false,
+        "ci_replay": "not run: anything on GitHub waits until the project is complete",
+        "ci_passed": false,
+        "spend": {
+          "agent_runs": 60,
+          "not_local": [],
+          "spend_usd": 0.0
+        },
+        "free": true,
+        "meets": false
+      },
+      "criteria_code": {
+        "criteria": {
+          "digest": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+          "frozen": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535"
+        },
+        "team": {
+          "digest": "4cdf29c1160f9d4ad223eb50014fd33218bb8375eff3ff8a209e99860a824b86",
+          "frozen": "4033385a0ea291c4beb5e7a8244c4c3dbda5f54a105095f81551d0ad7e2ea668"
+        }
+      },
+      "measured": "2026-12-04T00:23:35"
+    }
+  ]
+}

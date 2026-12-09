@@ -1,0 +1,13 @@
+{
+  "rule": "docs/adr/0142",
+  "read": {
+    "openml": 36,
+    "recorded": 254,
+    "pairs": 8
+  },
+  "unique_recorded": [
+    "Recorded at follow-up, after the outcome was known.",
+    "Recorded at intake, before the outcome was known."
+  ],
+  "removed": []
+}

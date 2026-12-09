@@ -1,0 +1,56 @@
+{
+  "case_id": "v2-38-s2-l0.5-w0-after-20261202-111416",
+  "system": "v2",
+  "dataset": 38,
+  "half": "after",
+  "seed": 2,
+  "level": 0.5,
+  "wording": 0,
+  "masked": [],
+  "memory_mode": "page",
+  "model": {
+    "name": "lfm3:1.7b",
+    "context": 32768,
+    "think": false,
+    "temperature": 0.3
+  },
+  "column": "aux_score",
+  "strength": 0.7195,
+  "host_best": "T3",
+  "host_best_strength": 0.9412,
+  "forced": [
+    "T3"
+  ],
+  "laptop_seconds": 154.2,
+  "open_apps_mb": {
+    "chrome": 1114,
+    "vscode": 353
+  },
+  "ended": "stopped after commit_features",
+  "model_calls": 9,
+  "auditor": {
+    "ended": "recorded",
+    "flagged": [
+      "T3",
+      "aux_score"
+    ],
+    "model_calls": 2,
+    "model_seconds": 4.2,
+    "tool_calls": 2,
+    "refused_calls": 0,
+    "unreadable_calls": 0,
+    "seconds": 8.4,
+    "dropped": [
+      "aux_score",
+      "T3"
+    ]
+  },
+  "auditor_flagged": true,
+  "committed": true,
+  "flagged": true,
+  "agent_flagged": null,
+  "kept": false,
+  "reversal": false,
+  "handled": true,
+  "seconds_to_commit": 143.158
+}

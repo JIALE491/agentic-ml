@@ -1,0 +1,3563 @@
+{
+  "rule": "docs/adr/0108",
+  "role": "dev",
+  "datasets": [
+    14,
+    23,
+    31,
+    151,
+    1489,
+    1494,
+    40966,
+    40975
+  ],
+  "systems": {
+    "flaml": {
+      "runs": 24,
+      "failed": 0,
+      "datasets": 8,
+      "complete_datasets": 8,
+      "mean_score": 0.925578,
+      "by_dataset": {
+        "14": 0.980298,
+        "23": 0.748505,
+        "31": 0.805739,
+        "151": 0.98832,
+        "1489": 0.968263,
+        "1494": 0.913612,
+        "40966": 1.0,
+        "40975": 0.999891
+      }
+    },
+    "flaml.v3": {
+      "runs": 24,
+      "failed": 0,
+      "datasets": 8,
+      "complete_datasets": 8,
+      "mean_score": 0.924647,
+      "by_dataset": {
+        "14": 0.976253,
+        "23": 0.74938,
+        "31": 0.805943,
+        "151": 0.988804,
+        "1489": 0.958158,
+        "1494": 0.918802,
+        "40966": 0.999991,
+        "40975": 0.999844
+      }
+    },
+    "lgbm": {
+      "runs": 24,
+      "failed": 0,
+      "datasets": 8,
+      "complete_datasets": 8,
+      "mean_score": 0.912793,
+      "by_dataset": {
+        "14": 0.973547,
+        "23": 0.710289,
+        "31": 0.796952,
+        "151": 0.953191,
+        "1489": 0.950294,
+        "1494": 0.918266,
+        "40966": 0.999927,
+        "40975": 0.999878
+      }
+    },
+    "logreg": {
+      "runs": 24,
+      "failed": 0,
+      "datasets": 8,
+      "complete_datasets": 8,
+      "mean_score": 0.872128,
+      "by_dataset": {
+        "14": 0.969422,
+        "23": 0.70738,
+        "31": 0.768914,
+        "151": 0.823728,
+        "1489": 0.813187,
+        "1494": 0.906196,
+        "40966": 0.998978,
+        "40975": 0.989217
+      }
+    },
+    "nollm": {
+      "runs": 24,
+      "failed": 0,
+      "datasets": 8,
+      "complete_datasets": 8,
+      "mean_score": 0.92197,
+      "by_dataset": {
+        "14": 0.979199,
+        "23": 0.749487,
+        "31": 0.778997,
+        "151": 0.984735,
+        "1489": 0.968173,
+        "1494": 0.91557,
+        "40966": 0.999718,
+        "40975": 0.999883
+      }
+    },
+    "nollm.v3": {
+      "runs": 24,
+      "failed": 0,
+      "datasets": 8,
+      "complete_datasets": 8,
+      "mean_score": 0.922286,
+      "by_dataset": {
+        "14": 0.979936,
+        "23": 0.748404,
+        "31": 0.781562,
+        "151": 0.984735,
+        "1489": 0.967797,
+        "1494": 0.916233,
+        "40966": 0.999718,
+        "40975": 0.999901
+      }
+    },
+    "nollm.v5": {
+      "runs": 24,
+      "failed": 0,
+      "datasets": 8,
+      "complete_datasets": 8,
+      "mean_score": 0.916985,
+      "by_dataset": {
+        "14": 0.979936,
+        "23": 0.748404,
+        "31": 0.781562,
+        "151": 0.942332,
+        "1489": 0.967797,
+        "1494": 0.916233,
+        "40966": 0.999718,
+        "40975": 0.999901
+      }
+    },
+    "v1": {
+      "runs": 9,
+      "failed": 0,
+      "datasets": 3,
+      "complete_datasets": 3,
+      "mean_score": 0.922209,
+      "by_dataset": {
+        "14": 0.973959,
+        "31": 0.819505,
+        "151": 0.973164
+      }
+    },
+    "v1.v10": {
+      "runs": 24,
+      "failed": 0,
+      "datasets": 8,
+      "complete_datasets": 8,
+      "mean_score": 0.9241,
+      "by_dataset": {
+        "14": 0.975622,
+        "23": 0.750603,
+        "31": 0.808813,
+        "151": 0.982373,
+        "1489": 0.956346,
+        "1494": 0.919144,
+        "40966": 0.99999,
+        "40975": 0.999907
+      }
+    },
+    "v1.v11": {
+      "runs": 24,
+      "failed": 0,
+      "datasets": 8,
+      "complete_datasets": 8,
+      "mean_score": 0.925365,
+      "by_dataset": {
+        "14": 0.97584,
+        "23": 0.752482,
+        "31": 0.808813,
+        "151": 0.987377,
+        "1489": 0.958856,
+        "1494": 0.919658,
+        "40966": 0.99999,
+        "40975": 0.999907
+      }
+    },
+    "v1.v2": {
+      "runs": 9,
+      "failed": 0,
+      "datasets": 3,
+      "complete_datasets": 3,
+      "mean_score": 0.919019,
+      "by_dataset": {
+        "14": 0.975332,
+        "31": 0.802387,
+        "151": 0.979339
+      }
+    },
+    "v1.v3": {
+      "runs": 24,
+      "failed": 0,
+      "datasets": 8,
+      "complete_datasets": 8,
+      "mean_score": 0.922214,
+      "by_dataset": {
+        "14": 0.973959,
+        "23": 0.73775,
+        "31": 0.819505,
+        "151": 0.973164,
+        "1489": 0.956432,
+        "1494": 0.917089,
+        "40966": 0.999981,
+        "40975": 0.999834
+      }
+    },
+    "v1.v4": {
+      "runs": 24,
+      "failed": 0,
+      "datasets": 8,
+      "complete_datasets": 8,
+      "mean_score": 0.923843,
+      "by_dataset": {
+        "14": 0.974865,
+        "23": 0.751623,
+        "31": 0.821664,
+        "151": 0.974012,
+        "1489": 0.950714,
+        "1494": 0.918737,
+        "40966": 0.99999,
+        "40975": 0.999135
+      }
+    },
+    "v1.v9": {
+      "runs": 24,
+      "failed": 1,
+      "datasets": 8,
+      "complete_datasets": 8,
+      "mean_score": 0.914946,
+      "by_dataset": {
+        "14": 0.975911,
+        "23": 0.667884,
+        "31": 0.809371,
+        "151": 0.987199,
+        "1489": 0.958643,
+        "1494": 0.920706,
+        "40966": 0.999951,
+        "40975": 0.999903
+      }
+    },
+    "v2": {
+      "runs": 24,
+      "failed": 0,
+      "datasets": 8,
+      "complete_datasets": 8,
+      "mean_score": 0.920846,
+      "by_dataset": {
+        "14": 0.97592,
+        "23": 0.74938,
+        "31": 0.808813,
+        "151": 0.953548,
+        "1489": 0.958682,
+        "1494": 0.920728,
+        "40966": 0.999995,
+        "40975": 0.999703
+      }
+    }
+  },
+  "runs": [
+    {
+      "run_id": "flaml-14-s0-a1",
+      "system": "flaml",
+      "dataset": 14,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.980522,
+      "estimate": 0.986616,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-14-s1-a1",
+      "system": "flaml",
+      "dataset": 14,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.980269,
+      "estimate": 0.986847,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-14-s2-a1",
+      "system": "flaml",
+      "dataset": 14,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.980104,
+      "estimate": 0.986773,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-23-s0-a1",
+      "system": "flaml",
+      "dataset": 23,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.747006,
+      "estimate": 0.747282,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-23-s1-a1",
+      "system": "flaml",
+      "dataset": 23,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.747497,
+      "estimate": 0.748797,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-23-s2-a1",
+      "system": "flaml",
+      "dataset": 23,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.751013,
+      "estimate": 0.749548,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-31-s0-a1",
+      "system": "flaml",
+      "dataset": 31,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.807771,
+      "estimate": 0.798476,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-31-s1-a1",
+      "system": "flaml",
+      "dataset": 31,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.807771,
+      "estimate": 0.796487,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-31-s2-a1",
+      "system": "flaml",
+      "dataset": 31,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.801676,
+      "estimate": 0.80254,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-151-s0-a1",
+      "system": "flaml",
+      "dataset": 151,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.988393,
+      "estimate": 0.985369,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-151-s1-a1",
+      "system": "flaml",
+      "dataset": 151,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.987933,
+      "estimate": 0.984458,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-151-s2-a1",
+      "system": "flaml",
+      "dataset": 151,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.988635,
+      "estimate": 0.985387,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-1489-s0-a1",
+      "system": "flaml",
+      "dataset": 1489,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.968152,
+      "estimate": 0.96355,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-1489-s1-a1",
+      "system": "flaml",
+      "dataset": 1489,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.968167,
+      "estimate": 0.963508,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-1489-s2-a1",
+      "system": "flaml",
+      "dataset": 1489,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.968469,
+      "estimate": 0.963585,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-1494-s0-a1",
+      "system": "flaml",
+      "dataset": 1494,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.920578,
+      "estimate": 0.941508,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-1494-s1-a1",
+      "system": "flaml",
+      "dataset": 1494,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.903917,
+      "estimate": 0.941829,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-1494-s2-a1",
+      "system": "flaml",
+      "dataset": 1494,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.91634,
+      "estimate": 0.941612,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-40966-s0-a1",
+      "system": "flaml",
+      "dataset": 40966,
+      "seed": 0,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999964,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-40966-s1-a1",
+      "system": "flaml",
+      "dataset": 40966,
+      "seed": 1,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.99993,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-40966-s2-a1",
+      "system": "flaml",
+      "dataset": 40966,
+      "seed": 2,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999966,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-40975-s0-a1",
+      "system": "flaml",
+      "dataset": 40975,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.999911,
+      "estimate": 0.999996,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-40975-s1-a1",
+      "system": "flaml",
+      "dataset": 40975,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999845,
+      "estimate": 0.99996,
+      "failure": null
+    },
+    {
+      "run_id": "flaml-40975-s2-a1",
+      "system": "flaml",
+      "dataset": 40975,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.999917,
+      "estimate": 0.999996,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-14-s0-a1",
+      "system": "flaml.v3",
+      "dataset": 14,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.977022,
+      "estimate": 0.984763,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-14-s1-a1",
+      "system": "flaml.v3",
+      "dataset": 14,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.976484,
+      "estimate": 0.984998,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-14-s2-a1",
+      "system": "flaml.v3",
+      "dataset": 14,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.975253,
+      "estimate": 0.984758,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-23-s0-a1",
+      "system": "flaml.v3",
+      "dataset": 23,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.750282,
+      "estimate": 0.744119,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-23-s1-a1",
+      "system": "flaml.v3",
+      "dataset": 23,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.750168,
+      "estimate": 0.743077,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-23-s2-a1",
+      "system": "flaml.v3",
+      "dataset": 23,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.747691,
+      "estimate": 0.744253,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-31-s0-a1",
+      "system": "flaml.v3",
+      "dataset": 31,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.812952,
+      "estimate": 0.785947,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-31-s1-a1",
+      "system": "flaml.v3",
+      "dataset": 31,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.810057,
+      "estimate": 0.780952,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-31-s2-a1",
+      "system": "flaml.v3",
+      "dataset": 31,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.794819,
+      "estimate": 0.785735,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-151-s0-a1",
+      "system": "flaml.v3",
+      "dataset": 151,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.988018,
+      "estimate": 0.984144,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-151-s1-a1",
+      "system": "flaml.v3",
+      "dataset": 151,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.988372,
+      "estimate": 0.985706,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-151-s2-a1",
+      "system": "flaml.v3",
+      "dataset": 151,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.990023,
+      "estimate": 0.987092,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-1489-s0-a1",
+      "system": "flaml.v3",
+      "dataset": 1489,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.958893,
+      "estimate": 0.956727,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-1489-s1-a1",
+      "system": "flaml.v3",
+      "dataset": 1489,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.957182,
+      "estimate": 0.957177,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-1489-s2-a1",
+      "system": "flaml.v3",
+      "dataset": 1489,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.9584,
+      "estimate": 0.956694,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-1494-s0-a1",
+      "system": "flaml.v3",
+      "dataset": 1494,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.928154,
+      "estimate": 0.937773,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-1494-s1-a1",
+      "system": "flaml.v3",
+      "dataset": 1494,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.904334,
+      "estimate": 0.936292,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-1494-s2-a1",
+      "system": "flaml.v3",
+      "dataset": 1494,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.923917,
+      "estimate": 0.938455,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-40966-s0-a1",
+      "system": "flaml.v3",
+      "dataset": 40966,
+      "seed": 0,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999899,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-40966-s1-a1",
+      "system": "flaml.v3",
+      "dataset": 40966,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999972,
+      "estimate": 0.999793,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-40966-s2-a1",
+      "system": "flaml.v3",
+      "dataset": 40966,
+      "seed": 2,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999949,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-40975-s0-a1",
+      "system": "flaml.v3",
+      "dataset": 40975,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.999687,
+      "estimate": 0.99995,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-40975-s1-a1",
+      "system": "flaml.v3",
+      "dataset": 40975,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999899,
+      "estimate": 0.999865,
+      "failure": null
+    },
+    {
+      "run_id": "flaml.v3-40975-s2-a1",
+      "system": "flaml.v3",
+      "dataset": 40975,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.999947,
+      "estimate": 0.999969,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-14-s0-a1",
+      "system": "lgbm",
+      "dataset": 14,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.973547,
+      "estimate": 0.981314,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-14-s1-a1",
+      "system": "lgbm",
+      "dataset": 14,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.973547,
+      "estimate": 0.980672,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-14-s2-a1",
+      "system": "lgbm",
+      "dataset": 14,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.973547,
+      "estimate": 0.980123,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-23-s0-a1",
+      "system": "lgbm",
+      "dataset": 23,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.710289,
+      "estimate": 0.698705,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-23-s1-a1",
+      "system": "lgbm",
+      "dataset": 23,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.710289,
+      "estimate": 0.694582,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-23-s2-a1",
+      "system": "lgbm",
+      "dataset": 23,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.710289,
+      "estimate": 0.695377,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-31-s0-a1",
+      "system": "lgbm",
+      "dataset": 31,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.796952,
+      "estimate": 0.761905,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-31-s1-a1",
+      "system": "lgbm",
+      "dataset": 31,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.796952,
+      "estimate": 0.755217,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-31-s2-a1",
+      "system": "lgbm",
+      "dataset": 31,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.796952,
+      "estimate": 0.766434,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-151-s0-a1",
+      "system": "lgbm",
+      "dataset": 151,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.953191,
+      "estimate": 0.952174,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-151-s1-a1",
+      "system": "lgbm",
+      "dataset": 151,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.953191,
+      "estimate": 0.951635,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-151-s2-a1",
+      "system": "lgbm",
+      "dataset": 151,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.953191,
+      "estimate": 0.951818,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-1489-s0-a1",
+      "system": "lgbm",
+      "dataset": 1489,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.950294,
+      "estimate": 0.949586,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-1489-s1-a1",
+      "system": "lgbm",
+      "dataset": 1489,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.950294,
+      "estimate": 0.94851,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-1489-s2-a1",
+      "system": "lgbm",
+      "dataset": 1489,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.950294,
+      "estimate": 0.951545,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-1494-s0-a1",
+      "system": "lgbm",
+      "dataset": 1494,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.918266,
+      "estimate": 0.923843,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-1494-s1-a1",
+      "system": "lgbm",
+      "dataset": 1494,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.918266,
+      "estimate": 0.937831,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-1494-s2-a1",
+      "system": "lgbm",
+      "dataset": 1494,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.918266,
+      "estimate": 0.922999,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-40966-s0-a1",
+      "system": "lgbm",
+      "dataset": 40966,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.999927,
+      "estimate": 0.999295,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-40966-s1-a1",
+      "system": "lgbm",
+      "dataset": 40966,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999927,
+      "estimate": 0.999538,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-40966-s2-a1",
+      "system": "lgbm",
+      "dataset": 40966,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.999927,
+      "estimate": 0.999499,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-40975-s0-a1",
+      "system": "lgbm",
+      "dataset": 40975,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.999878,
+      "estimate": 0.999579,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-40975-s1-a1",
+      "system": "lgbm",
+      "dataset": 40975,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999878,
+      "estimate": 0.99968,
+      "failure": null
+    },
+    {
+      "run_id": "lgbm-40975-s2-a1",
+      "system": "lgbm",
+      "dataset": 40975,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.999878,
+      "estimate": 0.999858,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-14-s0-a1",
+      "system": "logreg",
+      "dataset": 14,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.969422,
+      "estimate": 0.977612,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-14-s1-a1",
+      "system": "logreg",
+      "dataset": 14,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.969422,
+      "estimate": 0.976847,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-14-s2-a1",
+      "system": "logreg",
+      "dataset": 14,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.969422,
+      "estimate": 0.976758,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-23-s0-a1",
+      "system": "logreg",
+      "dataset": 23,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.70738,
+      "estimate": 0.689023,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-23-s1-a1",
+      "system": "logreg",
+      "dataset": 23,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.70738,
+      "estimate": 0.692879,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-23-s2-a1",
+      "system": "logreg",
+      "dataset": 23,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.70738,
+      "estimate": 0.694864,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-31-s0-a1",
+      "system": "logreg",
+      "dataset": 31,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.768914,
+      "estimate": 0.795344,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-31-s1-a1",
+      "system": "logreg",
+      "dataset": 31,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.768914,
+      "estimate": 0.768974,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-31-s2-a1",
+      "system": "logreg",
+      "dataset": 31,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.768914,
+      "estimate": 0.799323,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-151-s0-a1",
+      "system": "logreg",
+      "dataset": 151,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.823728,
+      "estimate": 0.828537,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-151-s1-a1",
+      "system": "logreg",
+      "dataset": 151,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.823728,
+      "estimate": 0.828392,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-151-s2-a1",
+      "system": "logreg",
+      "dataset": 151,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.823728,
+      "estimate": 0.828513,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-1489-s0-a1",
+      "system": "logreg",
+      "dataset": 1489,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.813187,
+      "estimate": 0.810973,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-1489-s1-a1",
+      "system": "logreg",
+      "dataset": 1489,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.813187,
+      "estimate": 0.810853,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-1489-s2-a1",
+      "system": "logreg",
+      "dataset": 1489,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.813187,
+      "estimate": 0.810886,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-1494-s0-a1",
+      "system": "logreg",
+      "dataset": 1494,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.906196,
+      "estimate": 0.92725,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-1494-s1-a1",
+      "system": "logreg",
+      "dataset": 1494,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.906196,
+      "estimate": 0.93258,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-1494-s2-a1",
+      "system": "logreg",
+      "dataset": 1494,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.906196,
+      "estimate": 0.929696,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-40966-s0-a1",
+      "system": "logreg",
+      "dataset": 40966,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.998978,
+      "estimate": 0.999833,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-40966-s1-a1",
+      "system": "logreg",
+      "dataset": 40966,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.998978,
+      "estimate": 0.999931,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-40966-s2-a1",
+      "system": "logreg",
+      "dataset": 40966,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.998978,
+      "estimate": 0.999802,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-40975-s0-a1",
+      "system": "logreg",
+      "dataset": 40975,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.989217,
+      "estimate": 0.987339,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-40975-s1-a1",
+      "system": "logreg",
+      "dataset": 40975,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.989217,
+      "estimate": 0.986128,
+      "failure": null
+    },
+    {
+      "run_id": "logreg-40975-s2-a1",
+      "system": "logreg",
+      "dataset": 40975,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.989217,
+      "estimate": 0.985992,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-14-s0-a1",
+      "system": "nollm",
+      "dataset": 14,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.980469,
+      "estimate": 0.986531,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-14-s1-a1",
+      "system": "nollm",
+      "dataset": 14,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.97778,
+      "estimate": 0.984993,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-14-s2-a1",
+      "system": "nollm",
+      "dataset": 14,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.979347,
+      "estimate": 0.986941,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-23-s0-a1",
+      "system": "nollm",
+      "dataset": 23,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.743596,
+      "estimate": 0.738534,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-23-s1-a1",
+      "system": "nollm",
+      "dataset": 23,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.755344,
+      "estimate": 0.74364,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-23-s2-a1",
+      "system": "nollm",
+      "dataset": 23,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.749521,
+      "estimate": 0.747874,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-31-s0-a1",
+      "system": "nollm",
+      "dataset": 31,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.774248,
+      "estimate": 0.793989,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-31-s1-a1",
+      "system": "nollm",
+      "dataset": 31,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.788343,
+      "estimate": 0.781122,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-31-s2-a1",
+      "system": "nollm",
+      "dataset": 31,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.7744,
+      "estimate": 0.79818,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-151-s0-a1",
+      "system": "nollm",
+      "dataset": 151,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.984138,
+      "estimate": 0.980746,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-151-s1-a1",
+      "system": "nollm",
+      "dataset": 151,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.984399,
+      "estimate": 0.98056,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-151-s2-a1",
+      "system": "nollm",
+      "dataset": 151,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.985669,
+      "estimate": 0.981507,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-1489-s0-a1",
+      "system": "nollm",
+      "dataset": 1489,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.968168,
+      "estimate": 0.964374,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-1489-s1-a1",
+      "system": "nollm",
+      "dataset": 1489,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.968334,
+      "estimate": 0.964368,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-1489-s2-a1",
+      "system": "nollm",
+      "dataset": 1489,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.968016,
+      "estimate": 0.962215,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-1494-s0-a1",
+      "system": "nollm",
+      "dataset": 1494,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.915441,
+      "estimate": 0.936396,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-1494-s1-a1",
+      "system": "nollm",
+      "dataset": 1494,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.922953,
+      "estimate": 0.939381,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-1494-s2-a1",
+      "system": "nollm",
+      "dataset": 1494,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.908315,
+      "estimate": 0.930893,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-40966-s0-a1",
+      "system": "nollm",
+      "dataset": 40966,
+      "seed": 0,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999866,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-40966-s1-a1",
+      "system": "nollm",
+      "dataset": 40966,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999153,
+      "estimate": 0.999842,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-40966-s2-a1",
+      "system": "nollm",
+      "dataset": 40966,
+      "seed": 2,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999954,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-40975-s0-a1",
+      "system": "nollm",
+      "dataset": 40975,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.999878,
+      "estimate": 0.999748,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-40975-s1-a1",
+      "system": "nollm",
+      "dataset": 40975,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999859,
+      "estimate": 0.99969,
+      "failure": null
+    },
+    {
+      "run_id": "nollm-40975-s2-a1",
+      "system": "nollm",
+      "dataset": 40975,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.999911,
+      "estimate": 0.999759,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-14-s0-a1",
+      "system": "nollm.v3",
+      "dataset": 14,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.979938,
+      "estimate": 0.986102,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-14-s1-a1",
+      "system": "nollm.v3",
+      "dataset": 14,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.978569,
+      "estimate": 0.985052,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-14-s2-a1",
+      "system": "nollm.v3",
+      "dataset": 14,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.9813,
+      "estimate": 0.98719,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-23-s0-a1",
+      "system": "nollm.v3",
+      "dataset": 23,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.743596,
+      "estimate": 0.738534,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-23-s1-a1",
+      "system": "nollm.v3",
+      "dataset": 23,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.752095,
+      "estimate": 0.746993,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-23-s2-a1",
+      "system": "nollm.v3",
+      "dataset": 23,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.749521,
+      "estimate": 0.747874,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-31-s0-a1",
+      "system": "nollm.v3",
+      "dataset": 31,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.782095,
+      "estimate": 0.792169,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-31-s1-a1",
+      "system": "nollm.v3",
+      "dataset": 31,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.78819,
+      "estimate": 0.781968,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-31-s2-a1",
+      "system": "nollm.v3",
+      "dataset": 31,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.7744,
+      "estimate": 0.79818,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-151-s0-a1",
+      "system": "nollm.v3",
+      "dataset": 151,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.984138,
+      "estimate": 0.980746,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-151-s1-a1",
+      "system": "nollm.v3",
+      "dataset": 151,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.984399,
+      "estimate": 0.98056,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-151-s2-a1",
+      "system": "nollm.v3",
+      "dataset": 151,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.985669,
+      "estimate": 0.981507,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-1489-s0-a1",
+      "system": "nollm.v3",
+      "dataset": 1489,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.967042,
+      "estimate": 0.96435,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-1489-s1-a1",
+      "system": "nollm.v3",
+      "dataset": 1489,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.968334,
+      "estimate": 0.964368,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-1489-s2-a1",
+      "system": "nollm.v3",
+      "dataset": 1489,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.968016,
+      "estimate": 0.962215,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-1494-s0-a1",
+      "system": "nollm.v3",
+      "dataset": 1494,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.917432,
+      "estimate": 0.939816,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-1494-s1-a1",
+      "system": "nollm.v3",
+      "dataset": 1494,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.922953,
+      "estimate": 0.939381,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-1494-s2-a1",
+      "system": "nollm.v3",
+      "dataset": 1494,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.908315,
+      "estimate": 0.930893,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-40966-s0-a1",
+      "system": "nollm.v3",
+      "dataset": 40966,
+      "seed": 0,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999866,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-40966-s1-a1",
+      "system": "nollm.v3",
+      "dataset": 40966,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999153,
+      "estimate": 0.999842,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-40966-s2-a1",
+      "system": "nollm.v3",
+      "dataset": 40966,
+      "seed": 2,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999919,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-40975-s0-a1",
+      "system": "nollm.v3",
+      "dataset": 40975,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.999878,
+      "estimate": 0.999748,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-40975-s1-a1",
+      "system": "nollm.v3",
+      "dataset": 40975,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999878,
+      "estimate": 0.999866,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v3-40975-s2-a1",
+      "system": "nollm.v3",
+      "dataset": 40975,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.999947,
+      "estimate": 0.999467,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-14-s0-a1",
+      "system": "nollm.v5",
+      "dataset": 14,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.97994,
+      "estimate": 0.986102,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-14-s1-a1",
+      "system": "nollm.v5",
+      "dataset": 14,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.978569,
+      "estimate": 0.985052,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-14-s2-a1",
+      "system": "nollm.v5",
+      "dataset": 14,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.9813,
+      "estimate": 0.98719,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-23-s0-a1",
+      "system": "nollm.v5",
+      "dataset": 23,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.743596,
+      "estimate": 0.738534,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-23-s1-a1",
+      "system": "nollm.v5",
+      "dataset": 23,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.752095,
+      "estimate": 0.746993,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-23-s2-a1",
+      "system": "nollm.v5",
+      "dataset": 23,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.749521,
+      "estimate": 0.747874,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-31-s0-a1",
+      "system": "nollm.v5",
+      "dataset": 31,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.782095,
+      "estimate": 0.792169,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-31-s1-a1",
+      "system": "nollm.v5",
+      "dataset": 31,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.78819,
+      "estimate": 0.781968,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-31-s2-a1",
+      "system": "nollm.v5",
+      "dataset": 31,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.7744,
+      "estimate": 0.79818,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-151-s0-a1",
+      "system": "nollm.v5",
+      "dataset": 151,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.941758,
+      "estimate": 0.940579,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-151-s1-a1",
+      "system": "nollm.v5",
+      "dataset": 151,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.942606,
+      "estimate": 0.93976,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-151-s2-a1",
+      "system": "nollm.v5",
+      "dataset": 151,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.942632,
+      "estimate": 0.94003,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-1489-s0-a1",
+      "system": "nollm.v5",
+      "dataset": 1489,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.967042,
+      "estimate": 0.96435,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-1489-s1-a1",
+      "system": "nollm.v5",
+      "dataset": 1489,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.968334,
+      "estimate": 0.964368,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-1489-s2-a1",
+      "system": "nollm.v5",
+      "dataset": 1489,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.968016,
+      "estimate": 0.962215,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-1494-s0-a1",
+      "system": "nollm.v5",
+      "dataset": 1494,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.917432,
+      "estimate": 0.939816,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-1494-s1-a1",
+      "system": "nollm.v5",
+      "dataset": 1494,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.922953,
+      "estimate": 0.939381,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-1494-s2-a1",
+      "system": "nollm.v5",
+      "dataset": 1494,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.908315,
+      "estimate": 0.930893,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-40966-s0-a1",
+      "system": "nollm.v5",
+      "dataset": 40966,
+      "seed": 0,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999866,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-40966-s1-a1",
+      "system": "nollm.v5",
+      "dataset": 40966,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999153,
+      "estimate": 0.999842,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-40966-s2-a1",
+      "system": "nollm.v5",
+      "dataset": 40966,
+      "seed": 2,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999919,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-40975-s0-a1",
+      "system": "nollm.v5",
+      "dataset": 40975,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.999878,
+      "estimate": 0.999748,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-40975-s1-a1",
+      "system": "nollm.v5",
+      "dataset": 40975,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999878,
+      "estimate": 0.999866,
+      "failure": null
+    },
+    {
+      "run_id": "nollm.v5-40975-s2-a1",
+      "system": "nollm.v5",
+      "dataset": 40975,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.999947,
+      "estimate": 0.999467,
+      "failure": null
+    },
+    {
+      "run_id": "v1-14-s0-a1",
+      "system": "v1",
+      "dataset": 14,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.97388,
+      "estimate": 0.982795,
+      "failure": null
+    },
+    {
+      "run_id": "v1-14-s1-a1",
+      "system": "v1",
+      "dataset": 14,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.974049,
+      "estimate": 0.984022,
+      "failure": null
+    },
+    {
+      "run_id": "v1-14-s2-a1",
+      "system": "v1",
+      "dataset": 14,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.973947,
+      "estimate": 0.983852,
+      "failure": null
+    },
+    {
+      "run_id": "v1-31-s0-a1",
+      "system": "v1",
+      "dataset": 31,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.808152,
+      "estimate": 0.780106,
+      "failure": null
+    },
+    {
+      "run_id": "v1-31-s1-a1",
+      "system": "v1",
+      "dataset": 31,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.817829,
+      "estimate": 0.767069,
+      "failure": null
+    },
+    {
+      "run_id": "v1-31-s2-a1",
+      "system": "v1",
+      "dataset": 31,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.832533,
+      "estimate": 0.784635,
+      "failure": null
+    },
+    {
+      "run_id": "v1-151-s0-a1",
+      "system": "v1",
+      "dataset": 151,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.965181,
+      "estimate": 0.961852,
+      "failure": null
+    },
+    {
+      "run_id": "v1-151-s1-a1",
+      "system": "v1",
+      "dataset": 151,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.984235,
+      "estimate": 0.981858,
+      "failure": null
+    },
+    {
+      "run_id": "v1-151-s2-a1",
+      "system": "v1",
+      "dataset": 151,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.970076,
+      "estimate": 0.966278,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-14-s0-a1",
+      "system": "v1.v10",
+      "dataset": 14,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.976093,
+      "estimate": 0.98324,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-14-s1-a1",
+      "system": "v1.v10",
+      "dataset": 14,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.974049,
+      "estimate": 0.984022,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-14-s2-a1",
+      "system": "v1.v10",
+      "dataset": 14,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.976724,
+      "estimate": 0.984296,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-23-s0-a1",
+      "system": "v1.v10",
+      "dataset": 23,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.745867,
+      "estimate": 0.733141,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-23-s1-a1",
+      "system": "v1.v10",
+      "dataset": 23,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.754198,
+      "estimate": 0.747587,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-23-s2-a1",
+      "system": "v1.v10",
+      "dataset": 23,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.751744,
+      "estimate": 0.74621,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-31-s0-a1",
+      "system": "v1.v10",
+      "dataset": 31,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.792914,
+      "estimate": 0.77981,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-31-s1-a1",
+      "system": "v1.v10",
+      "dataset": 31,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.813105,
+      "estimate": 0.769947,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-31-s2-a1",
+      "system": "v1.v10",
+      "dataset": 31,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.820419,
+      "estimate": 0.789291,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-151-s0-a1",
+      "system": "v1.v10",
+      "dataset": 151,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.972451,
+      "estimate": 0.96778,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-151-s1-a1",
+      "system": "v1.v10",
+      "dataset": 151,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.988354,
+      "estimate": 0.985195,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-151-s2-a1",
+      "system": "v1.v10",
+      "dataset": 151,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.986313,
+      "estimate": 0.981999,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-1489-s0-a1",
+      "system": "v1.v10",
+      "dataset": 1489,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.960152,
+      "estimate": 0.958348,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-1489-s1-a1",
+      "system": "v1.v10",
+      "dataset": 1489,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.956142,
+      "estimate": 0.956989,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-1489-s2-a1",
+      "system": "v1.v10",
+      "dataset": 1489,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.952743,
+      "estimate": 0.952838,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-1494-s0-a1",
+      "system": "v1.v10",
+      "dataset": 1494,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.917689,
+      "estimate": 0.936731,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-1494-s1-a1",
+      "system": "v1.v10",
+      "dataset": 1494,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.922953,
+      "estimate": 0.939381,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-1494-s2-a1",
+      "system": "v1.v10",
+      "dataset": 1494,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.91679,
+      "estimate": 0.933999,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-40966-s0-a1",
+      "system": "v1.v10",
+      "dataset": 40966,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.99997,
+      "estimate": 0.999727,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-40966-s1-a1",
+      "system": "v1.v10",
+      "dataset": 40966,
+      "seed": 1,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999922,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-40966-s2-a1",
+      "system": "v1.v10",
+      "dataset": 40966,
+      "seed": 2,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999968,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-40975-s0-a1",
+      "system": "v1.v10",
+      "dataset": 40975,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.999903,
+      "estimate": 0.999663,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-40975-s1-a1",
+      "system": "v1.v10",
+      "dataset": 40975,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999878,
+      "estimate": 0.999866,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v10-40975-s2-a1",
+      "system": "v1.v10",
+      "dataset": 40975,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.999939,
+      "estimate": 0.999589,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-14-s0-a1",
+      "system": "v1.v11",
+      "dataset": 14,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.976093,
+      "estimate": 0.98324,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-14-s1-a1",
+      "system": "v1.v11",
+      "dataset": 14,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.97544,
+      "estimate": 0.984269,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-14-s2-a1",
+      "system": "v1.v11",
+      "dataset": 14,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.975987,
+      "estimate": 0.984077,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-23-s0-a1",
+      "system": "v1.v11",
+      "dataset": 23,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.751505,
+      "estimate": 0.740199,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-23-s1-a1",
+      "system": "v1.v11",
+      "dataset": 23,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.754198,
+      "estimate": 0.747587,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-23-s2-a1",
+      "system": "v1.v11",
+      "dataset": 23,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.751744,
+      "estimate": 0.74621,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-31-s0-a1",
+      "system": "v1.v11",
+      "dataset": 31,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.792914,
+      "estimate": 0.77981,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-31-s1-a1",
+      "system": "v1.v11",
+      "dataset": 31,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.813105,
+      "estimate": 0.769947,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-31-s2-a1",
+      "system": "v1.v11",
+      "dataset": 31,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.820419,
+      "estimate": 0.789291,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-151-s0-a1",
+      "system": "v1.v11",
+      "dataset": 151,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.987463,
+      "estimate": 0.984805,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-151-s1-a1",
+      "system": "v1.v11",
+      "dataset": 151,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.988354,
+      "estimate": 0.985195,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-151-s2-a1",
+      "system": "v1.v11",
+      "dataset": 151,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.986313,
+      "estimate": 0.981999,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-1489-s0-a1",
+      "system": "v1.v11",
+      "dataset": 1489,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.960152,
+      "estimate": 0.958348,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-1489-s1-a1",
+      "system": "v1.v11",
+      "dataset": 1489,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.956258,
+      "estimate": 0.958468,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-1489-s2-a1",
+      "system": "v1.v11",
+      "dataset": 1489,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.960157,
+      "estimate": 0.958219,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-1494-s0-a1",
+      "system": "v1.v11",
+      "dataset": 1494,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.917689,
+      "estimate": 0.936731,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-1494-s1-a1",
+      "system": "v1.v11",
+      "dataset": 1494,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.922953,
+      "estimate": 0.939381,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-1494-s2-a1",
+      "system": "v1.v11",
+      "dataset": 1494,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.918331,
+      "estimate": 0.940742,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-40966-s0-a1",
+      "system": "v1.v11",
+      "dataset": 40966,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.99997,
+      "estimate": 0.999727,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-40966-s1-a1",
+      "system": "v1.v11",
+      "dataset": 40966,
+      "seed": 1,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999922,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-40966-s2-a1",
+      "system": "v1.v11",
+      "dataset": 40966,
+      "seed": 2,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999968,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-40975-s0-a1",
+      "system": "v1.v11",
+      "dataset": 40975,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.999903,
+      "estimate": 0.999663,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-40975-s1-a1",
+      "system": "v1.v11",
+      "dataset": 40975,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999878,
+      "estimate": 0.999866,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v11-40975-s2-a1",
+      "system": "v1.v11",
+      "dataset": 40975,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.999939,
+      "estimate": 0.999589,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v2-14-s0-a1",
+      "system": "v1.v2",
+      "dataset": 14,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.976053,
+      "estimate": 0.982089,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v2-14-s1-a1",
+      "system": "v1.v2",
+      "dataset": 14,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.974293,
+      "estimate": 0.983499,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v2-14-s2-a1",
+      "system": "v1.v2",
+      "dataset": 14,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.975649,
+      "estimate": 0.983923,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v2-31-s0-a1",
+      "system": "v1.v2",
+      "dataset": 31,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.768914,
+      "estimate": 0.792,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v2-31-s1-a1",
+      "system": "v1.v2",
+      "dataset": 31,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.817829,
+      "estimate": 0.767069,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v2-31-s2-a1",
+      "system": "v1.v2",
+      "dataset": 31,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.820419,
+      "estimate": 0.789291,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v2-151-s0-a1",
+      "system": "v1.v2",
+      "dataset": 151,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.98674,
+      "estimate": 0.983618,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v2-151-s1-a1",
+      "system": "v1.v2",
+      "dataset": 151,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.984235,
+      "estimate": 0.981858,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v2-151-s2-a1",
+      "system": "v1.v2",
+      "dataset": 151,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.967043,
+      "estimate": 0.952835,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-14-s0-a1",
+      "system": "v1.v3",
+      "dataset": 14,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.97388,
+      "estimate": 0.982795,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-14-s1-a1",
+      "system": "v1.v3",
+      "dataset": 14,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.974049,
+      "estimate": 0.984022,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-14-s2-a1",
+      "system": "v1.v3",
+      "dataset": 14,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.973947,
+      "estimate": 0.983852,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-23-s0-a1",
+      "system": "v1.v3",
+      "dataset": 23,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.752579,
+      "estimate": 0.734996,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-23-s1-a1",
+      "system": "v1.v3",
+      "dataset": 23,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.7206,
+      "estimate": 0.734553,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-23-s2-a1",
+      "system": "v1.v3",
+      "dataset": 23,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.74007,
+      "estimate": 0.743159,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-31-s0-a1",
+      "system": "v1.v3",
+      "dataset": 31,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.808152,
+      "estimate": 0.780106,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-31-s1-a1",
+      "system": "v1.v3",
+      "dataset": 31,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.817829,
+      "estimate": 0.767069,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-31-s2-a1",
+      "system": "v1.v3",
+      "dataset": 31,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.832533,
+      "estimate": 0.784635,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-151-s0-a1",
+      "system": "v1.v3",
+      "dataset": 151,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.965181,
+      "estimate": 0.961852,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-151-s1-a1",
+      "system": "v1.v3",
+      "dataset": 151,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.984235,
+      "estimate": 0.981858,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-151-s2-a1",
+      "system": "v1.v3",
+      "dataset": 151,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.970076,
+      "estimate": 0.966278,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-1489-s0-a1",
+      "system": "v1.v3",
+      "dataset": 1489,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.960432,
+      "estimate": 0.957669,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-1489-s1-a1",
+      "system": "v1.v3",
+      "dataset": 1489,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.954403,
+      "estimate": 0.954697,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-1489-s2-a1",
+      "system": "v1.v3",
+      "dataset": 1489,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.954461,
+      "estimate": 0.954656,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-1494-s0-a1",
+      "system": "v1.v3",
+      "dataset": 1494,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.92,
+      "estimate": 0.927205,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-1494-s1-a1",
+      "system": "v1.v3",
+      "dataset": 1494,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.916533,
+      "estimate": 0.938515,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-1494-s2-a1",
+      "system": "v1.v3",
+      "dataset": 1494,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.914735,
+      "estimate": 0.938428,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-40966-s0-a1",
+      "system": "v1.v3",
+      "dataset": 40966,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.999956,
+      "estimate": 0.999189,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-40966-s1-a1",
+      "system": "v1.v3",
+      "dataset": 40966,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999986,
+      "estimate": 0.999982,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-40966-s2-a1",
+      "system": "v1.v3",
+      "dataset": 40966,
+      "seed": 2,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999991,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-40975-s0-a1",
+      "system": "v1.v3",
+      "dataset": 40975,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.999747,
+      "estimate": 0.999795,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-40975-s1-a1",
+      "system": "v1.v3",
+      "dataset": 40975,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999878,
+      "estimate": 0.999866,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v3-40975-s2-a1",
+      "system": "v1.v3",
+      "dataset": 40975,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.999878,
+      "estimate": 0.999817,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-14-s0-a1",
+      "system": "v1.v4",
+      "dataset": 14,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.973818,
+      "estimate": 0.98282,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-14-s1-a1",
+      "system": "v1.v4",
+      "dataset": 14,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.975476,
+      "estimate": 0.982516,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-14-s2-a1",
+      "system": "v1.v4",
+      "dataset": 14,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.975302,
+      "estimate": 0.984788,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-23-s0-a1",
+      "system": "v1.v4",
+      "dataset": 23,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.747238,
+      "estimate": 0.736486,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-23-s1-a1",
+      "system": "v1.v4",
+      "dataset": 23,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.752502,
+      "estimate": 0.744723,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-23-s2-a1",
+      "system": "v1.v4",
+      "dataset": 23,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.755128,
+      "estimate": 0.747948,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-31-s0-a1",
+      "system": "v1.v4",
+      "dataset": 31,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.817752,
+      "estimate": 0.774307,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-31-s1-a1",
+      "system": "v1.v4",
+      "dataset": 31,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.822629,
+      "estimate": 0.75564,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-31-s2-a1",
+      "system": "v1.v4",
+      "dataset": 31,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.82461,
+      "estimate": 0.792423,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-151-s0-a1",
+      "system": "v1.v4",
+      "dataset": 151,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.971484,
+      "estimate": 0.966355,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-151-s1-a1",
+      "system": "v1.v4",
+      "dataset": 151,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.982816,
+      "estimate": 0.977653,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-151-s2-a1",
+      "system": "v1.v4",
+      "dataset": 151,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.967737,
+      "estimate": 0.96476,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-1489-s0-a1",
+      "system": "v1.v4",
+      "dataset": 1489,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.960432,
+      "estimate": 0.957669,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-1489-s1-a1",
+      "system": "v1.v4",
+      "dataset": 1489,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.9517,
+      "estimate": 0.953968,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-1489-s2-a1",
+      "system": "v1.v4",
+      "dataset": 1489,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.940011,
+      "estimate": 0.943344,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-1494-s0-a1",
+      "system": "v1.v4",
+      "dataset": 1494,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.921156,
+      "estimate": 0.937583,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-1494-s1-a1",
+      "system": "v1.v4",
+      "dataset": 1494,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.918266,
+      "estimate": 0.930898,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-1494-s2-a1",
+      "system": "v1.v4",
+      "dataset": 1494,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.91679,
+      "estimate": 0.933999,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-40966-s0-a1",
+      "system": "v1.v4",
+      "dataset": 40966,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.99997,
+      "estimate": 0.999113,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-40966-s1-a1",
+      "system": "v1.v4",
+      "dataset": 40966,
+      "seed": 1,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999882,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-40966-s2-a1",
+      "system": "v1.v4",
+      "dataset": 40966,
+      "seed": 2,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999991,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-40975-s0-a1",
+      "system": "v1.v4",
+      "dataset": 40975,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.999992,
+      "estimate": 0.999752,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-40975-s1-a1",
+      "system": "v1.v4",
+      "dataset": 40975,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999719,
+      "estimate": 0.998665,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v4-40975-s2-a1",
+      "system": "v1.v4",
+      "dataset": 40975,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.997693,
+      "estimate": 0.995323,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-14-s0-a1",
+      "system": "v1.v9",
+      "dataset": 14,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.976093,
+      "estimate": 0.98324,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-14-s1-a1",
+      "system": "v1.v9",
+      "dataset": 14,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.976871,
+      "estimate": 0.983958,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-14-s2-a1",
+      "system": "v1.v9",
+      "dataset": 14,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.974769,
+      "estimate": 0.984563,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-23-s0-a1",
+      "system": "v1.v9",
+      "dataset": 23,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.752159,
+      "estimate": 0.733024,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-23-s1-a1",
+      "system": "v1.v9",
+      "dataset": 23,
+      "seed": 1,
+      "status": "failed",
+      "score": 0.5,
+      "estimate": null,
+      "failure": "invalid_output"
+    },
+    {
+      "run_id": "v1.v9-23-s2-a1",
+      "system": "v1.v9",
+      "dataset": 23,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.751493,
+      "estimate": 0.742244,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-31-s0-a1",
+      "system": "v1.v9",
+      "dataset": 31,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.792914,
+      "estimate": 0.77981,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-31-s1-a1",
+      "system": "v1.v9",
+      "dataset": 31,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.813029,
+      "estimate": 0.757037,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-31-s2-a1",
+      "system": "v1.v9",
+      "dataset": 31,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.822171,
+      "estimate": 0.79272,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-151-s0-a1",
+      "system": "v1.v9",
+      "dataset": 151,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.98717,
+      "estimate": 0.983843,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-151-s1-a1",
+      "system": "v1.v9",
+      "dataset": 151,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.988113,
+      "estimate": 0.98442,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-151-s2-a1",
+      "system": "v1.v9",
+      "dataset": 151,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.986313,
+      "estimate": 0.981999,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-1489-s0-a1",
+      "system": "v1.v9",
+      "dataset": 1489,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.96075,
+      "estimate": 0.959343,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-1489-s1-a1",
+      "system": "v1.v9",
+      "dataset": 1489,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.956142,
+      "estimate": 0.956989,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-1489-s2-a1",
+      "system": "v1.v9",
+      "dataset": 1489,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.959037,
+      "estimate": 0.9583,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-1494-s0-a1",
+      "system": "v1.v9",
+      "dataset": 1494,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.917689,
+      "estimate": 0.936731,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-1494-s1-a1",
+      "system": "v1.v9",
+      "dataset": 1494,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.925329,
+      "estimate": 0.939507,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-1494-s2-a1",
+      "system": "v1.v9",
+      "dataset": 1494,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.919101,
+      "estimate": 0.934318,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-40966-s0-a1",
+      "system": "v1.v9",
+      "dataset": 40966,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.999927,
+      "estimate": 0.998807,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-40966-s1-a1",
+      "system": "v1.v9",
+      "dataset": 40966,
+      "seed": 1,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999922,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-40966-s2-a1",
+      "system": "v1.v9",
+      "dataset": 40966,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.999927,
+      "estimate": 0.999648,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-40975-s0-a1",
+      "system": "v1.v9",
+      "dataset": 40975,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.999911,
+      "estimate": 0.999735,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-40975-s1-a1",
+      "system": "v1.v9",
+      "dataset": 40975,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999933,
+      "estimate": 0.999752,
+      "failure": null
+    },
+    {
+      "run_id": "v1.v9-40975-s2-a1",
+      "system": "v1.v9",
+      "dataset": 40975,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.999864,
+      "estimate": 0.9998,
+      "failure": null
+    },
+    {
+      "run_id": "v2-14-s0-a1",
+      "system": "v2",
+      "dataset": 14,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.976093,
+      "estimate": 0.98324,
+      "failure": null
+    },
+    {
+      "run_id": "v2-14-s1-a1",
+      "system": "v2",
+      "dataset": 14,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.976364,
+      "estimate": 0.98483,
+      "failure": null
+    },
+    {
+      "run_id": "v2-14-s2-a1",
+      "system": "v2",
+      "dataset": 14,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.975302,
+      "estimate": 0.984788,
+      "failure": null
+    },
+    {
+      "run_id": "v2-23-s0-a1",
+      "system": "v2",
+      "dataset": 23,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.74195,
+      "estimate": 0.744496,
+      "failure": null
+    },
+    {
+      "run_id": "v2-23-s1-a1",
+      "system": "v2",
+      "dataset": 23,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.754445,
+      "estimate": 0.74526,
+      "failure": null
+    },
+    {
+      "run_id": "v2-23-s2-a1",
+      "system": "v2",
+      "dataset": 23,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.751744,
+      "estimate": 0.74621,
+      "failure": null
+    },
+    {
+      "run_id": "v2-31-s0-a1",
+      "system": "v2",
+      "dataset": 31,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.792914,
+      "estimate": 0.77981,
+      "failure": null
+    },
+    {
+      "run_id": "v2-31-s1-a1",
+      "system": "v2",
+      "dataset": 31,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.813105,
+      "estimate": 0.769947,
+      "failure": null
+    },
+    {
+      "run_id": "v2-31-s2-a1",
+      "system": "v2",
+      "dataset": 31,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.820419,
+      "estimate": 0.789291,
+      "failure": null
+    },
+    {
+      "run_id": "v2-151-s0-a1",
+      "system": "v2",
+      "dataset": 151,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.956612,
+      "estimate": 0.956454,
+      "failure": null
+    },
+    {
+      "run_id": "v2-151-s1-a1",
+      "system": "v2",
+      "dataset": 151,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.953282,
+      "estimate": 0.952357,
+      "failure": null
+    },
+    {
+      "run_id": "v2-151-s2-a1",
+      "system": "v2",
+      "dataset": 151,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.950749,
+      "estimate": 0.950403,
+      "failure": null
+    },
+    {
+      "run_id": "v2-1489-s0-a1",
+      "system": "v2",
+      "dataset": 1489,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.96075,
+      "estimate": 0.959343,
+      "failure": null
+    },
+    {
+      "run_id": "v2-1489-s1-a1",
+      "system": "v2",
+      "dataset": 1489,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.956258,
+      "estimate": 0.958468,
+      "failure": null
+    },
+    {
+      "run_id": "v2-1489-s2-a1",
+      "system": "v2",
+      "dataset": 1489,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.959037,
+      "estimate": 0.9583,
+      "failure": null
+    },
+    {
+      "run_id": "v2-1494-s0-a1",
+      "system": "v2",
+      "dataset": 1494,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.921413,
+      "estimate": 0.936407,
+      "failure": null
+    },
+    {
+      "run_id": "v2-1494-s1-a1",
+      "system": "v2",
+      "dataset": 1494,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.922953,
+      "estimate": 0.939381,
+      "failure": null
+    },
+    {
+      "run_id": "v2-1494-s2-a1",
+      "system": "v2",
+      "dataset": 1494,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.917817,
+      "estimate": 0.939432,
+      "failure": null
+    },
+    {
+      "run_id": "v2-40966-s0-a1",
+      "system": "v2",
+      "dataset": 40966,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.999986,
+      "estimate": 0.999636,
+      "failure": null
+    },
+    {
+      "run_id": "v2-40966-s1-a1",
+      "system": "v2",
+      "dataset": 40966,
+      "seed": 1,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999922,
+      "failure": null
+    },
+    {
+      "run_id": "v2-40966-s2-a1",
+      "system": "v2",
+      "dataset": 40966,
+      "seed": 2,
+      "status": "scored",
+      "score": 1.0,
+      "estimate": 0.999968,
+      "failure": null
+    },
+    {
+      "run_id": "v2-40975-s0-a1",
+      "system": "v2",
+      "dataset": 40975,
+      "seed": 0,
+      "status": "scored",
+      "score": 0.999269,
+      "estimate": 0.999505,
+      "failure": null
+    },
+    {
+      "run_id": "v2-40975-s1-a1",
+      "system": "v2",
+      "dataset": 40975,
+      "seed": 1,
+      "status": "scored",
+      "score": 0.999878,
+      "estimate": 0.999866,
+      "failure": null
+    },
+    {
+      "run_id": "v2-40975-s2-a1",
+      "system": "v2",
+      "dataset": 40975,
+      "seed": 2,
+      "status": "scored",
+      "score": 0.999961,
+      "estimate": 0.999475,
+      "failure": null
+    }
+  ]
+}

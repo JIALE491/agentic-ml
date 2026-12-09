@@ -1,0 +1,63 @@
+{
+  "run_id": "nollm.v5-23-s2-a1",
+  "system": "nollm.v5",
+  "dataset_id": 23,
+  "role": "dev",
+  "seed": 2,
+  "budget_seconds": 7200,
+  "work": {
+    "configurations": 200
+  },
+  "started": "2026-11-19T11:37:55+00:00",
+  "git_commit": "a6e696e6035dd225635d76341c291ff4a37200ba",
+  "image_id": "sha256:ab1f5b54c0a2746fe232d3e8ae95d78b8d0efa3d6053d15fa0a6d2e644db15a0",
+  "status": "scored",
+  "estimate": 0.747874,
+  "estimate_locked_at": "2026-11-19T11:40:19+00:00",
+  "estimate_sha256": "2710b3eb5392750c7dd18f70119ff6df06acd78b2642f65b48f084b8e3b8312b",
+  "score": 0.7495205962233494,
+  "scored_at": "2026-11-19T11:40:21+00:00",
+  "train_seconds": 144.2,
+  "finished_within_budget": true,
+  "peak_memory_mb": 371.7,
+  "swapouts": 31320,
+  "hung": null,
+  "open_apps_mb": {
+    "chrome": 1654,
+    "vscode": 378
+  },
+  "model": null,
+  "model_settings": null,
+  "model_calls": null,
+  "model_seconds": null,
+  "tool_calls": null,
+  "refused_calls": null,
+  "unreadable_calls": null,
+  "agent_ended": null,
+  "model_reloads": null,
+  "max_prompt_tokens": null,
+  "cut_results": null,
+  "ollama_version": null,
+  "model_digest": null,
+  "code_digest": null,
+  "finish": {
+    "by": "default",
+    "ignored": [],
+    "committed_features": true
+  },
+  "memory_mode": null,
+  "unloads": null,
+  "reload_seconds": null,
+  "failure": null,
+  "error": null,
+  "steps": [
+    "2026-11-19T11:37:55+00:00 no model in memory",
+    "2026-11-19T11:37:55+00:00 training container launched",
+    "2026-11-19T11:40:19+00:00 training container exited: code 0, 144 s",
+    "2026-11-19T11:40:19+00:00 estimate locked",
+    "2026-11-19T11:40:19+00:00 scoring container launched with the test features",
+    "2026-11-19T11:40:21+00:00 scoring container exited: code 0, 2 s",
+    "2026-11-19T11:40:21+00:00 predictions submitted",
+    "2026-11-19T11:40:21+00:00 scored"
+  ]
+}

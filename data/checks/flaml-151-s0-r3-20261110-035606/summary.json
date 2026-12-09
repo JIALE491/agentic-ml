@@ -1,0 +1,37 @@
+{
+  "check_id": "flaml-151-s0-r3-20261110-035606",
+  "dataset": 151,
+  "seed": 0,
+  "repeat": 3,
+  "configurations": 200,
+  "wall_seconds": 1950.4,
+  "container_ok": true,
+  "estimate": 0.9841442059676111,
+  "chosen": {
+    "learner": "xgboost",
+    "config": {
+      "n_estimators": 1879,
+      "max_leaves": 292,
+      "min_child_weight": 0.004155766378256141,
+      "learning_rate": 0.04051965831192524,
+      "subsample": 0.8995964871227816,
+      "colsample_bylevel": 1.0,
+      "colsample_bytree": 1.0,
+      "reg_alpha": 0.0009765625,
+      "reg_lambda": 0.010568902297087674,
+      "max_cached_hist_node": 16384
+    }
+  },
+  "peak_memory_mb": 1159.8,
+  "test_roc_auc": 0.9880175742987906,
+  "swapouts": 142028,
+  "open_apps_mb": {
+    "chrome": 1008,
+    "vscode": 349
+  },
+  "open_apps_cpu_seconds": {
+    "chrome": 2387.2,
+    "vscode": 64.5
+  },
+  "harness_failed": false
+}

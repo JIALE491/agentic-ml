@@ -1,0 +1,60 @@
+{
+  "run_id": "v1.v9-23-s1-a1",
+  "system": "v1.v9",
+  "dataset_id": 23,
+  "role": "dev",
+  "seed": 1,
+  "budget_seconds": 7200,
+  "work": {
+    "configurations": 200,
+    "model_calls": 100
+  },
+  "started": "2026-11-18T20:51:57+00:00",
+  "git_commit": "767cb9160901580858a218500762f18beb9d2a02",
+  "image_id": "sha256:e6cc012496ab7756d07df8b9ebb85b6921237c49720f900fa0044b70e1a4b001",
+  "status": "failed",
+  "estimate": null,
+  "estimate_locked_at": null,
+  "estimate_sha256": null,
+  "score": null,
+  "scored_at": null,
+  "train_seconds": 374.6,
+  "finished_within_budget": true,
+  "peak_memory_mb": null,
+  "swapouts": 274212,
+  "hung": null,
+  "open_apps_mb": {
+    "chrome": 1189,
+    "vscode": 461
+  },
+  "model": "lfm3:1.7b",
+  "model_settings": {
+    "name": "lfm3:1.7b",
+    "context": 32768,
+    "think": false,
+    "temperature": 0.3
+  },
+  "model_calls": 21,
+  "model_seconds": 211.8,
+  "tool_calls": 21,
+  "refused_calls": 10,
+  "unreadable_calls": 0,
+  "agent_ended": "stuck: the same call refused 5 times",
+  "model_reloads": 0,
+  "max_prompt_tokens": 14377,
+  "cut_results": 0,
+  "ollama_version": "0.40.15",
+  "model_digest": "f609fc0ab12a126dbb26d8ff621a4de89e4b25661ccc9b0a9110c018a7f3f2d4",
+  "memory_mode": "page",
+  "unloads": 0,
+  "reload_seconds": 0.0,
+  "failure": "invalid_output",
+  "error": "no estimate (the agent ended: stuck: the same call refused 5 times): FileNotFoundError(2, 'No such file or directory')",
+  "steps": [
+    "2026-11-18T20:51:57+00:00 no model in memory",
+    "2026-11-18T20:51:57+00:00 training container launched",
+    "2026-11-18T20:58:15+00:00 model loaded in 2.7 s; the agent ended: stuck: the same call refused 5 times",
+    "2026-11-18T20:58:15+00:00 training container exited: code 0, 375 s",
+    "2026-11-18T20:58:15+00:00 failed: invalid_output"
+  ]
+}

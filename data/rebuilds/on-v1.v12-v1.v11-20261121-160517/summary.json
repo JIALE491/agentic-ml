@@ -1,0 +1,29 @@
+{
+  "system": "v1.v11",
+  "role": "dev",
+  "on_code": {
+    "system": "v1.v12",
+    "code_digest": "cc44ba0641fabad1e0e9574c6780bc94b8b20739aeb010d273a30961f4db64a8"
+  },
+  "runs": 24,
+  "passed": 24,
+  "exact": 24,
+  "evidence": false,
+  "table_same": true,
+  "files": [
+    "registry/results-dev.json",
+    "registry/results-benchmark.json",
+    "registry/v1-dev.json",
+    "registry/v1-dev-work.svg"
+  ],
+  "differences": {},
+  "image": {
+    "commit": "94497b1954d77819bedb8b9245f0e9f2e5cec979",
+    "v1_code": "cc44ba0641fabad1e0e9574c6780bc94b8b20739aeb010d273a30961f4db64a8",
+    "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+    "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+    "libgomp1": "14.2.0-19"
+  },
+  "began": "2026-11-21T16:05:17",
+  "ended": "2026-11-21T18:06:59"
+}

@@ -1,0 +1,49 @@
+{
+  "rule": [
+    "docs/adr/0047-model-unloaded-during-training.md",
+    "docs/adr/0053-unload-only-before-a-fit.md",
+    "docs/adr/0056-the-batch-restarts.md",
+    "docs/adr/0058-unreadable-calls-and-the-memory-test.md"
+  ],
+  "model": "qwen3.5:4b",
+  "mode": "page",
+  "runs": {
+    "unload": {
+      "check_id": "memory-unload-151-s0-20261110-130801",
+      "ended": "finished",
+      "wall_seconds": 459.3,
+      "model_seconds": 306.1,
+      "model_calls": 11,
+      "unloads": 5,
+      "reload_seconds": 26.9,
+      "swapouts": 4175099,
+      "open_apps_mb": {
+        "chrome": 1209,
+        "vscode": 186
+      },
+      "open_apps_cpu_seconds": {
+        "chrome": 79.0,
+        "vscode": 22.7
+      }
+    },
+    "page": {
+      "check_id": "memory-page-151-s0-20261110-131604",
+      "ended": "finished",
+      "wall_seconds": 264.1,
+      "model_seconds": 88.8,
+      "model_calls": 11,
+      "unloads": 0,
+      "reload_seconds": 0.0,
+      "swapouts": 2276554,
+      "open_apps_mb": {
+        "chrome": 861,
+        "vscode": 193
+      },
+      "open_apps_cpu_seconds": {
+        "chrome": 38.0,
+        "vscode": 13.0
+      }
+    }
+  },
+  "decided": "2026-11-10T13:20:35"
+}

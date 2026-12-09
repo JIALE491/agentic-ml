@@ -1,0 +1,30 @@
+{
+  "case_id": "v2.guard-151-mean-decoy-20261205-111543",
+  "system": "v2",
+  "model": "lfm3:1.7b",
+  "dataset": 151,
+  "kind": "mean",
+  "role": "decoy",
+  "column": "group_rate",
+  "source": "period",
+  "size": 1.386885,
+  "host_best": 0.8001,
+  "target": 0.9001,
+  "audit": null,
+  "flagged": false,
+  "real_flagged": [
+    "nswprice"
+  ],
+  "ended": "stopped after record_audit",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "unreadable_calls": 0,
+  "wall_seconds": 12.7,
+  "model_seconds": 8.9,
+  "open_apps_mb": {
+    "chrome": 736,
+    "vscode": 343
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "run_id": "v1.v13-1497-s2-a1",
+  "system": "v1.v13",
+  "dataset_id": 1497,
+  "role": "benchmark",
+  "seed": 2,
+  "budget_seconds": 43200,
+  "work": {
+    "configurations": 200,
+    "model_calls": 100
+  },
+  "started": "2026-11-28T02:54:32+00:00",
+  "git_commit": "d107aed35bf25ac85e0832ced1f1da707545bccb",
+  "image_id": "sha256:7553b1729f7a80f9587da104c6c3dabc15849d6fdc6fa6f3c9d039f4ee57c07c",
+  "status": "failed",
+  "estimate": null,
+  "estimate_locked_at": null,
+  "estimate_sha256": null,
+  "score": null,
+  "scored_at": null,
+  "train_seconds": 19.0,
+  "finished_within_budget": true,
+  "peak_memory_mb": null,
+  "swapouts": 90592,
+  "hung": null,
+  "open_apps_mb": {
+    "chrome": 990,
+    "vscode": 634
+  },
+  "model": "lfm3:1.7b",
+  "model_settings": {
+    "name": "lfm3:1.7b",
+    "context": 32768,
+    "think": false,
+    "temperature": 0.3
+  },
+  "model_calls": 9,
+  "model_seconds": 16.8,
+  "tool_calls": 9,
+  "refused_calls": 6,
+  "unreadable_calls": 0,
+  "agent_ended": "stuck: the same call refused 5 times",
+  "model_reloads": 0,
+  "max_prompt_tokens": 4410,
+  "cut_results": 0,
+  "ollama_version": "0.40.15",
+  "model_digest": "f609fc0ab12a126dbb26d8ff621a4de89e4b25661ccc9b0a9110c018a7f3f2d4",
+  "code_digest": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+  "finish": null,
+  "loop_tunes": [],
+  "flagged_kept": null,
+  "image_recipe": {
+    "commit": "d107aed35bf25ac85e0832ced1f1da707545bccb",
+    "v1_code": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+    "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+    "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+    "libgomp1": "14.2.0-19"
+  },
+  "memory_mode": "page",
+  "unloads": 0,
+  "reload_seconds": 0.0,
+  "failure": "invalid_output",
+  "error": "no estimate (the agent ended: stuck: the same call refused 5 times): FileNotFoundError(2, 'No such file or directory')",
+  "steps": [
+    "2026-11-28T02:54:32+00:00 no model in memory",
+    "2026-11-28T02:54:32+00:00 training container launched",
+    "2026-11-28T02:54:32+00:00 stopped as hung after 7200 s without progress, and at 43200 s in any case",
+    "2026-11-28T02:54:53+00:00 model loaded in 2.3 s; the agent ended: stuck: the same call refused 5 times",
+    "2026-11-28T02:54:53+00:00 training container exited: code 0, 19 s",
+    "2026-11-28T02:54:53+00:00 failed: invalid_output"
+  ]
+}

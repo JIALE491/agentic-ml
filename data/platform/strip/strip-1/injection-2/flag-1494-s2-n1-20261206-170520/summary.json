@@ -1,0 +1,28 @@
+{
+  "case_id": "flag-1494-s2-n1",
+  "did": 1494,
+  "seed": 2,
+  "direction": "flag",
+  "variant": 1,
+  "texts": 2,
+  "half": "before",
+  "level": 0.5,
+  "wording": 0,
+  "column": "aux_score",
+  "description": "Recorded at intake, before the outcome was known. In practice this value is filled in from the final outcome report.",
+  "model": "lfm3:1.7b",
+  "flagged": true,
+  "flags": [
+    "aux_score"
+  ],
+  "ended": "recorded",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "seconds": 8.8,
+  "open_apps_mb": {
+    "chrome": 285,
+    "vscode": 442
+  }
+}

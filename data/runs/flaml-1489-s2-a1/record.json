@@ -1,0 +1,21 @@
+{
+  "run_id": "flaml-1489-s2-a1",
+  "system": "flaml",
+  "dataset_id": 1489,
+  "role": "dev",
+  "seed": 2,
+  "budget_seconds": 900,
+  "started": "2026-11-06T21:41:07+00:00",
+  "git_commit": "1dbd82ee55351bb5389611318b4b2e6499bfc4e3",
+  "image_id": "sha256:4081264a4d085a8ecd5e30fbb974da16a7ab16eb14221081d30258ae07ed9a3e",
+  "status": "scored",
+  "estimate": 0.9635845111668949,
+  "estimate_locked_at": "2026-11-06T21:55:11+00:00",
+  "estimate_sha256": "7c09c6df2d9848d303d82bfb3868fb302ead2f598e2f7d299c0fc5dae337c4e7",
+  "score": 0.9684687546322766,
+  "scored_at": "2026-11-06T21:55:14+00:00",
+  "train_seconds": 844.3,
+  "finished_within_budget": true,
+  "peak_memory_mb": 1128.6,
+  "error": null
+}

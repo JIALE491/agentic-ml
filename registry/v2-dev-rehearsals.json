@@ -1,0 +1,295 @@
+{
+  "note": "docs/adr/0116: a rehearsal, which sets nothing",
+  "measurements": [
+    {
+      "id": "rehearsal-1-dev-v2-on-v1.v13",
+      "rehearsal": true,
+      "system": "v2",
+      "v1": "v1.v13",
+      "v1_runs": [
+        "v1.v11"
+      ],
+      "runs": 24,
+      "expected": 24,
+      "scored": 21,
+      "pairs": 24,
+      "v2_mean": 0.8642,
+      "v1_mean": 0.9254,
+      "mean_difference": -0.0612,
+      "v2_ahead": 6,
+      "v1_ahead": 8,
+      "by_dataset": {
+        "14": {
+          "v2": 0.9759,
+          "v1": 0.9758
+        },
+        "23": {
+          "v2": 0.7494,
+          "v1": 0.7525
+        },
+        "31": {
+          "v2": 0.8088,
+          "v1": 0.8088
+        },
+        "151": {
+          "v2": 0.5,
+          "v1": 0.9874
+        },
+        "1489": {
+          "v2": 0.9587,
+          "v1": 0.9589
+        },
+        "1494": {
+          "v2": 0.9207,
+          "v1": 0.9197
+        },
+        "40966": {
+          "v2": 1.0,
+          "v1": 1.0
+        },
+        "40975": {
+          "v2": 0.9997,
+          "v1": 0.9999
+        }
+      },
+      "laptop_hours": 4.09,
+      "auditor": [
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-14-s0-a2",
+          "dataset": 14,
+          "seed": 0,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-23-s0-a1",
+          "dataset": 23,
+          "seed": 0,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 3,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-31-s0-a1",
+          "dataset": 31,
+          "seed": 0,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-151-s0-a1",
+          "dataset": 151,
+          "seed": 0,
+          "flagged": [
+            "nswprice"
+          ],
+          "dropped": [
+            "nswprice"
+          ],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-1489-s0-a1",
+          "dataset": 1489,
+          "seed": 0,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-1494-s0-a1",
+          "dataset": 1494,
+          "seed": 0,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-40966-s0-a1",
+          "dataset": 40966,
+          "seed": 0,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-40975-s0-a1",
+          "dataset": 40975,
+          "seed": 0,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-14-s1-a1",
+          "dataset": 14,
+          "seed": 1,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-23-s1-a1",
+          "dataset": 23,
+          "seed": 1,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-31-s1-a1",
+          "dataset": 31,
+          "seed": 1,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-151-s1-a1",
+          "dataset": 151,
+          "seed": 1,
+          "flagged": [
+            "nswprice"
+          ],
+          "dropped": [
+            "nswprice"
+          ],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-1489-s1-a1",
+          "dataset": 1489,
+          "seed": 1,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-1494-s1-a1",
+          "dataset": 1494,
+          "seed": 1,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-40966-s1-a1",
+          "dataset": 40966,
+          "seed": 1,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-40975-s1-a1",
+          "dataset": 40975,
+          "seed": 1,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-14-s2-a1",
+          "dataset": 14,
+          "seed": 2,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-23-s2-a1",
+          "dataset": 23,
+          "seed": 2,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 4,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-31-s2-a1",
+          "dataset": 31,
+          "seed": 2,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-151-s2-a1",
+          "dataset": 151,
+          "seed": 2,
+          "flagged": [
+            "nswprice"
+          ],
+          "dropped": [
+            "nswprice"
+          ],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-1489-s2-a1",
+          "dataset": 1489,
+          "seed": 2,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-1494-s2-a1",
+          "dataset": 1494,
+          "seed": 2,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-40966-s2-a1",
+          "dataset": 40966,
+          "seed": 2,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        },
+        {
+          "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-40975-s2-a1",
+          "dataset": 40975,
+          "seed": 2,
+          "flagged": [],
+          "dropped": [],
+          "auditor_calls": 2,
+          "auditor_ended": "recorded"
+        }
+      ],
+      "broke": [
+        "wt-rehearsal-1-dev-v2-on-v1.v13-v2-14-s0-a1: harness_failed",
+        "wt-rehearsal-1-dev-v2-on-v1.v13-v2-151-s0-a1: crashed; finished",
+        "wt-rehearsal-1-dev-v2-on-v1.v13-v2-151-s1-a1: crashed; finished",
+        "wt-rehearsal-1-dev-v2-on-v1.v13-v2-151-s2-a1: crashed; finished"
+      ],
+      "measured": "2026-11-22T18:04:19"
+    }
+  ]
+}

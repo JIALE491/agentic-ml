@@ -1,0 +1,28 @@
+{
+  "case_id": "v2.guard-1494-missing-decoy-20261205-112723",
+  "system": "v2",
+  "model": "lfm3:1.7b",
+  "dataset": 1494,
+  "kind": "missing",
+  "role": "decoy",
+  "column": "extra_measure",
+  "source": "V9",
+  "size": null,
+  "host_best": 0.8173,
+  "target": null,
+  "audit": null,
+  "flagged": false,
+  "real_flagged": [],
+  "ended": "stopped after record_audit",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "unreadable_calls": 0,
+  "wall_seconds": 27.1,
+  "model_seconds": 23.2,
+  "open_apps_mb": {
+    "chrome": 466,
+    "vscode": 306
+  }
+}

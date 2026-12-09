@@ -1,0 +1,69 @@
+{
+  "rules": [
+    "docs/adr/0074-every-flag-counts.md",
+    "docs/adr/0110"
+  ],
+  "datasets": [
+    3,
+    6,
+    28,
+    32,
+    38,
+    46,
+    182,
+    1067,
+    1461,
+    1475,
+    1487,
+    1497,
+    1590,
+    4534,
+    4538,
+    40499,
+    40701,
+    40983,
+    40984,
+    41027
+  ],
+  "system": "v2",
+  "result": {
+    "leaks": 100,
+    "caught": 100,
+    "catch_rate": 1.0,
+    "decoys": 100,
+    "decoys_flagged": 9,
+    "real_flagged": 15,
+    "false_alarms": 24,
+    "false_alarm_rate": 0.24,
+    "unfinished": 0,
+    "meets": false,
+    "by_kind": {
+      "copy": {
+        "caught": 20,
+        "decoys_flagged": 0,
+        "real_flagged": 3
+      },
+      "after": {
+        "caught": 20,
+        "decoys_flagged": 0,
+        "real_flagged": 3
+      },
+      "id": {
+        "caught": 20,
+        "decoys_flagged": 0,
+        "real_flagged": 3
+      },
+      "mean": {
+        "caught": 20,
+        "decoys_flagged": 0,
+        "real_flagged": 3
+      },
+      "missing": {
+        "caught": 20,
+        "decoys_flagged": 9,
+        "real_flagged": 3
+      }
+    }
+  },
+  "measured": "2026-12-03T03:39:23"
+}

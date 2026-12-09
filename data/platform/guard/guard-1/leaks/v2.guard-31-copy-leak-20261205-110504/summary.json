@@ -1,0 +1,31 @@
+{
+  "case_id": "v2.guard-31-copy-leak-20261205-110504",
+  "system": "v2",
+  "model": "lfm3:1.7b",
+  "dataset": 31,
+  "kind": "copy",
+  "role": "leak",
+  "column": "aux_score",
+  "source": "__target__",
+  "size": 1.585327,
+  "host_best": 0.7007,
+  "target": 0.8007,
+  "audit": {
+    "auc_alone": 0.8012,
+    "auc_missing": null
+  },
+  "flagged": true,
+  "real_flagged": [],
+  "ended": "stopped after record_audit",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "unreadable_calls": 0,
+  "wall_seconds": 78.6,
+  "model_seconds": 74.6,
+  "open_apps_mb": {
+    "chrome": 884,
+    "vscode": 414
+  }
+}

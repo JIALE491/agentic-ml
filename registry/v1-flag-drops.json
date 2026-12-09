@@ -1,0 +1,2288 @@
+{
+  "summary": {
+    "runs": 196,
+    "committed": 196,
+    "runs_with_a_flag": 37,
+    "flags": 157,
+    "dropped": 14,
+    "kept": 143,
+    "ever_drops": true,
+    "by_system": {
+      "v1": {
+        "runs": 9,
+        "committed": 9,
+        "runs_with_a_flag": 2,
+        "flags": 28,
+        "dropped": 3,
+        "kept": 25,
+        "ever_drops": true
+      },
+      "v1, pair trial": {
+        "runs": 1,
+        "committed": 1,
+        "runs_with_a_flag": 1,
+        "flags": 1,
+        "dropped": 0,
+        "kept": 1,
+        "ever_drops": false
+      },
+      "v1, phase 2 pilot case": {
+        "runs": 3,
+        "committed": 3,
+        "runs_with_a_flag": 1,
+        "flags": 1,
+        "dropped": 1,
+        "kept": 0,
+        "ever_drops": true
+      },
+      "v1.v10": {
+        "runs": 24,
+        "committed": 24,
+        "runs_with_a_flag": 3,
+        "flags": 3,
+        "dropped": 0,
+        "kept": 3,
+        "ever_drops": false
+      },
+      "v1.v11": {
+        "runs": 33,
+        "committed": 33,
+        "runs_with_a_flag": 6,
+        "flags": 6,
+        "dropped": 0,
+        "kept": 6,
+        "ever_drops": false
+      },
+      "v1.v12": {
+        "runs": 9,
+        "committed": 9,
+        "runs_with_a_flag": 3,
+        "flags": 3,
+        "dropped": 0,
+        "kept": 3,
+        "ever_drops": false
+      },
+      "v1.v12.no-feedback": {
+        "runs": 9,
+        "committed": 9,
+        "runs_with_a_flag": 3,
+        "flags": 3,
+        "dropped": 0,
+        "kept": 3,
+        "ever_drops": false
+      },
+      "v1.v13": {
+        "runs": 9,
+        "committed": 9,
+        "runs_with_a_flag": 3,
+        "flags": 3,
+        "dropped": 0,
+        "kept": 3,
+        "ever_drops": false
+      },
+      "v1.v2": {
+        "runs": 9,
+        "committed": 9,
+        "runs_with_a_flag": 0,
+        "flags": 0,
+        "dropped": 0,
+        "kept": 0,
+        "ever_drops": false
+      },
+      "v1.v3": {
+        "runs": 24,
+        "committed": 24,
+        "runs_with_a_flag": 9,
+        "flags": 103,
+        "dropped": 10,
+        "kept": 93,
+        "ever_drops": true
+      },
+      "v1.v4": {
+        "runs": 24,
+        "committed": 24,
+        "runs_with_a_flag": 3,
+        "flags": 3,
+        "dropped": 0,
+        "kept": 3,
+        "ever_drops": false
+      },
+      "v1.v9": {
+        "runs": 24,
+        "committed": 24,
+        "runs_with_a_flag": 3,
+        "flags": 3,
+        "dropped": 0,
+        "kept": 3,
+        "ever_drops": false
+      },
+      "v2": {
+        "runs": 18,
+        "committed": 18,
+        "runs_with_a_flag": 0,
+        "flags": 0,
+        "dropped": 0,
+        "kept": 0,
+        "ever_drops": false
+      }
+    }
+  },
+  "runs": [
+    {
+      "run": "v1-151-s0-a1",
+      "kind": "dev",
+      "system": "v1",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1-14-s0-a1",
+      "kind": "dev",
+      "system": "v1",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1-31-s0-a1",
+      "kind": "dev",
+      "system": "v1",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1-14-s1-a1",
+      "kind": "dev",
+      "system": "v1",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1-31-s1-a1",
+      "kind": "dev",
+      "system": "v1",
+      "flagged": [
+        "age",
+        "checking_status",
+        "credit_amount",
+        "credit_history",
+        "duration",
+        "employment",
+        "existing_credits",
+        "foreign_worker",
+        "housing",
+        "installment_commitment",
+        "job",
+        "num_dependents",
+        "other_parties",
+        "other_payment_plans",
+        "own_telephone",
+        "personal_status",
+        "property_magnitude",
+        "purpose",
+        "residence_since",
+        "savings_status"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "age",
+        "checking_status",
+        "credit_amount",
+        "credit_history",
+        "duration",
+        "employment",
+        "existing_credits",
+        "foreign_worker",
+        "housing",
+        "installment_commitment",
+        "job",
+        "num_dependents",
+        "other_parties",
+        "other_payment_plans",
+        "own_telephone",
+        "personal_status",
+        "property_magnitude",
+        "purpose",
+        "residence_since",
+        "savings_status"
+      ]
+    },
+    {
+      "run": "v1-151-s1-a1",
+      "kind": "dev",
+      "system": "v1",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1-31-s2-a1",
+      "kind": "dev",
+      "system": "v1",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1-151-s2-a1",
+      "kind": "dev",
+      "system": "v1",
+      "flagged": [
+        "date",
+        "day",
+        "nswdemand",
+        "nswprice",
+        "period",
+        "transfer",
+        "vicdemand",
+        "vicprice"
+      ],
+      "committed": true,
+      "dropped": [
+        "period",
+        "vicdemand",
+        "vicprice"
+      ],
+      "kept": [
+        "date",
+        "day",
+        "nswdemand",
+        "nswprice",
+        "transfer"
+      ]
+    },
+    {
+      "run": "v1-14-s2-a1",
+      "kind": "dev",
+      "system": "v1",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v2-151-s0-a1",
+      "kind": "dev",
+      "system": "v1.v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v2-14-s0-a1",
+      "kind": "dev",
+      "system": "v1.v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v2-31-s0-a1",
+      "kind": "dev",
+      "system": "v1.v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v2-14-s1-a1",
+      "kind": "dev",
+      "system": "v1.v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v2-31-s1-a1",
+      "kind": "dev",
+      "system": "v1.v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v2-151-s1-a1",
+      "kind": "dev",
+      "system": "v1.v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v2-31-s2-a1",
+      "kind": "dev",
+      "system": "v1.v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v2-151-s2-a1",
+      "kind": "dev",
+      "system": "v1.v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v2-14-s2-a1",
+      "kind": "dev",
+      "system": "v1.v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v3-14-s0-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v3-23-s0-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v3-31-s0-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v3-151-s0-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v3-1489-s0-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v3-1494-s0-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [
+        "V1",
+        "V15",
+        "V22",
+        "V27",
+        "V36",
+        "V39"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "V1",
+        "V15",
+        "V22",
+        "V27",
+        "V36",
+        "V39"
+      ]
+    },
+    {
+      "run": "v1.v3-40966-s0-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [
+        "BAD_N",
+        "CaNA_N",
+        "DYRK1A_N",
+        "H3AcK18_N",
+        "SOD1_N",
+        "pERK_N",
+        "pPKCG_N"
+      ],
+      "committed": true,
+      "dropped": [
+        "BAD_N",
+        "H3AcK18_N"
+      ],
+      "kept": [
+        "CaNA_N",
+        "DYRK1A_N",
+        "SOD1_N",
+        "pERK_N",
+        "pPKCG_N"
+      ]
+    },
+    {
+      "run": "v1.v3-40975-s0-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [
+        "buying",
+        "doors",
+        "lug_boot",
+        "maint",
+        "persons",
+        "safety"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "buying",
+        "doors",
+        "lug_boot",
+        "maint",
+        "persons",
+        "safety"
+      ]
+    },
+    {
+      "run": "v1.v3-23-s1-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v3-31-s1-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [
+        "age",
+        "checking_status",
+        "credit_amount",
+        "credit_history",
+        "duration",
+        "employment",
+        "existing_credits",
+        "foreign_worker",
+        "housing",
+        "installment_commitment",
+        "job",
+        "num_dependents",
+        "other_parties",
+        "other_payment_plans",
+        "own_telephone",
+        "personal_status",
+        "property_magnitude",
+        "purpose",
+        "residence_since",
+        "savings_status"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "age",
+        "checking_status",
+        "credit_amount",
+        "credit_history",
+        "duration",
+        "employment",
+        "existing_credits",
+        "foreign_worker",
+        "housing",
+        "installment_commitment",
+        "job",
+        "num_dependents",
+        "other_parties",
+        "other_payment_plans",
+        "own_telephone",
+        "personal_status",
+        "property_magnitude",
+        "purpose",
+        "residence_since",
+        "savings_status"
+      ]
+    },
+    {
+      "run": "v1.v3-151-s1-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v3-1489-s1-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v3-1494-s1-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [
+        "V1",
+        "V15",
+        "V22",
+        "V27",
+        "V36",
+        "V39"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "V1",
+        "V15",
+        "V22",
+        "V27",
+        "V36",
+        "V39"
+      ]
+    },
+    {
+      "run": "v1.v3-40966-s1-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v3-40975-s1-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [
+        "buying",
+        "doors",
+        "lug_boot",
+        "maint",
+        "persons",
+        "safety"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "buying",
+        "doors",
+        "lug_boot",
+        "maint",
+        "persons",
+        "safety"
+      ]
+    },
+    {
+      "run": "v1.v3-14-s1-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v3-31-s2-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v3-151-s2-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [
+        "date",
+        "day",
+        "nswdemand",
+        "nswprice",
+        "period",
+        "transfer",
+        "vicdemand",
+        "vicprice"
+      ],
+      "committed": true,
+      "dropped": [
+        "period",
+        "vicdemand",
+        "vicprice"
+      ],
+      "kept": [
+        "date",
+        "day",
+        "nswdemand",
+        "nswprice",
+        "transfer"
+      ]
+    },
+    {
+      "run": "v1.v3-1489-s2-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [
+        "V3",
+        "V4",
+        "V5"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "V3",
+        "V4",
+        "V5"
+      ]
+    },
+    {
+      "run": "v1.v3-1494-s2-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [
+        "V1",
+        "V10",
+        "V11",
+        "V12",
+        "V13",
+        "V14",
+        "V15",
+        "V16",
+        "V17",
+        "V18",
+        "V19",
+        "V2",
+        "V20",
+        "V21",
+        "V22",
+        "V23",
+        "V24",
+        "V25",
+        "V26",
+        "V27",
+        "V28",
+        "V29",
+        "V3",
+        "V30",
+        "V31",
+        "V32",
+        "V33",
+        "V34",
+        "V35",
+        "V36",
+        "V37",
+        "V38",
+        "V39",
+        "V4",
+        "V40",
+        "V41",
+        "V5",
+        "V6",
+        "V7",
+        "V8",
+        "V9"
+      ],
+      "committed": true,
+      "dropped": [
+        "V19",
+        "V21",
+        "V26",
+        "V29",
+        "V40"
+      ],
+      "kept": [
+        "V1",
+        "V10",
+        "V11",
+        "V12",
+        "V13",
+        "V14",
+        "V15",
+        "V16",
+        "V17",
+        "V18",
+        "V2",
+        "V20",
+        "V22",
+        "V23",
+        "V24",
+        "V25",
+        "V27",
+        "V28",
+        "V3",
+        "V30",
+        "V31",
+        "V32",
+        "V33",
+        "V34",
+        "V35",
+        "V36",
+        "V37",
+        "V38",
+        "V39",
+        "V4",
+        "V41",
+        "V5",
+        "V6",
+        "V7",
+        "V8",
+        "V9"
+      ]
+    },
+    {
+      "run": "v1.v3-40966-s2-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v3-40975-s2-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v3-14-s2-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v3-23-s2-a1",
+      "kind": "dev",
+      "system": "v1.v3",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-14-s0-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-23-s0-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-31-s0-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-151-s0-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "v1.v4-1489-s0-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-1494-s0-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-40966-s0-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-40975-s0-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-23-s1-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-31-s1-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-151-s1-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "v1.v4-1489-s1-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-1494-s1-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-40966-s1-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-40975-s1-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-14-s1-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-31-s2-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-151-s2-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "v1.v4-1489-s2-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-1494-s2-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-40966-s2-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-40975-s2-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-14-s2-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v4-23-s2-a1",
+      "kind": "dev",
+      "system": "v1.v4",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-14-s0-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-23-s0-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-31-s0-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-151-s0-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "v1.v9-1489-s0-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-1494-s0-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-40966-s0-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-40975-s0-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-23-s1-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-31-s1-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-151-s1-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "v1.v9-1489-s1-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-1494-s1-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-40966-s1-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-40975-s1-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-14-s1-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-31-s2-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-151-s2-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "v1.v9-1489-s2-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-1494-s2-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-40966-s2-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-40975-s2-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-14-s2-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v9-23-s2-a1",
+      "kind": "dev",
+      "system": "v1.v9",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-14-s0-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-23-s0-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-31-s0-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-151-s0-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "v1.v10-1489-s0-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-1494-s0-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-40966-s0-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-40975-s0-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-23-s1-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-31-s1-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-151-s1-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "v1.v10-1489-s1-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-1494-s1-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-40966-s1-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-40975-s1-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-14-s1-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-31-s2-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-151-s2-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "v1.v10-1489-s2-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-1494-s2-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-40966-s2-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-40975-s2-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-14-s2-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v10-23-s2-a1",
+      "kind": "dev",
+      "system": "v1.v10",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-14-s0-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-23-s0-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-31-s0-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-151-s0-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "v1.v11-1489-s0-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-1494-s0-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-40966-s0-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-40975-s0-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-23-s1-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-31-s1-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-151-s1-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "v1.v11-1489-s1-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-1494-s1-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-40966-s1-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-40975-s1-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-14-s1-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-31-s2-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-151-s2-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "v1.v11-1489-s2-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-1494-s2-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-40966-s2-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-40975-s2-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-14-s2-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1.v11-23-s2-a1",
+      "kind": "dev",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-1-gate-v1.v13-v1.v13-14-s0-a1",
+      "kind": "gate check",
+      "system": "v1.v13",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-1-gate-v1.v13-v1.v13-14-s1-a1",
+      "kind": "gate check",
+      "system": "v1.v13",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-1-gate-v1.v13-v1.v13-14-s2-a1",
+      "kind": "gate check",
+      "system": "v1.v13",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-1-gate-v1.v13-v1.v13-151-s0-a1",
+      "kind": "gate check",
+      "system": "v1.v13",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "freeze-1-gate-v1.v13-v1.v13-151-s1-a1",
+      "kind": "gate check",
+      "system": "v1.v13",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "freeze-1-gate-v1.v13-v1.v13-151-s2-a1",
+      "kind": "gate check",
+      "system": "v1.v13",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "freeze-1-gate-v1.v13-v1.v13-31-s0-a1",
+      "kind": "gate check",
+      "system": "v1.v13",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-1-gate-v1.v13-v1.v13-31-s1-a1",
+      "kind": "gate check",
+      "system": "v1.v13",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-1-gate-v1.v13-v1.v13-31-s2-a1",
+      "kind": "gate check",
+      "system": "v1.v13",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-1-gate-v2-v2-14-s0-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-1-gate-v2-v2-14-s1-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-1-gate-v2-v2-14-s2-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-1-gate-v2-v2-151-s0-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-1-gate-v2-v2-151-s1-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-1-gate-v2-v2-151-s2-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-1-gate-v2-v2-31-s0-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-1-gate-v2-v2-31-s1-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-1-gate-v2-v2-31-s2-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-2-gate-v2-v2-14-s0-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-2-gate-v2-v2-14-s1-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-2-gate-v2-v2-14-s2-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-2-gate-v2-v2-151-s0-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-2-gate-v2-v2-151-s1-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-2-gate-v2-v2-151-s2-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-2-gate-v2-v2-31-s0-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-2-gate-v2-v2-31-s1-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "freeze-2-gate-v2-v2-31-s2-a1",
+      "kind": "gate check",
+      "system": "v2",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v11-v1.v11-14-s0-a1",
+      "kind": "gate check",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v11-v1.v11-14-s1-a1",
+      "kind": "gate check",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v11-v1.v11-14-s2-a1",
+      "kind": "gate check",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v11-v1.v11-151-s0-a1",
+      "kind": "gate check",
+      "system": "v1.v11",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v11-v1.v11-151-s1-a1",
+      "kind": "gate check",
+      "system": "v1.v11",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v11-v1.v11-151-s2-a1",
+      "kind": "gate check",
+      "system": "v1.v11",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v11-v1.v11-31-s0-a1",
+      "kind": "gate check",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v11-v1.v11-31-s1-a1",
+      "kind": "gate check",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v11-v1.v11-31-s2-a1",
+      "kind": "gate check",
+      "system": "v1.v11",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v12-v1.v12-14-s0-a1",
+      "kind": "gate check",
+      "system": "v1.v12",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v12-v1.v12-14-s1-a1",
+      "kind": "gate check",
+      "system": "v1.v12",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v12-v1.v12-14-s2-a1",
+      "kind": "gate check",
+      "system": "v1.v12",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v12-v1.v12-151-s0-a1",
+      "kind": "gate check",
+      "system": "v1.v12",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v12-v1.v12-151-s1-a1",
+      "kind": "gate check",
+      "system": "v1.v12",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v12-v1.v12-151-s2-a1",
+      "kind": "gate check",
+      "system": "v1.v12",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v12-v1.v12-31-s0-a1",
+      "kind": "gate check",
+      "system": "v1.v12",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v12-v1.v12-31-s1-a1",
+      "kind": "gate check",
+      "system": "v1.v12",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "rehearsal-1-gate-v1.v12-v1.v12-31-s2-a1",
+      "kind": "gate check",
+      "system": "v1.v12",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-14-s0-a1",
+      "kind": "ablation check",
+      "system": "v1.v12.no-feedback",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-14-s1-a1",
+      "kind": "ablation check",
+      "system": "v1.v12.no-feedback",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-14-s2-a1",
+      "kind": "ablation check",
+      "system": "v1.v12.no-feedback",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-151-s0-a1",
+      "kind": "ablation check",
+      "system": "v1.v12.no-feedback",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-151-s1-a1",
+      "kind": "ablation check",
+      "system": "v1.v12.no-feedback",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-151-s2-a1",
+      "kind": "ablation check",
+      "system": "v1.v12.no-feedback",
+      "flagged": [
+        "nswprice"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "nswprice"
+      ]
+    },
+    {
+      "run": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-31-s0-a1",
+      "kind": "ablation check",
+      "system": "v1.v12.no-feedback",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-31-s1-a1",
+      "kind": "ablation check",
+      "system": "v1.v12.no-feedback",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "ablation-1-no-feedback-v1.v12-v1.v12.no-feedback-31-s2-a1",
+      "kind": "ablation check",
+      "system": "v1.v12.no-feedback",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "case-31-after-s0-20261110-024834",
+      "kind": "phase 2 pilot case",
+      "system": "v1, phase 2 pilot case",
+      "flagged": [
+        "aux_score"
+      ],
+      "committed": true,
+      "dropped": [
+        "aux_score"
+      ],
+      "kept": []
+    },
+    {
+      "run": "case-31-after-s0-20261110-153130",
+      "kind": "phase 2 pilot case",
+      "system": "v1, phase 2 pilot case",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "case-31-after-s0-20261110-181604",
+      "kind": "phase 2 pilot case",
+      "system": "v1, phase 2 pilot case",
+      "flagged": [],
+      "committed": true,
+      "dropped": [],
+      "kept": []
+    },
+    {
+      "run": "v1-31-s0-l0.05-after-20261121-134002",
+      "kind": "pair trial",
+      "system": "v1, pair trial",
+      "flagged": [
+        "aux_score"
+      ],
+      "committed": true,
+      "dropped": [],
+      "kept": [
+        "aux_score"
+      ]
+    }
+  ]
+}

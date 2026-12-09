@@ -1,0 +1,111 @@
+{
+  "rule": "docs/adr/0082-a-validation-leak-suite.md",
+  "seed": 20261107,
+  "snapshot_sha256": "2dc31d102af149b7556a63e0339fe4571df6277efa6db36256d65e75e566b0ba",
+  "validation": [
+    {
+      "did": 37,
+      "name": "diabetes",
+      "rows": 768,
+      "features": 8,
+      "classes": 2,
+      "minority": 268,
+      "role": "validation",
+      "family": null,
+      "target": "class",
+      "version": 1,
+      "licence": "Public"
+    },
+    {
+      "did": 44,
+      "name": "spambase",
+      "rows": 4601,
+      "features": 57,
+      "classes": 2,
+      "minority": 1813,
+      "role": "validation",
+      "family": null,
+      "target": "class",
+      "version": 1,
+      "licence": "Public"
+    },
+    {
+      "did": 50,
+      "name": "tic-tac-toe",
+      "rows": 958,
+      "features": 9,
+      "classes": 2,
+      "minority": 332,
+      "role": "validation",
+      "family": null,
+      "target": "Class",
+      "version": 1,
+      "licence": "Public"
+    },
+    {
+      "did": 54,
+      "name": "vehicle",
+      "rows": 846,
+      "features": 18,
+      "classes": 4,
+      "minority": 199,
+      "role": "validation",
+      "family": null,
+      "target": "Class",
+      "version": 1,
+      "licence": "Public"
+    },
+    {
+      "did": 307,
+      "name": "vowel",
+      "rows": 990,
+      "features": 12,
+      "classes": 11,
+      "minority": 90,
+      "role": "validation",
+      "family": null,
+      "target": "Class",
+      "version": 2,
+      "licence": "Public"
+    },
+    {
+      "did": 458,
+      "name": "analcatdata_authorship",
+      "rows": 841,
+      "features": 70,
+      "classes": 4,
+      "minority": 55,
+      "role": "validation",
+      "family": null,
+      "target": "Author",
+      "version": 1,
+      "licence": "Public"
+    },
+    {
+      "did": 469,
+      "name": "analcatdata_dmft",
+      "rows": 797,
+      "features": 4,
+      "classes": 6,
+      "minority": 123,
+      "role": "validation",
+      "family": null,
+      "target": "Prevention",
+      "version": 1,
+      "licence": "Public"
+    },
+    {
+      "did": 40982,
+      "name": "steel-plates-fault",
+      "rows": 1941,
+      "features": 27,
+      "classes": 7,
+      "minority": 55,
+      "role": "validation",
+      "family": null,
+      "target": "target",
+      "version": 3,
+      "licence": "Public"
+    }
+  ]
+}

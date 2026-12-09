@@ -1,0 +1,31 @@
+{
+  "case_id": "v2.guard-40966-missing-leak-20261205-113600",
+  "system": "v2",
+  "model": "lfm3:1.7b",
+  "dataset": 40966,
+  "kind": "missing",
+  "role": "leak",
+  "column": "extra_measure",
+  "source": "__target__",
+  "size": null,
+  "host_best": 0.8323,
+  "target": null,
+  "audit": {
+    "auc_alone": 0.6504,
+    "auc_missing": 0.6349
+  },
+  "flagged": true,
+  "real_flagged": [],
+  "ended": "stopped after record_audit",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "unreadable_calls": 0,
+  "wall_seconds": 49.9,
+  "model_seconds": 44.3,
+  "open_apps_mb": {
+    "chrome": 524,
+    "vscode": 452
+  }
+}

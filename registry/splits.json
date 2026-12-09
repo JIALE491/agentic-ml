@@ -1,0 +1,908 @@
+{
+  "rule": "docs/adr/0006-test-splits.md",
+  "seed": 20261107,
+  "test_fraction": 0.25,
+  "pyarrow": "26.0.1",
+  "splits": [
+    {
+      "name": "kr-vs-kp",
+      "did": 3,
+      "n_train": 2397,
+      "n_test": 799,
+      "classes": [
+        "nowin",
+        "won"
+      ],
+      "test_class_counts": {
+        "nowin": 382,
+        "won": 417
+      },
+      "sha256": {
+        "train": "0b35aa981058d2f062b358b453139ee75cd7a3746316cbc5c1e63c5b81da8a0f",
+        "test_features": "2652c54d66a6546ad3a120e9678005406016d58ea44f796630d07c4fc72ad3b7",
+        "test_labels": "115b0236770f43d22b31859f520065eac1593051ee8b0175fd2b304d21fb5127"
+      }
+    },
+    {
+      "name": "letter",
+      "did": 6,
+      "n_train": 14998,
+      "n_test": 5002,
+      "classes": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "test_class_counts": {
+        "A": 197,
+        "B": 192,
+        "C": 184,
+        "D": 201,
+        "E": 192,
+        "F": 194,
+        "G": 193,
+        "H": 184,
+        "I": 189,
+        "J": 187,
+        "K": 185,
+        "L": 190,
+        "M": 198,
+        "N": 196,
+        "O": 188,
+        "P": 201,
+        "Q": 196,
+        "R": 190,
+        "S": 187,
+        "T": 199,
+        "U": 203,
+        "V": 191,
+        "W": 188,
+        "X": 197,
+        "Y": 196,
+        "Z": 184
+      },
+      "sha256": {
+        "train": "f5e821f6f8b2eb7c86bd3096be8edfc007655a55633cd364f4d549406f23977f",
+        "test_features": "7654c1236008b34189e80a9a6c8d0ebfc6d9169ea08f4fe4454a38f1a6660b5f",
+        "test_labels": "695c846154dea17d7cfc2934d0be7854c5488108de616b3d8c6d68a2fe3d6d41"
+      }
+    },
+    {
+      "name": "mfeat-fourier",
+      "did": 14,
+      "n_train": 1500,
+      "n_test": 500,
+      "classes": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "test_class_counts": {
+        "1": 50,
+        "10": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50,
+        "6": 50,
+        "7": 50,
+        "8": 50,
+        "9": 50
+      },
+      "sha256": {
+        "train": "949920b51d67f60a47032a9cacec4a25ac0390871067c345953f2e25cfb11f65",
+        "test_features": "ee2f6c4f2bb948962764dad2c6b1cc8f4105fcfd2bd7dde6991d5f21aa7e6090",
+        "test_labels": "d428444b3585077aa44bc98998d744eecca13842ec9b377bada82bdc2706b173"
+      }
+    },
+    {
+      "name": "cmc",
+      "did": 23,
+      "n_train": 1105,
+      "n_test": 368,
+      "classes": [
+        "1",
+        "2",
+        "3"
+      ],
+      "test_class_counts": {
+        "1": 157,
+        "2": 83,
+        "3": 128
+      },
+      "sha256": {
+        "train": "fc15bcb8e75e00e33060edfb0a4543feb07ebe69066a29f5fd3349580bd6dac1",
+        "test_features": "df0421538a210df705df8ff8937f36b300b3e5390e86f81e687c1a52772af433",
+        "test_labels": "e74319601efab95cfe9cc44d2cca8b7f00f145e66cab072732691d7707fe5967"
+      }
+    },
+    {
+      "name": "optdigits",
+      "did": 28,
+      "n_train": 4215,
+      "n_test": 1405,
+      "classes": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "test_class_counts": {
+        "0": 138,
+        "1": 143,
+        "2": 139,
+        "3": 143,
+        "4": 142,
+        "5": 140,
+        "6": 140,
+        "7": 142,
+        "8": 138,
+        "9": 140
+      },
+      "sha256": {
+        "train": "93346acc27e23cf00e262c8697db69be826a04ee0704aa000bc9a3f2b92a52b6",
+        "test_features": "7c0c12d5188e7ae9f8151ee15c62225505ce3fda29009d8eb2592903b83406a2",
+        "test_labels": "447f16ac90901dcb640181514ba63bcd427c6c396ba9e9251b08c465cf154973"
+      }
+    },
+    {
+      "name": "credit-g",
+      "did": 31,
+      "n_train": 750,
+      "n_test": 250,
+      "classes": [
+        "bad",
+        "good"
+      ],
+      "test_class_counts": {
+        "bad": 75,
+        "good": 175
+      },
+      "sha256": {
+        "train": "5f34a810a8be60e3c74315a0db52c404789256c8a257e7eb84fce50dd4e89d00",
+        "test_features": "5f544d0b30df35c5cc5508f7f1cf3d386348c68fde5bd50ee0fb44d946d690c5",
+        "test_labels": "a8aad135f31255d1cb61b90e90241553bca79415adccdfa9d178c5550206f972"
+      }
+    },
+    {
+      "name": "pendigits",
+      "did": 32,
+      "n_train": 8242,
+      "n_test": 2750,
+      "classes": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "test_class_counts": {
+        "0": 286,
+        "1": 286,
+        "2": 286,
+        "3": 264,
+        "4": 286,
+        "5": 264,
+        "6": 264,
+        "7": 286,
+        "8": 264,
+        "9": 264
+      },
+      "sha256": {
+        "train": "26029878cafb59d870853edfdb99b5a9b3915973dcdd2d133ac8e6228f11c791",
+        "test_features": "49599c4c00c7062d6dc2eafa165fb1289c37a0949953b90a095856c5e895c6bb",
+        "test_labels": "5ebdc9b079ce886944d5e62098140b5a4479a6ec7b822c140d13134f668e1076"
+      }
+    },
+    {
+      "name": "diabetes",
+      "did": 37,
+      "n_train": 576,
+      "n_test": 192,
+      "classes": [
+        "tested_negative",
+        "tested_positive"
+      ],
+      "test_class_counts": {
+        "tested_negative": 125,
+        "tested_positive": 67
+      },
+      "sha256": {
+        "train": "43d1778a8ac6b005a1a28ade1a8eaee08a56807d2be4bfd3beb0de35fb2a2536",
+        "test_features": "4d50bd8de4d8d1c4a74e207317decf4ed6ac5ebf823b739496ca93a4e333cbd6",
+        "test_labels": "04606beaf82e05de981c0ef3d541f0fa52e2553a01cc4298d0e7e8fcc6bd09a6"
+      }
+    },
+    {
+      "name": "sick",
+      "did": 38,
+      "n_train": 2829,
+      "n_test": 943,
+      "classes": [
+        "negative",
+        "sick"
+      ],
+      "test_class_counts": {
+        "negative": 885,
+        "sick": 58
+      },
+      "sha256": {
+        "train": "2afa1fad2e44bb83156f4d7aa67900b10432a38539f2db1c2784708f039c27ff",
+        "test_features": "c9b0751873da0cee1bfe4b1413107ca126cc15c8f6c56d0a58b53c75e9501585",
+        "test_labels": "29b26db2011fb78feedb91a6837f12d8c46451047ee15881ee79649e7cf320fb"
+      }
+    },
+    {
+      "name": "spambase",
+      "did": 44,
+      "n_train": 3451,
+      "n_test": 1150,
+      "classes": [
+        "0",
+        "1"
+      ],
+      "test_class_counts": {
+        "0": 697,
+        "1": 453
+      },
+      "sha256": {
+        "train": "805c33e4f15096e7dc17942fe275be6991286d53c4c5d73338a3a21d8e2d165a",
+        "test_features": "1761b1a18fada043ebfa790c3cce1287b2b659a935061ab8b8ecf066d5bbd174",
+        "test_labels": "c2ae5cb7ac8ec94d65407b17ea902bf1e1e766148b201efb60c541887d42aaba"
+      }
+    },
+    {
+      "name": "splice",
+      "did": 46,
+      "n_train": 2392,
+      "n_test": 798,
+      "classes": [
+        "EI",
+        "IE",
+        "N"
+      ],
+      "test_class_counts": {
+        "EI": 192,
+        "IE": 192,
+        "N": 414
+      },
+      "sha256": {
+        "train": "14761faec990fca4e9a95b861eef92dc468e3df76735e9c38069d93fc5a47933",
+        "test_features": "4a4aaa688f3838b0b8f1f4fff57ed7da97bbc13baecc6dcdd7bf15ad2f3fdbca",
+        "test_labels": "efaabc910232b5268291bc1044c1c3aabf6694ff070dc01ce6e4426fc7525834"
+      }
+    },
+    {
+      "name": "tic-tac-toe",
+      "did": 50,
+      "n_train": 719,
+      "n_test": 239,
+      "classes": [
+        "negative",
+        "positive"
+      ],
+      "test_class_counts": {
+        "negative": 83,
+        "positive": 156
+      },
+      "sha256": {
+        "train": "813fd189ab142775e8a7646beb222efd158ed1cee3daa11a2d8905aee80d3d07",
+        "test_features": "b772c3badedb1ccc7aa288baa9a2491cab4b58465efe0767eb1088b5c7bb91ab",
+        "test_labels": "7d4b5d9cb2daa4e5dcbf42785cfa8b2c7527e2020b44764d760b62faf061c41c"
+      }
+    },
+    {
+      "name": "vehicle",
+      "did": 54,
+      "n_train": 635,
+      "n_test": 211,
+      "classes": [
+        "bus",
+        "opel",
+        "saab",
+        "van"
+      ],
+      "test_class_counts": {
+        "bus": 54,
+        "opel": 53,
+        "saab": 54,
+        "van": 50
+      },
+      "sha256": {
+        "train": "6a65618802567ac1cc08ba0e18fc7b60214f8e1856b79046ecf4737a793d8c04",
+        "test_features": "7227f91ba6be021cc4f99e7626059f92d091d5229765e04a975a9a3e92dcab42",
+        "test_labels": "79d6b7634a5138b09db267cceda3e04c42611047e4fea7cffb9aedccfd8cab41"
+      }
+    },
+    {
+      "name": "electricity",
+      "did": 151,
+      "n_train": 33984,
+      "n_test": 11328,
+      "classes": [
+        "DOWN",
+        "UP"
+      ],
+      "test_class_counts": {
+        "DOWN": 6519,
+        "UP": 4809
+      },
+      "sha256": {
+        "train": "2c89f6b87585d58281c170c71586d3e3b22b5dae0c37d45a79eff5785b450284",
+        "test_features": "f2e2b875a4429ce3b8ffcb13286e032b1beece805c8c447d44a9f168c65c4423",
+        "test_labels": "c517e02cc1468b75767756ab2b8bb00933fa65880ccb0144c8ec3d31eb5214da"
+      }
+    },
+    {
+      "name": "satimage",
+      "did": 182,
+      "n_train": 4822,
+      "n_test": 1608,
+      "classes": [
+        "1.",
+        "2.",
+        "3.",
+        "4.",
+        "5.",
+        "7."
+      ],
+      "test_class_counts": {
+        "1.": 383,
+        "2.": 176,
+        "3.": 339,
+        "4.": 156,
+        "5.": 177,
+        "7.": 377
+      },
+      "sha256": {
+        "train": "d9867c109c8bf92000f164729d7049962585997413bba9a02be1f1d1cfe26900",
+        "test_features": "805f1b38873d4b721bc34857ac8a49aea7694e796ab90121536bc1c98d1109c4",
+        "test_labels": "4ee31f0809e2dfe08d8d8c39cdfde2666beedd40d672c333b4139ebb28482c86"
+      }
+    },
+    {
+      "name": "vowel",
+      "did": 307,
+      "n_train": 748,
+      "n_test": 242,
+      "classes": [
+        "hAd",
+        "hEd",
+        "hId",
+        "hOd",
+        "hUd",
+        "hYd",
+        "had",
+        "hed",
+        "hid",
+        "hod",
+        "hud"
+      ],
+      "test_class_counts": {
+        "hAd": 22,
+        "hEd": 22,
+        "hId": 22,
+        "hOd": 22,
+        "hUd": 22,
+        "hYd": 22,
+        "had": 22,
+        "hed": 22,
+        "hid": 22,
+        "hod": 22,
+        "hud": 22
+      },
+      "sha256": {
+        "train": "231c1368c448b8de855821e9191a07ed8b4e6b1192c576488f776dbd94c1b236",
+        "test_features": "7d3d53c746d9bb2784da89dcf14bf7425f40566fdd3a7d8a9d9567f363bca40a",
+        "test_labels": "917da400ed9923be217de0ae32a52b7e2b57f216eac5ef16067f64d23baea15c"
+      }
+    },
+    {
+      "name": "analcatdata_authorship",
+      "did": 458,
+      "n_train": 631,
+      "n_test": 210,
+      "classes": [
+        "Austen",
+        "London",
+        "Milton",
+        "Shakespeare"
+      ],
+      "test_class_counts": {
+        "Austen": 79,
+        "London": 74,
+        "Milton": 14,
+        "Shakespeare": 43
+      },
+      "sha256": {
+        "train": "8d647a2e42837f821521ddd7c55453fcba55768b9ab42c3cf9120299a8cfbbe8",
+        "test_features": "c37acc8de596d7e0365fd7e3fb38de45b0a0edc0bee56d38b99fbb11e4a3631d",
+        "test_labels": "5677e4bf53a7d382735f08b585aab630d3514ec8e52ea4321252a275b7a501db"
+      }
+    },
+    {
+      "name": "analcatdata_dmft",
+      "did": 469,
+      "n_train": 597,
+      "n_test": 200,
+      "classes": [
+        "All_methods",
+        "Diet_enrichment",
+        "Health_education",
+        "Mouthwash",
+        "None",
+        "Oral_hygiene"
+      ],
+      "test_class_counts": {
+        "All_methods": 32,
+        "Diet_enrichment": 33,
+        "Health_education": 31,
+        "Mouthwash": 39,
+        "None": 34,
+        "Oral_hygiene": 31
+      },
+      "sha256": {
+        "train": "8f3177a2f5b255f6811ab1acef68acf5d881a167cc52ef2fc3d006366d38543d",
+        "test_features": "cce1bf03ce48edc754e1ff82fd9acd1f99451cdf1d0a6377ab492eb2dcac5f9e",
+        "test_labels": "6b74f84843bfb1d49b064520a6ce1c1d905c4b4f064e681c1694869a64799de4"
+      }
+    },
+    {
+      "name": "kc1",
+      "did": 1067,
+      "n_train": 1581,
+      "n_test": 528,
+      "classes": [
+        "False",
+        "True"
+      ],
+      "test_class_counts": {
+        "False": 446,
+        "True": 82
+      },
+      "sha256": {
+        "train": "90e4e2e2ba22ab2db515bef05990a9544b91e89ae3fc4f338f2e6e911bf75838",
+        "test_features": "732fb96213c0407ddd694b5d9e29bb86b165c10779c8caf8b1b920635eabfa4e",
+        "test_labels": "adc5a5d197d3f494cd4505c039091b2e6c0489f7ad92af016e566bbdcb3d47d0"
+      }
+    },
+    {
+      "name": "bank-marketing",
+      "did": 1461,
+      "n_train": 33909,
+      "n_test": 11302,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "test_class_counts": {
+        "1": 9980,
+        "2": 1322
+      },
+      "sha256": {
+        "train": "73fcd12e974adea34a425621c5ad825bf8cd37507ed4829251f0cb060d0590b5",
+        "test_features": "22821c3f3f269f432df25ad9edee8dd625259cfba204bc75f78fb4c851106f74",
+        "test_labels": "7174f21ba621ab941f8c78ee8e613c7dbf382d9082cedfa3b56b45ac8c7bf3fb"
+      }
+    },
+    {
+      "name": "first-order-theorem-proving",
+      "did": 1475,
+      "n_train": 4589,
+      "n_test": 1529,
+      "classes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "test_class_counts": {
+        "1": 272,
+        "2": 122,
+        "3": 187,
+        "4": 154,
+        "5": 156,
+        "6": 638
+      },
+      "sha256": {
+        "train": "13c1345c72e83f8fbb29f8fdb2c74802009988577e6192189aca2ba2c2873019",
+        "test_features": "7bd4b93a063f9f82f2b888f758643d367e58ac6dd4ce379981906e755bd57dce",
+        "test_labels": "01dc658e77d54b440572a1e4b8be78264344e62c964e9a26d4289e459391bc77"
+      }
+    },
+    {
+      "name": "ozone-level-8hr",
+      "did": 1487,
+      "n_train": 1900,
+      "n_test": 634,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "test_class_counts": {
+        "1": 594,
+        "2": 40
+      },
+      "sha256": {
+        "train": "169cdb064f00312abd7d73320e24dbaca030e35bf740de0674be59aeae29fc2d",
+        "test_features": "4a970b9014df2e79ed925ae4cc44ffc76438fb1d7292727189a7ab9a59b6fbef",
+        "test_labels": "1a91682a7b8fb4e23d82c0133720bb2ecf70076e37773907544153381124f6cf"
+      }
+    },
+    {
+      "name": "phoneme",
+      "did": 1489,
+      "n_train": 4054,
+      "n_test": 1350,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "test_class_counts": {
+        "1": 954,
+        "2": 396
+      },
+      "sha256": {
+        "train": "6c0a125bfe3cd4784f3d0c96180e9bbd058ce85ab3ec5c991d606012b768f221",
+        "test_features": "d841851641594d1e7db0fcf2ae8e6eb3ab5b507b56d4e9a9453c3828ae1c7a9a",
+        "test_labels": "05ee0a3cff3d530fb950a961a1dbf520eda3f819491155c09eee3aae129c862a"
+      }
+    },
+    {
+      "name": "qsar-biodeg",
+      "did": 1494,
+      "n_train": 791,
+      "n_test": 264,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "test_class_counts": {
+        "1": 175,
+        "2": 89
+      },
+      "sha256": {
+        "train": "99698243f20430ba9ac0f4e85a1c960d9762cf0bdd220781c950d796727858c0",
+        "test_features": "8b9bf0238fbea42189c20cb69dfa4fd0b1d0ca179d10e956e83ec34c2cf95c78",
+        "test_labels": "559f56c8c2e89856c1f88aa581d972dcc178d9261498044ce7509305f8e6e68a"
+      }
+    },
+    {
+      "name": "wall-robot-navigation",
+      "did": 1497,
+      "n_train": 4093,
+      "n_test": 1363,
+      "classes": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "test_class_counts": {
+        "1": 551,
+        "2": 524,
+        "3": 82,
+        "4": 206
+      },
+      "sha256": {
+        "train": "5dae5f3560c331222fc53a20479196ba0cb578ee8955d73cddc2a85077df83de",
+        "test_features": "0d6f6ae17e93f76e4c0bc7493aa94ca8faae9e5fa2181c33ca887c5510d89a32",
+        "test_labels": "4bad1d1e2809ce78f62794f6d18dce3d6c967d674bad6575efc596bbdebecdfc"
+      }
+    },
+    {
+      "name": "adult",
+      "did": 1590,
+      "n_train": 36631,
+      "n_test": 12211,
+      "classes": [
+        "<=50K",
+        ">50K"
+      ],
+      "test_class_counts": {
+        "<=50K": 9289,
+        ">50K": 2922
+      },
+      "sha256": {
+        "train": "979c3fa49edfd48fdccec489213cb943baa5528c3c4b5767f83129d043c54632",
+        "test_features": "bf48c09aec1bd3c29c5a5fe1fe391f301508fb28acea7ddb06d3612d6b185e54",
+        "test_labels": "84057aef52931b3f25d346ad3ce9e1766294b1e61ca57586a0227ad969f950a4"
+      }
+    },
+    {
+      "name": "PhishingWebsites",
+      "did": 4534,
+      "n_train": 8292,
+      "n_test": 2763,
+      "classes": [
+        "-1",
+        "1"
+      ],
+      "test_class_counts": {
+        "-1": 1224,
+        "1": 1539
+      },
+      "sha256": {
+        "train": "57ee95e0536a92124f310d2f384e8024165e9a5fa373824c57b54ac05ca14230",
+        "test_features": "b15d79537148898bf9fc57b8f55e4e5a58c9369deb976759c819d76decaac5e9",
+        "test_labels": "657bceb61e3910c0c084fc6df03c4368d24e6c6736a2b592f1245ed1ae3f372d"
+      }
+    },
+    {
+      "name": "GesturePhaseSegmentationProcessed",
+      "did": 4538,
+      "n_train": 7404,
+      "n_test": 2469,
+      "classes": [
+        "D",
+        "H",
+        "P",
+        "R",
+        "S"
+      ],
+      "test_class_counts": {
+        "D": 685,
+        "H": 250,
+        "P": 524,
+        "R": 272,
+        "S": 738
+      },
+      "sha256": {
+        "train": "e46ea0bb0daef02bff25cee923752af10ca26d14159c0c5b1c47335d32e53657",
+        "test_features": "7a7505fe777b8d3f79f07d723daa505850730d67b3a6fe96b2f19fb32dc56f20",
+        "test_labels": "384ddab8807ec4f341cd87f65dcd0b8c8d147656aa61d8cde77439c57ba8bec2"
+      }
+    },
+    {
+      "name": "texture",
+      "did": 40499,
+      "n_train": 4125,
+      "n_test": 1375,
+      "classes": [
+        "1",
+        "10",
+        "11",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "test_class_counts": {
+        "1": 125,
+        "10": 125,
+        "11": 125,
+        "2": 125,
+        "3": 125,
+        "4": 125,
+        "5": 125,
+        "6": 125,
+        "7": 125,
+        "8": 125,
+        "9": 125
+      },
+      "sha256": {
+        "train": "392f2a0b490d1fc4152cdc03426373e5120bedf0c3ce708ad6893abb35ecbdfa",
+        "test_features": "ca543bef283e49a253a362a4d6ca471fcdc711337af0a0263c0e5ae798a2381a",
+        "test_labels": "f7bad4e207e31a23c91dc0aaa659acd909402fa26edcaabdd4bed501a73d74c3"
+      }
+    },
+    {
+      "name": "churn",
+      "did": 40701,
+      "n_train": 3750,
+      "n_test": 1250,
+      "classes": [
+        "0",
+        "1"
+      ],
+      "test_class_counts": {
+        "0": 1073,
+        "1": 177
+      },
+      "sha256": {
+        "train": "40bb0827f2cf762274d6c7d02681b78dc329158a820397ade376ddf1272af6b7",
+        "test_features": "8469cb7105211e7078d6919478691b5e9b4b2eb3f0361e3edd9598af610799bf",
+        "test_labels": "4e759d373f1072f0126c1661361dcaf683d5391d80b6fdfd7bba3a8901ba16cf"
+      }
+    },
+    {
+      "name": "MiceProtein",
+      "did": 40966,
+      "n_train": 808,
+      "n_test": 272,
+      "classes": [
+        "c-CS-m",
+        "c-CS-s",
+        "c-SC-m",
+        "c-SC-s",
+        "t-CS-m",
+        "t-CS-s",
+        "t-SC-m",
+        "t-SC-s"
+      ],
+      "test_class_counts": {
+        "c-CS-m": 38,
+        "c-CS-s": 34,
+        "c-SC-m": 38,
+        "c-SC-s": 34,
+        "t-CS-m": 34,
+        "t-CS-s": 26,
+        "t-SC-m": 34,
+        "t-SC-s": 34
+      },
+      "sha256": {
+        "train": "64a643f391d34e803f747ba7eff9f154565c5528d905b67e963c0760d1572579",
+        "test_features": "a1609cc9c2ef8357f6bcc8d44849920199de8dad7e4f49e18bc32b0d6e48e731",
+        "test_labels": "2fe53389cd0d7f806abef1d25f8a10b0af2abeb3d5f04e9d8770c9f8e1e32ec5"
+      }
+    },
+    {
+      "name": "car",
+      "did": 40975,
+      "n_train": 1297,
+      "n_test": 431,
+      "classes": [
+        "acc",
+        "good",
+        "unacc",
+        "vgood"
+      ],
+      "test_class_counts": {
+        "acc": 96,
+        "good": 17,
+        "unacc": 302,
+        "vgood": 16
+      },
+      "sha256": {
+        "train": "dc357b1bfbe8ddf9abcab33a4de480663c1cb3c5a44a53869d922df66c9e3fef",
+        "test_features": "c6c3cec7a9b857225aac55ebe3c7af10f6adbdead869ca8b7da82c087698e39b",
+        "test_labels": "333fffcfbabcfffcd96c212e008ee9c35079c599fbf71e8a61217ed45c31d15b"
+      }
+    },
+    {
+      "name": "steel-plates-fault",
+      "did": 40982,
+      "n_train": 1455,
+      "n_test": 486,
+      "classes": [
+        "Bumps",
+        "Dirtiness",
+        "K_Scratch",
+        "Other_Faults",
+        "Pastry",
+        "Stains",
+        "Z_Scratch"
+      ],
+      "test_class_counts": {
+        "Bumps": 100,
+        "Dirtiness": 14,
+        "K_Scratch": 98,
+        "Other_Faults": 168,
+        "Pastry": 40,
+        "Stains": 18,
+        "Z_Scratch": 48
+      },
+      "sha256": {
+        "train": "cd4cadfcdfa2e74a283d76de0e864c57f667061dd3355dba6ed6d1624c73e241",
+        "test_features": "86fa50a498c306ca7f32b84cc93d6d6f5544ad2096bdbec8eeac7841a9f6f9c9",
+        "test_labels": "3806f8adefba13a1d381d972388f97911d66130ba4c78478cf1120a49c5397df"
+      }
+    },
+    {
+      "name": "wilt",
+      "did": 40983,
+      "n_train": 3630,
+      "n_test": 1209,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "test_class_counts": {
+        "1": 1144,
+        "2": 65
+      },
+      "sha256": {
+        "train": "46e96f3468fdd117fd98816c0da1948ea6db2047b540092f73d89510958da66e",
+        "test_features": "1a6dc3be1e40082db0fa9bab06199957718199aaad674bcfeb39c96970fda8e2",
+        "test_labels": "88d5e26d1d703ba77fa5997a75317db873fb9a3958954a27f6f3dcfc1cb986ff"
+      }
+    },
+    {
+      "name": "segment",
+      "did": 40984,
+      "n_train": 1736,
+      "n_test": 574,
+      "classes": [
+        "brickface",
+        "cement",
+        "foliage",
+        "grass",
+        "path",
+        "sky",
+        "window"
+      ],
+      "test_class_counts": {
+        "brickface": 82,
+        "cement": 82,
+        "foliage": 82,
+        "grass": 82,
+        "path": 82,
+        "sky": 82,
+        "window": 82
+      },
+      "sha256": {
+        "train": "00d920c111b02533b191c9c1df644d17b092bbbb74e9e6c9a0f2b9e882a6435e",
+        "test_features": "010adaf9f13824da9e40799e4dff8e03a3ef81b895d4f6c571839701756213fc",
+        "test_labels": "da2386a6d088875c7066984e25a1ef66126a162872f6d0002609b644fa532238"
+      }
+    },
+    {
+      "name": "jungle_chess_2pcs_raw_endgame_complete",
+      "did": 41027,
+      "n_train": 33613,
+      "n_test": 11206,
+      "classes": [
+        "b",
+        "d",
+        "w"
+      ],
+      "test_class_counts": {
+        "b": 4356,
+        "d": 1084,
+        "w": 5766
+      },
+      "sha256": {
+        "train": "a4193a02212d964a514275f53b12f9d5f3808a08bb0a15a572619ac821e4769e",
+        "test_features": "ecc0cdc8df4f463df3c66d9de17d9f85d8b01b0a33b5a0c03889ebb9187990df",
+        "test_labels": "fdf63c02bfc4be050cf8749dca9c07e69d31b9a92d3f7549ac515d4f1e0d30fd"
+      }
+    }
+  ]
+}

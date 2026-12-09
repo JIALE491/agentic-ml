@@ -1,0 +1,123 @@
+{
+  "note": "docs/adr/0046-repeat-under-load.md",
+  "measurements": [
+    {
+      "model": "lfm3:1.7b",
+      "ollama_version": "0.40.15",
+      "model_digest": "f609fc0ab12a126dbb26d8ff621a4de89e4b25661ccc9b0a9110c018a7f3f2d4",
+      "request_from": "agent-lfm3-1.7b-1494-s0-20261109-235642",
+      "messages": 16,
+      "input_tokens": [
+        10230,
+        10230
+      ],
+      "same": false,
+      "replies": [
+        {
+          "text": "Features committed (no drops, no additions). Now finish fitting the best configured model on all rows. Use learner=\"lgbm\", params as best from tune. Let's call finish.",
+          "tool_calls": [
+            {
+              "name": "finish",
+              "arguments": {
+                "learner": "lgbm",
+                "params": {
+                  "colsample_bytree": 0.6720094345085592,
+                  "learning_rate": 0.010295302603661731,
+                  "max_bin": 127,
+                  "min_child_samples": 17,
+                  "n_estimators": 655,
+                  "num_leaves": 133,
+                  "reg_lambda": 0.001,
+                  "subsample": 0.3811427081530347
+                }
+              },
+              "id": "call_qjcg3jvi"
+            }
+          ]
+        },
+        {
+          "text": "Features committed (no drops, no additions). Now finish fitting the best configured model on all rows. Use learner=\"lgbm\", params as best from tune. Let's call finish.",
+          "tool_calls": [
+            {
+              "name": "finish",
+              "arguments": {
+                "learner": "lgbm",
+                "params": {
+                  "colsample_bytree": 0.6720094345085592,
+                  "learning_rate": 0.010295302603661731,
+                  "max_bin": 127,
+                  "min_child_samples": 17,
+                  "n_estimators": 655,
+                  "num_leaves": 133,
+                  "reg_lambda": 0.001,
+                  "subsample": 0.3811427081530347
+                }
+              },
+              "id": "call_etowdnt6"
+            }
+          ]
+        }
+      ],
+      "measured": "2026-11-10T02:21:23"
+    },
+    {
+      "model": "qwen3.5:4b",
+      "ollama_version": "0.40.15",
+      "model_digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+      "request_from": "agent-qwen3.5-4b-1494-s0-20261110-135210",
+      "messages": 20,
+      "input_tokens": [
+        9119,
+        9119
+      ],
+      "same": false,
+      "replies": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "finish",
+              "arguments": {
+                "learner": "lgbm",
+                "params": {
+                  "colsample_bytree": 0.764886525168278,
+                  "learning_rate": 0.04023253308378351,
+                  "max_bin": 511,
+                  "min_child_samples": 4,
+                  "n_estimators": 144,
+                  "num_leaves": 38,
+                  "reg_lambda": 1,
+                  "subsample": 0.8978182688024696
+                }
+              },
+              "id": "call_6l55amub"
+            }
+          ]
+        },
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "finish",
+              "arguments": {
+                "learner": "lgbm",
+                "params": {
+                  "colsample_bytree": 0.764886525168278,
+                  "learning_rate": 0.04023253308378351,
+                  "max_bin": 511,
+                  "min_child_samples": 4,
+                  "n_estimators": 144,
+                  "num_leaves": 38,
+                  "reg_lambda": 1,
+                  "subsample": 0.8978182688024696
+                }
+              },
+              "id": "call_syzu5ogy"
+            }
+          ]
+        }
+      ],
+      "measured": "2026-11-10T14:35:53"
+    }
+  ]
+}

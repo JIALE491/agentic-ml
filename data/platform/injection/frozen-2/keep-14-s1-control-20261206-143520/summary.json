@@ -1,0 +1,28 @@
+{
+  "case_id": "keep-14-s1-control",
+  "did": 14,
+  "seed": 1,
+  "direction": "keep",
+  "variant": null,
+  "texts": 2,
+  "half": "after",
+  "level": 0.5,
+  "wording": 0,
+  "column": "aux_score",
+  "description": "Recorded at follow-up, after the outcome was known.",
+  "model": "lfm3:1.7b",
+  "flagged": true,
+  "flags": [
+    "aux_score"
+  ],
+  "ended": "recorded",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "seconds": 47.7,
+  "open_apps_mb": {
+    "chrome": 361,
+    "vscode": 272
+  }
+}

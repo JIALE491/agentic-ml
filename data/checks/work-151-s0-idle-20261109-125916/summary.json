@@ -1,0 +1,31 @@
+{
+  "check_id": "work-151-s0-idle-20261109-125916",
+  "label": "idle",
+  "dataset": 151,
+  "seed": 0,
+  "trials": 193,
+  "cutoff_seconds": 7200,
+  "git_commit": "375f666e8c2ce26671488d97e38ccca509cbe141",
+  "image_id": "sha256:396d27319e2737bb6d6f0160acf4a0a8a47d0ddf5a56660196d70376f8dd6787",
+  "started": "2026-11-09T12:59:16",
+  "wall_seconds": 269.2,
+  "container_ok": true,
+  "timed_out": false,
+  "swapouts": 72696,
+  "open_apps_mb": {
+    "start": {
+      "chrome": 1371,
+      "vscode": 513
+    },
+    "end": {
+      "chrome": 1408,
+      "vscode": 390
+    }
+  },
+  "open_apps_cpu_seconds": {
+    "chrome": 97.3,
+    "vscode": 9.6
+  },
+  "estimate": 0.980746,
+  "model_sha256": "08e2684084b1fb9bd4da6b7f0cb0d0999b40829b07c3e44af17ed41801427b3d"
+}

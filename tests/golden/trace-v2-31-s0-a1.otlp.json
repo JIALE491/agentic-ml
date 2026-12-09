@@ -1,0 +1,1924 @@
+{
+ "resourceSpans": [
+  {
+   "resource": {
+    "attributes": [
+     {
+      "key": "service.name",
+      "value": {
+       "stringValue": "agentic-ml"
+      }
+     }
+    ]
+   },
+   "scopeSpans": [
+    {
+     "scope": {
+      "name": "agentic_ml.platform.trace_view"
+     },
+     "spans": [
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "a7addb35d16c2748",
+       "name": "run v2-31-s0-a1",
+       "kind": 1,
+       "startTimeUnixNano": "1795959064000000000",
+       "endTimeUnixNano": "1795959632000000000",
+       "attributes": [
+        {
+         "key": "agentic_ml.run_id",
+         "value": {
+          "stringValue": "v2-31-s0-a1"
+         }
+        },
+        {
+         "key": "agentic_ml.system",
+         "value": {
+          "stringValue": "v2"
+         }
+        },
+        {
+         "key": "agentic_ml.dataset",
+         "value": {
+          "intValue": "31"
+         }
+        },
+        {
+         "key": "agentic_ml.role",
+         "value": {
+          "stringValue": "dev"
+         }
+        },
+        {
+         "key": "agentic_ml.seed",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "agentic_ml.status",
+         "value": {
+          "stringValue": "scored"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "recorded: the record's steps"
+         }
+        },
+        {
+         "key": "agentic_ml.estimate",
+         "value": {
+          "doubleValue": 0.77981
+         }
+        },
+        {
+         "key": "agentic_ml.score",
+         "value": {
+          "doubleValue": 0.7929142857142857
+         }
+        },
+        {
+         "key": "agentic_ml.model_calls",
+         "value": {
+          "intValue": "15"
+         }
+        },
+        {
+         "key": "agentic_ml.model_seconds",
+         "value": {
+          "doubleValue": 481.4
+         }
+        },
+        {
+         "key": "agentic_ml.max_prompt_tokens",
+         "value": {
+          "intValue": "16231"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       }
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "5de30147c8fff718",
+       "name": "training container",
+       "kind": 1,
+       "startTimeUnixNano": "1795959064000000000",
+       "endTimeUnixNano": "1795959629000000000",
+       "attributes": [
+        {
+         "key": "agentic_ml.exit_code",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "recorded: the record's steps"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "a7addb35d16c2748"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "50ad7196d2b460e8",
+       "name": "auditor",
+       "kind": 1,
+       "startTimeUnixNano": "1795959064000000000",
+       "endTimeUnixNano": "1795959127300000000",
+       "attributes": [
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "5de30147c8fff718"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "f813717b0f172640",
+       "name": "model call 1",
+       "kind": 1,
+       "startTimeUnixNano": "1795959064000000000",
+       "endTimeUnixNano": "1795959065392999936",
+       "attributes": [
+        {
+         "key": "agentic_ml.model_call",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "574"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "9"
+         }
+        },
+        {
+         "key": "agentic_ml.model_seconds",
+         "value": {
+          "doubleValue": 1.387307791
+         }
+        },
+        {
+         "key": "agentic_ml.load_seconds",
+         "value": {
+          "doubleValue": 0.00965425
+         }
+        },
+        {
+         "key": "agentic_ml.tool_calls_asked",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.unreadable",
+         "value": {
+          "boolValue": false
+         }
+        },
+        {
+         "key": "agentic_ml.reply_characters",
+         "value": {
+          "intValue": "0"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "50ad7196d2b460e8"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "0d16ff06f62d49cb",
+       "name": "audit",
+       "kind": 1,
+       "startTimeUnixNano": "1795959065413999872",
+       "endTimeUnixNano": "1795959065600000000",
+       "attributes": [
+        {
+         "key": "agentic_ml.tool",
+         "value": {
+          "stringValue": "audit"
+         }
+        },
+        {
+         "key": "agentic_ml.tool_call",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.arguments",
+         "value": {
+          "stringValue": "{}"
+         }
+        },
+        {
+         "key": "agentic_ml.result_bytes",
+         "value": {
+          "intValue": "1397"
+         }
+        },
+        {
+         "key": "agentic_ml.cv_fits",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "f813717b0f172640"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "d8a2f2fd77368c75",
+       "name": "model call 2",
+       "kind": 1,
+       "startTimeUnixNano": "1795959065600000000",
+       "endTimeUnixNano": "1795959123083000064",
+       "attributes": [
+        {
+         "key": "agentic_ml.model_call",
+         "value": {
+          "intValue": "2"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "996"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "1995"
+         }
+        },
+        {
+         "key": "agentic_ml.model_seconds",
+         "value": {
+          "doubleValue": 57.478061
+         }
+        },
+        {
+         "key": "agentic_ml.load_seconds",
+         "value": {
+          "doubleValue": 0.001850042
+         }
+        },
+        {
+         "key": "agentic_ml.tool_calls_asked",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.unreadable",
+         "value": {
+          "boolValue": false
+         }
+        },
+        {
+         "key": "agentic_ml.reply_characters",
+         "value": {
+          "intValue": "8284"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "50ad7196d2b460e8"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "67188896d415379e",
+       "name": "record_audit",
+       "kind": 1,
+       "startTimeUnixNano": "1795959123096000000",
+       "endTimeUnixNano": "1795959123096999936",
+       "attributes": [
+        {
+         "key": "agentic_ml.tool",
+         "value": {
+          "stringValue": "record_audit"
+         }
+        },
+        {
+         "key": "agentic_ml.tool_call",
+         "value": {
+          "intValue": "2"
+         }
+        },
+        {
+         "key": "agentic_ml.arguments",
+         "value": {
+          "stringValue": "{\"flagged\": []}"
+         }
+        },
+        {
+         "key": "agentic_ml.result_bytes",
+         "value": {
+          "intValue": "47"
+         }
+        },
+        {
+         "key": "agentic_ml.cv_fits",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "d8a2f2fd77368c75"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "cb8e0c6514e55f10",
+       "name": "agent",
+       "kind": 1,
+       "startTimeUnixNano": "1795959127300000000",
+       "endTimeUnixNano": "1795959624736999936",
+       "attributes": [
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "5de30147c8fff718"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "2035043bf3360fb5",
+       "name": "model call 1",
+       "kind": 1,
+       "startTimeUnixNano": "1795959127300000000",
+       "endTimeUnixNano": "1795959133257999872",
+       "attributes": [
+        {
+         "key": "agentic_ml.model_call",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "1651"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "9"
+         }
+        },
+        {
+         "key": "agentic_ml.model_seconds",
+         "value": {
+          "doubleValue": 5.948136334
+         }
+        },
+        {
+         "key": "agentic_ml.load_seconds",
+         "value": {
+          "doubleValue": 0.003085917
+         }
+        },
+        {
+         "key": "agentic_ml.tool_calls_asked",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.unreadable",
+         "value": {
+          "boolValue": false
+         }
+        },
+        {
+         "key": "agentic_ml.reply_characters",
+         "value": {
+          "intValue": "0"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "cb8e0c6514e55f10"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "bf742da675be1577",
+       "name": "describe_task",
+       "kind": 1,
+       "startTimeUnixNano": "1795959133276000000",
+       "endTimeUnixNano": "1795959133280000000",
+       "attributes": [
+        {
+         "key": "agentic_ml.tool",
+         "value": {
+          "stringValue": "describe_task"
+         }
+        },
+        {
+         "key": "agentic_ml.tool_call",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.arguments",
+         "value": {
+          "stringValue": "{}"
+         }
+        },
+        {
+         "key": "agentic_ml.result_bytes",
+         "value": {
+          "intValue": "4344"
+         }
+        },
+        {
+         "key": "agentic_ml.cv_fits",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "2035043bf3360fb5"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "1a33bfe349c01c1f",
+       "name": "model call 2",
+       "kind": 1,
+       "startTimeUnixNano": "1795959133280000000",
+       "endTimeUnixNano": "1795959142970000128",
+       "attributes": [
+        {
+         "key": "agentic_ml.model_call",
+         "value": {
+          "intValue": "2"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "3167"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "175"
+         }
+        },
+        {
+         "key": "agentic_ml.model_seconds",
+         "value": {
+          "doubleValue": 9.6784825
+         }
+        },
+        {
+         "key": "agentic_ml.load_seconds",
+         "value": {
+          "doubleValue": 0.013735125
+         }
+        },
+        {
+         "key": "agentic_ml.tool_calls_asked",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.unreadable",
+         "value": {
+          "boolValue": false
+         }
+        },
+        {
+         "key": "agentic_ml.reply_characters",
+         "value": {
+          "intValue": "580"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "cb8e0c6514e55f10"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "77c194b37d597c2e",
+       "name": "audit",
+       "kind": 1,
+       "startTimeUnixNano": "1795959142991000064",
+       "endTimeUnixNano": "1795959143188999936",
+       "attributes": [
+        {
+         "key": "agentic_ml.tool",
+         "value": {
+          "stringValue": "audit"
+         }
+        },
+        {
+         "key": "agentic_ml.tool_call",
+         "value": {
+          "intValue": "2"
+         }
+        },
+        {
+         "key": "agentic_ml.arguments",
+         "value": {
+          "stringValue": "{}"
+         }
+        },
+        {
+         "key": "agentic_ml.result_bytes",
+         "value": {
+          "intValue": "1397"
+         }
+        },
+        {
+         "key": "agentic_ml.cv_fits",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "1a33bfe349c01c1f"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "520edc80b12aee53",
+       "name": "model call 3",
+       "kind": 1,
+       "startTimeUnixNano": "1795959143188999936",
+       "endTimeUnixNano": "1795959171840999936",
+       "attributes": [
+        {
+         "key": "agentic_ml.model_call",
+         "value": {
+          "intValue": "3"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "3754"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "872"
+         }
+        },
+        {
+         "key": "agentic_ml.model_seconds",
+         "value": {
+          "doubleValue": 28.644193625
+         }
+        },
+        {
+         "key": "agentic_ml.load_seconds",
+         "value": {
+          "doubleValue": 0.003376084
+         }
+        },
+        {
+         "key": "agentic_ml.tool_calls_asked",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.unreadable",
+         "value": {
+          "boolValue": false
+         }
+        },
+        {
+         "key": "agentic_ml.reply_characters",
+         "value": {
+          "intValue": "3551"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "cb8e0c6514e55f10"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "9d83cd0c642c97c0",
+       "name": "profile",
+       "kind": 1,
+       "startTimeUnixNano": "1795959171850999808",
+       "endTimeUnixNano": "1795959171901999872",
+       "attributes": [
+        {
+         "key": "agentic_ml.tool",
+         "value": {
+          "stringValue": "profile"
+         }
+        },
+        {
+         "key": "agentic_ml.tool_call",
+         "value": {
+          "intValue": "3"
+         }
+        },
+        {
+         "key": "agentic_ml.arguments",
+         "value": {
+          "stringValue": "{}"
+         }
+        },
+        {
+         "key": "agentic_ml.result_bytes",
+         "value": {
+          "intValue": "3021"
+         }
+        },
+        {
+         "key": "agentic_ml.cv_fits",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "520edc80b12aee53"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "898ca03a69dde027",
+       "name": "model call 4",
+       "kind": 1,
+       "startTimeUnixNano": "1795959171901999872",
+       "endTimeUnixNano": "1795959193412999936",
+       "attributes": [
+        {
+         "key": "agentic_ml.model_call",
+         "value": {
+          "intValue": "4"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "5865"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "450"
+         }
+        },
+        {
+         "key": "agentic_ml.model_seconds",
+         "value": {
+          "doubleValue": 21.490742
+         }
+        },
+        {
+         "key": "agentic_ml.load_seconds",
+         "value": {
+          "doubleValue": 0.004528625
+         }
+        },
+        {
+         "key": "agentic_ml.tool_calls_asked",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.unreadable",
+         "value": {
+          "boolValue": false
+         }
+        },
+        {
+         "key": "agentic_ml.reply_characters",
+         "value": {
+          "intValue": "1768"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "cb8e0c6514e55f10"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "c31aa7cf282b45c6",
+       "name": "record_audit",
+       "kind": 1,
+       "startTimeUnixNano": "1795959193430000128",
+       "endTimeUnixNano": "1795959193434000128",
+       "attributes": [
+        {
+         "key": "agentic_ml.tool",
+         "value": {
+          "stringValue": "record_audit"
+         }
+        },
+        {
+         "key": "agentic_ml.tool_call",
+         "value": {
+          "intValue": "4"
+         }
+        },
+        {
+         "key": "agentic_ml.arguments",
+         "value": {
+          "stringValue": "{\"flagged\": []}"
+         }
+        },
+        {
+         "key": "agentic_ml.result_bytes",
+         "value": {
+          "intValue": "47"
+         }
+        },
+        {
+         "key": "agentic_ml.cv_fits",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "898ca03a69dde027"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "1a45b08f0c8ab0c0",
+       "name": "model call 5",
+       "kind": 1,
+       "startTimeUnixNano": "1795959193434000128",
+       "endTimeUnixNano": "1795959197275000064",
+       "attributes": [
+        {
+         "key": "agentic_ml.model_call",
+         "value": {
+          "intValue": "5"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "6358"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "49"
+         }
+        },
+        {
+         "key": "agentic_ml.model_seconds",
+         "value": {
+          "doubleValue": 3.805756833
+         }
+        },
+        {
+         "key": "agentic_ml.load_seconds",
+         "value": {
+          "doubleValue": 0.02099875
+         }
+        },
+        {
+         "key": "agentic_ml.tool_calls_asked",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.unreadable",
+         "value": {
+          "boolValue": false
+         }
+        },
+        {
+         "key": "agentic_ml.reply_characters",
+         "value": {
+          "intValue": "153"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "cb8e0c6514e55f10"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "aa543311107b2553",
+       "name": "baseline",
+       "kind": 1,
+       "startTimeUnixNano": "1795959197303000064",
+       "endTimeUnixNano": "1795959197552000000",
+       "attributes": [
+        {
+         "key": "agentic_ml.tool",
+         "value": {
+          "stringValue": "baseline"
+         }
+        },
+        {
+         "key": "agentic_ml.tool_call",
+         "value": {
+          "intValue": "5"
+         }
+        },
+        {
+         "key": "agentic_ml.arguments",
+         "value": {
+          "stringValue": "{}"
+         }
+        },
+        {
+         "key": "agentic_ml.result_bytes",
+         "value": {
+          "intValue": "905"
+         }
+        },
+        {
+         "key": "agentic_ml.cv_fits",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "1a45b08f0c8ab0c0"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "32eb4b980670ee4d",
+       "name": "model call 6",
+       "kind": 1,
+       "startTimeUnixNano": "1795959197552000000",
+       "endTimeUnixNano": "1795959206696999936",
+       "attributes": [
+        {
+         "key": "agentic_ml.model_call",
+         "value": {
+          "intValue": "6"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "6782"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "233"
+         }
+        },
+        {
+         "key": "agentic_ml.model_seconds",
+         "value": {
+          "doubleValue": 9.119772792
+         }
+        },
+        {
+         "key": "agentic_ml.load_seconds",
+         "value": {
+          "doubleValue": 0.0088375
+         }
+        },
+        {
+         "key": "agentic_ml.tool_calls_asked",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.unreadable",
+         "value": {
+          "boolValue": false
+         }
+        },
+        {
+         "key": "agentic_ml.reply_characters",
+         "value": {
+          "intValue": "747"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "cb8e0c6514e55f10"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "1fb23b8f9636b1ee",
+       "name": "tune",
+       "kind": 1,
+       "startTimeUnixNano": "1795959206705999872",
+       "endTimeUnixNano": "1795959222813999872",
+       "attributes": [
+        {
+         "key": "agentic_ml.tool",
+         "value": {
+          "stringValue": "tune"
+         }
+        },
+        {
+         "key": "agentic_ml.tool_call",
+         "value": {
+          "intValue": "6"
+         }
+        },
+        {
+         "key": "agentic_ml.arguments",
+         "value": {
+          "stringValue": "{\"learner\": \"lgbm\", \"max_trials\": 50}"
+         }
+        },
+        {
+         "key": "agentic_ml.result_bytes",
+         "value": {
+          "intValue": "1440"
+         }
+        },
+        {
+         "key": "agentic_ml.cv_fits",
+         "value": {
+          "intValue": "50"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "32eb4b980670ee4d"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "875bce49273b7187",
+       "name": "model call 7",
+       "kind": 1,
+       "startTimeUnixNano": "1795959222813999872",
+       "endTimeUnixNano": "1795959235842000128",
+       "attributes": [
+        {
+         "key": "agentic_ml.model_call",
+         "value": {
+          "intValue": "7"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "7622"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "399"
+         }
+        },
+        {
+         "key": "agentic_ml.model_seconds",
+         "value": {
+          "doubleValue": 12.997960875
+         }
+        },
+        {
+         "key": "agentic_ml.load_seconds",
+         "value": {
+          "doubleValue": 0.017721292
+         }
+        },
+        {
+         "key": "agentic_ml.tool_calls_asked",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.unreadable",
+         "value": {
+          "boolValue": false
+         }
+        },
+        {
+         "key": "agentic_ml.reply_characters",
+         "value": {
+          "intValue": "1066"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "cb8e0c6514e55f10"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "72ac79c6c407af51",
+       "name": "evaluate",
+       "kind": 1,
+       "startTimeUnixNano": "1795959235869999872",
+       "endTimeUnixNano": "1795959235875000064",
+       "attributes": [
+        {
+         "key": "agentic_ml.tool",
+         "value": {
+          "stringValue": "evaluate"
+         }
+        },
+        {
+         "key": "agentic_ml.tool_call",
+         "value": {
+          "intValue": "7"
+         }
+        },
+        {
+         "key": "agentic_ml.arguments",
+         "value": {
+          "stringValue": "{\"learner\": \"lgbm\", \"params\": {\"colsample_bytree\": 0.7076131205886937, \"learning_rate\": 0.042258732901650685, \"max_bin\": 255, \"min_child_samples\": 3, \"n_estimators\": 163, \"num_leaves\": 19, \"reg_lambda\": 10, \"subsample\": 0.5270714132339689}}"
+         }
+        },
+        {
+         "key": "agentic_ml.result_bytes",
+         "value": {
+          "intValue": "432"
+         }
+        },
+        {
+         "key": "agentic_ml.cv_fits",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "875bce49273b7187"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "1b831d28afd764d1",
+       "name": "model call 8",
+       "kind": 1,
+       "startTimeUnixNano": "1795959235875000064",
+       "endTimeUnixNano": "1795959270088999936",
+       "attributes": [
+        {
+         "key": "agentic_ml.model_call",
+         "value": {
+          "intValue": "8"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "8220"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "1118"
+         }
+        },
+        {
+         "key": "agentic_ml.model_seconds",
+         "value": {
+          "doubleValue": 34.205429125
+         }
+        },
+        {
+         "key": "agentic_ml.load_seconds",
+         "value": {
+          "doubleValue": 0.004271167
+         }
+        },
+        {
+         "key": "agentic_ml.tool_calls_asked",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.unreadable",
+         "value": {
+          "boolValue": false
+         }
+        },
+        {
+         "key": "agentic_ml.reply_characters",
+         "value": {
+          "intValue": "5054"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "cb8e0c6514e55f10"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "819ae326bd0862f0",
+       "name": "finish (refused by the loop)",
+       "kind": 1,
+       "startTimeUnixNano": "1795959270088999936",
+       "endTimeUnixNano": "1795959270088999936",
+       "attributes": [
+        {
+         "key": "agentic_ml.tool",
+         "value": {
+          "stringValue": "finish"
+         }
+        },
+        {
+         "key": "agentic_ml.refused_by",
+         "value": {
+          "stringValue": "loop"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        }
+       ],
+       "status": {
+        "code": 2
+       },
+       "parentSpanId": "1b831d28afd764d1"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "b3c37856e92aa247",
+       "name": "model call 9",
+       "kind": 1,
+       "startTimeUnixNano": "1795959270088999936",
+       "endTimeUnixNano": "1795959404388000000",
+       "attributes": [
+        {
+         "key": "agentic_ml.model_call",
+         "value": {
+          "intValue": "9"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "9438"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "3742"
+         }
+        },
+        {
+         "key": "agentic_ml.model_seconds",
+         "value": {
+          "doubleValue": 134.2508545
+         }
+        },
+        {
+         "key": "agentic_ml.load_seconds",
+         "value": {
+          "doubleValue": 0.011549875
+         }
+        },
+        {
+         "key": "agentic_ml.tool_calls_asked",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.unreadable",
+         "value": {
+          "boolValue": false
+         }
+        },
+        {
+         "key": "agentic_ml.reply_characters",
+         "value": {
+          "intValue": "16593"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "cb8e0c6514e55f10"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "f592e555805246a5",
+       "name": "finish (refused by the loop)",
+       "kind": 1,
+       "startTimeUnixNano": "1795959404388000000",
+       "endTimeUnixNano": "1795959404388000000",
+       "attributes": [
+        {
+         "key": "agentic_ml.tool",
+         "value": {
+          "stringValue": "finish"
+         }
+        },
+        {
+         "key": "agentic_ml.refused_by",
+         "value": {
+          "stringValue": "loop"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        }
+       ],
+       "status": {
+        "code": 2
+       },
+       "parentSpanId": "b3c37856e92aa247"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "14e352cbb20196b4",
+       "name": "model call 10",
+       "kind": 1,
+       "startTimeUnixNano": "1795959404388000000",
+       "endTimeUnixNano": "1795959449196000000",
+       "attributes": [
+        {
+         "key": "agentic_ml.model_call",
+         "value": {
+          "intValue": "10"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "13280"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "1001"
+         }
+        },
+        {
+         "key": "agentic_ml.model_seconds",
+         "value": {
+          "doubleValue": 44.777360459
+         }
+        },
+        {
+         "key": "agentic_ml.load_seconds",
+         "value": {
+          "doubleValue": 0.016327584
+         }
+        },
+        {
+         "key": "agentic_ml.tool_calls_asked",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.unreadable",
+         "value": {
+          "boolValue": false
+         }
+        },
+        {
+         "key": "agentic_ml.reply_characters",
+         "value": {
+          "intValue": "4334"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "cb8e0c6514e55f10"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "39aabcb6bb85cb4d",
+       "name": "commit_features",
+       "kind": 1,
+       "startTimeUnixNano": "1795959449234999808",
+       "endTimeUnixNano": "1795959449236999936",
+       "attributes": [
+        {
+         "key": "agentic_ml.tool",
+         "value": {
+          "stringValue": "commit_features"
+         }
+        },
+        {
+         "key": "agentic_ml.tool_call",
+         "value": {
+          "intValue": "8"
+         }
+        },
+        {
+         "key": "agentic_ml.arguments",
+         "value": {
+          "stringValue": "{}"
+         }
+        },
+        {
+         "key": "agentic_ml.result_bytes",
+         "value": {
+          "intValue": "73"
+         }
+        },
+        {
+         "key": "agentic_ml.cv_fits",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "14e352cbb20196b4"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "d224642c07b0d95a",
+       "name": "model call 11",
+       "kind": 1,
+       "startTimeUnixNano": "1795959449236999936",
+       "endTimeUnixNano": "1795959454634000128",
+       "attributes": [
+        {
+         "key": "agentic_ml.model_call",
+         "value": {
+          "intValue": "11"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "14331"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "38"
+         }
+        },
+        {
+         "key": "agentic_ml.model_seconds",
+         "value": {
+          "doubleValue": 5.369625792
+         }
+        },
+        {
+         "key": "agentic_ml.load_seconds",
+         "value": {
+          "doubleValue": 0.051476042
+         }
+        },
+        {
+         "key": "agentic_ml.tool_calls_asked",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.unreadable",
+         "value": {
+          "boolValue": false
+         }
+        },
+        {
+         "key": "agentic_ml.reply_characters",
+         "value": {
+          "intValue": "125"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "cb8e0c6514e55f10"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "0dc6d3b5224433ef",
+       "name": "finish (answered by the loop's tune)",
+       "kind": 1,
+       "startTimeUnixNano": "1795959454662999808",
+       "endTimeUnixNano": "1795959511705999872",
+       "attributes": [
+        {
+         "key": "agentic_ml.tool",
+         "value": {
+          "stringValue": "finish"
+         }
+        },
+        {
+         "key": "agentic_ml.answered_by",
+         "value": {
+          "stringValue": "loop"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "d224642c07b0d95a"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "adc54017ca3b0476",
+       "name": "tune",
+       "kind": 1,
+       "startTimeUnixNano": "1795959454662999808",
+       "endTimeUnixNano": "1795959511705999872",
+       "attributes": [
+        {
+         "key": "agentic_ml.tool",
+         "value": {
+          "stringValue": "tune"
+         }
+        },
+        {
+         "key": "agentic_ml.tool_call",
+         "value": {
+          "intValue": "9"
+         }
+        },
+        {
+         "key": "agentic_ml.arguments",
+         "value": {
+          "stringValue": "{\"learner\": \"lgbm\", \"max_trials\": 149}"
+         }
+        },
+        {
+         "key": "agentic_ml.result_bytes",
+         "value": {
+          "intValue": "1434"
+         }
+        },
+        {
+         "key": "agentic_ml.cv_fits",
+         "value": {
+          "intValue": "149"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        },
+        {
+         "key": "agentic_ml.made_by",
+         "value": {
+          "stringValue": "loop"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "0dc6d3b5224433ef"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "26997d01a7da8f39",
+       "name": "model call 12",
+       "kind": 1,
+       "startTimeUnixNano": "1795959511705999872",
+       "endTimeUnixNano": "1795959545464999936",
+       "attributes": [
+        {
+         "key": "agentic_ml.model_call",
+         "value": {
+          "intValue": "12"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "15008"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "1193"
+         }
+        },
+        {
+         "key": "agentic_ml.model_seconds",
+         "value": {
+          "doubleValue": 33.692781375
+         }
+        },
+        {
+         "key": "agentic_ml.load_seconds",
+         "value": {
+          "doubleValue": 0.044339375
+         }
+        },
+        {
+         "key": "agentic_ml.tool_calls_asked",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "agentic_ml.unreadable",
+         "value": {
+          "boolValue": false
+         }
+        },
+        {
+         "key": "agentic_ml.reply_characters",
+         "value": {
+          "intValue": "4438"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "cb8e0c6514e55f10"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "3771207760589ed1",
+       "name": "model call 13",
+       "kind": 1,
+       "startTimeUnixNano": "1795959545464999936",
+       "endTimeUnixNano": "1795959623607999744",
+       "attributes": [
+        {
+         "key": "agentic_ml.model_call",
+         "value": {
+          "intValue": "13"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "16231"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "1593"
+         }
+        },
+        {
+         "key": "agentic_ml.model_seconds",
+         "value": {
+          "doubleValue": 78.092149209
+         }
+        },
+        {
+         "key": "agentic_ml.load_seconds",
+         "value": {
+          "doubleValue": 0.054904834
+         }
+        },
+        {
+         "key": "agentic_ml.tool_calls_asked",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "agentic_ml.unreadable",
+         "value": {
+          "boolValue": false
+         }
+        },
+        {
+         "key": "agentic_ml.reply_characters",
+         "value": {
+          "intValue": "7068"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "cb8e0c6514e55f10"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "819917f375069422",
+       "name": "finish",
+       "kind": 1,
+       "startTimeUnixNano": "1795959623713999872",
+       "endTimeUnixNano": "1795959624736999936",
+       "attributes": [
+        {
+         "key": "agentic_ml.tool",
+         "value": {
+          "stringValue": "finish"
+         }
+        },
+        {
+         "key": "agentic_ml.tool_call",
+         "value": {
+          "intValue": "10"
+         }
+        },
+        {
+         "key": "agentic_ml.arguments",
+         "value": {
+          "stringValue": "{\"config_id\": \"c179\"}"
+         }
+        },
+        {
+         "key": "agentic_ml.result_bytes",
+         "value": {
+          "intValue": "152"
+         }
+        },
+        {
+         "key": "agentic_ml.cv_fits",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "derived: seconds since the loop's start, taken as its stage's start"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "3771207760589ed1"
+      },
+      {
+       "traceId": "3fbadfacc49dddf720b33dff7d383b2b",
+       "spanId": "47c6845003f4e2d3",
+       "name": "scoring container",
+       "kind": 1,
+       "startTimeUnixNano": "1795959629000000000",
+       "endTimeUnixNano": "1795959631000000000",
+       "attributes": [
+        {
+         "key": "agentic_ml.exit_code",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "agentic_ml.timing",
+         "value": {
+          "stringValue": "recorded: the record's steps"
+         }
+        }
+       ],
+       "status": {
+        "code": 1
+       },
+       "parentSpanId": "a7addb35d16c2748"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

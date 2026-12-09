@@ -1,0 +1,71 @@
+{
+  "run_id": "v1.v11-40966-s2-a1",
+  "system": "v1.v11",
+  "dataset_id": 40966,
+  "role": "dev",
+  "seed": 2,
+  "budget_seconds": 7200,
+  "work": {
+    "configurations": 200,
+    "model_calls": 100
+  },
+  "started": "2026-11-19T22:40:11+00:00",
+  "git_commit": "548d857c2e3b5a5af7e0ba23471f4d42bdc600c1",
+  "image_id": "sha256:2503cce8bdb65b4d5c1a7dc3c6aea74fa3da1b3a4cbdfbf62859f0cf168780b8",
+  "status": "scored",
+  "estimate": 0.999968,
+  "estimate_locked_at": "2026-11-19T22:49:52+00:00",
+  "estimate_sha256": "dce2ce9a25cbb37e9f84489168a97d952192b7391c81728d27a53b20424c2dc8",
+  "score": 1.0,
+  "scored_at": "2026-11-19T22:49:54+00:00",
+  "train_seconds": 577.6,
+  "finished_within_budget": true,
+  "peak_memory_mb": 684.5,
+  "swapouts": 383880,
+  "hung": null,
+  "open_apps_mb": {
+    "chrome": 1699,
+    "vscode": 616
+  },
+  "model": "lfm3:1.7b",
+  "model_settings": {
+    "name": "lfm3:1.7b",
+    "context": 32768,
+    "think": false,
+    "temperature": 0.3
+  },
+  "model_calls": 11,
+  "model_seconds": 135.3,
+  "tool_calls": 11,
+  "refused_calls": 3,
+  "unreadable_calls": 0,
+  "agent_ended": "finished",
+  "model_reloads": 0,
+  "max_prompt_tokens": 10707,
+  "cut_results": 0,
+  "ollama_version": "0.40.15",
+  "model_digest": "f609fc0ab12a126dbb26d8ff621a4de89e4b25661ccc9b0a9110c018a7f3f2d4",
+  "code_digest": "a7342e0a4a133a5e494b0b7542925cdcb54f34d3cb111a1a6751f0b0a9ade932",
+  "finish": {
+    "by": "default",
+    "ignored": [],
+    "committed_features": true
+  },
+  "loop_tunes": [],
+  "memory_mode": "page",
+  "unloads": 0,
+  "reload_seconds": 0.0,
+  "failure": null,
+  "error": null,
+  "steps": [
+    "2026-11-19T22:40:11+00:00 no model in memory",
+    "2026-11-19T22:40:11+00:00 training container launched",
+    "2026-11-19T22:49:52+00:00 model loaded in 2.2 s; the agent ended: finished",
+    "2026-11-19T22:49:52+00:00 training container exited: code 0, 578 s",
+    "2026-11-19T22:49:52+00:00 estimate locked",
+    "2026-11-19T22:49:52+00:00 scoring container launched with the test features",
+    "2026-11-19T22:49:54+00:00 scoring container exited: code 0, 2 s",
+    "2026-11-19T22:49:54+00:00 predictions submitted",
+    "2026-11-19T22:49:54+00:00 scored"
+  ]
+}

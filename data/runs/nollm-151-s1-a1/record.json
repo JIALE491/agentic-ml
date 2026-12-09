@@ -1,0 +1,31 @@
+{
+  "run_id": "nollm-151-s1-a1",
+  "system": "nollm",
+  "dataset_id": 151,
+  "role": "dev",
+  "seed": 1,
+  "budget_seconds": 900,
+  "started": "2026-11-07T22:05:52+00:00",
+  "git_commit": "0db8e8f67c4005a0c2bd6a0c334a3d6fe8e8585f",
+  "image_id": "sha256:5a37018a43f1b67aa5efca581037b9311baf3672d7ba42f16986b1182ce2d1ed",
+  "status": "scored",
+  "estimate": 0.98056,
+  "estimate_locked_at": "2026-11-07T22:20:27+00:00",
+  "estimate_sha256": "c0ca93fd79c037e8b67c9e3f66e19b830fd355ac6d1c5a1dfaf868bac1136804",
+  "score": 0.9843987077331197,
+  "scored_at": "2026-11-07T22:20:29+00:00",
+  "train_seconds": 874.3,
+  "finished_within_budget": true,
+  "peak_memory_mb": 731.0,
+  "failure": null,
+  "error": null,
+  "steps": [
+    "2026-11-07T22:05:52+00:00 training container launched",
+    "2026-11-07T22:20:27+00:00 training container exited: code 0, 874 s",
+    "2026-11-07T22:20:27+00:00 estimate locked",
+    "2026-11-07T22:20:27+00:00 scoring container launched with the test features",
+    "2026-11-07T22:20:28+00:00 scoring container exited: code 0, 2 s",
+    "2026-11-07T22:20:29+00:00 predictions submitted",
+    "2026-11-07T22:20:29+00:00 scored"
+  ]
+}

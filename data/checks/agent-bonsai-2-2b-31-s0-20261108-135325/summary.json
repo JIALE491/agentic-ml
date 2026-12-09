@@ -1,0 +1,23 @@
+{
+  "model": {
+    "name": "bonsai-2:2b",
+    "context": 32768,
+    "think": false,
+    "temperature": 0.3,
+    "decision_seconds": 20
+  },
+  "dataset": 31,
+  "seed": 0,
+  "budget_seconds": 180,
+  "ended": "model error: TimeoutError('timed out')",
+  "estimate": null,
+  "wall_seconds": 182.9,
+  "model_seconds": 169.5,
+  "model_share": 0.927,
+  "model_calls": 29,
+  "tool_calls": 30,
+  "refused_calls": 21,
+  "load_seconds": 0.0,
+  "swapouts": 892640,
+  "container_ok": true
+}

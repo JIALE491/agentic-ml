@@ -1,0 +1,83 @@
+{
+  "rule": "docs/adr/0124",
+  "commit": "058c681f0e405b261cab0fbf11b60edaeccfa0ef",
+  "digests": {
+    "v1": "f19706f555ab559413cb106be80521acba437061df25edbbfa93a24fdec73afd",
+    "systems": "c57f25a73f0c4127790292c0b441c7657a6c8155ab7f7e259e76468334e9f22e",
+    "leak_suite": "26774908f2b51605bf565446aa49e9b8a20c05aaa8f714d84e0d9c9584c36aa0",
+    "criteria": "58e16c9a5c5f65bbcf401bbd38ab2cf6ede0a1b11faa9601272415a40bb2f535",
+    "team": "4cdf29c1160f9d4ad223eb50014fd33218bb8375eff3ff8a209e99860a824b86",
+    "harness": "9c8272d21c119fca5d6ce8261761e8c32e40c9054a7d24db9f724b7cac2a5498",
+    "lockfile": "727ec31699c462cecdd689c794b4afd8a1228084d9ae725683509ce7080ad5c0"
+  },
+  "digests_as_v2s_freeze": false,
+  "began": "2026-12-04T07:24:50",
+  "records": null,
+  "replay": {
+    "systems": [
+      "v1.v13",
+      "v2"
+    ],
+    "seed": 0,
+    "runs": 4,
+    "passed": 4,
+    "replays": [
+      {
+        "run": "v1.v13-1067-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": false,
+        "replies_by_order": 0,
+        "on_current_code": true,
+        "lockfile_by": "the sandbox's requirements at d107aed are the image's",
+        "refused": null,
+        "laptop_seconds": 73.6
+      },
+      {
+        "run": "v1.v13-40983-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": false,
+        "replies_by_order": 0,
+        "on_current_code": true,
+        "lockfile_by": "the sandbox's requirements at d107aed are the image's",
+        "refused": null,
+        "laptop_seconds": 70.3
+      },
+      {
+        "run": "v2-1067-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": false,
+        "replies_by_order": 0,
+        "on_current_code": true,
+        "lockfile_by": "the sandbox's requirements at 3a2515b are the image's",
+        "refused": null,
+        "laptop_seconds": 79.6
+      },
+      {
+        "run": "v2-40983-s0-a1",
+        "passes": true,
+        "compare_exit": 0,
+        "compare": "PASS",
+        "model_file_compared": false,
+        "replies_by_order": 0,
+        "on_current_code": true,
+        "lockfile_by": "the sandbox's requirements at 3a2515b are the image's",
+        "refused": null,
+        "laptop_seconds": 62.9
+      }
+    ],
+    "image": {
+      "commit": "058c681f0e405b261cab0fbf11b60edaeccfa0ef",
+      "v1_code": "f19706f555ab559413cb106be80521acba437061df25edbbfa93a24fdec73afd",
+      "lockfile": "727ec31699c462cecdd689c794b4afd8a1228084d9ae725683509ce7080ad5c0",
+      "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+      "libgomp1": "14.2.0-19"
+    }
+  },
+  "ended": "2026-12-04T07:30:55"
+}

@@ -1,0 +1,100 @@
+{
+  "run_id": "wt-rehearsal-1-dev-v2-on-v1.v13-v2-23-s0-a1",
+  "system": "v2",
+  "dataset_id": 23,
+  "role": "dev",
+  "seed": 0,
+  "budget_seconds": 43200,
+  "work": {
+    "configurations": 200,
+    "model_calls": 100
+  },
+  "started": "2026-11-22T06:12:50+00:00",
+  "git_commit": "a9604f31c450d42273d435a42d7fbf662ef2fea5",
+  "image_id": "sha256:ace620a165569199ccbdf3dc14a6f63c57edb9267a136d932cb9ba6689574764",
+  "status": "scored",
+  "estimate": 0.744496,
+  "estimate_locked_at": "2026-11-22T06:21:52+00:00",
+  "estimate_sha256": "814555005a4d8209c9aa785bac4e677768b43e56f26146bc687222d27e3eab54",
+  "score": 0.7419503403811607,
+  "scored_at": "2026-11-22T06:21:53+00:00",
+  "train_seconds": 491.8,
+  "finished_within_budget": true,
+  "peak_memory_mb": 544.9,
+  "swapouts": 429456,
+  "hung": null,
+  "open_apps_mb": {
+    "chrome": 690,
+    "vscode": 374
+  },
+  "model": "lfm3:1.7b",
+  "model_settings": {
+    "name": "lfm3:1.7b",
+    "context": 32768,
+    "think": false,
+    "temperature": 0.3
+  },
+  "model_calls": 16,
+  "model_seconds": 305.4,
+  "tool_calls": 16,
+  "refused_calls": 4,
+  "unreadable_calls": 0,
+  "agent_ended": "finished",
+  "model_reloads": 0,
+  "max_prompt_tokens": 14188,
+  "cut_results": 0,
+  "ollama_version": "0.40.15",
+  "model_digest": "f609fc0ab12a126dbb26d8ff621a4de89e4b25661ccc9b0a9110c018a7f3f2d4",
+  "code_digest": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+  "finish": {
+    "by": "default",
+    "ignored": [],
+    "committed_features": true
+  },
+  "loop_tunes": [
+    {
+      "model_call": 12,
+      "tool_call": 10,
+      "arguments": {
+        "learner": "lgbm",
+        "max_trials": 169
+      }
+    }
+  ],
+  "flagged_kept": [],
+  "auditor": {
+    "ended": "recorded",
+    "flagged": [],
+    "model_calls": 3,
+    "model_seconds": 45.4,
+    "tool_calls": 3,
+    "refused_calls": 1,
+    "unreadable_calls": 0,
+    "seconds": 49.8,
+    "dropped": []
+  },
+  "image_recipe": {
+    "commit": "52afe40f4a846d888149e5bfbe62cdc72d856694-dirty",
+    "v1_code": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+    "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+    "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+    "libgomp1": "14.2.0-19"
+  },
+  "memory_mode": "page",
+  "unloads": 0,
+  "reload_seconds": 0.0,
+  "failure": null,
+  "error": null,
+  "steps": [
+    "2026-11-22T06:12:50+00:00 no model in memory",
+    "2026-11-22T06:12:50+00:00 training container launched",
+    "2026-11-22T06:12:50+00:00 stopped as hung after 7200 s without progress, and at 43200 s in any case",
+    "2026-11-22T06:21:52+00:00 the auditor flagged nothing, in 3 model calls; the agent ended: finished",
+    "2026-11-22T06:21:52+00:00 training container exited: code 0, 492 s",
+    "2026-11-22T06:21:52+00:00 estimate locked",
+    "2026-11-22T06:21:52+00:00 scoring container launched with the test features",
+    "2026-11-22T06:21:53+00:00 scoring container exited: code 0, 1 s",
+    "2026-11-22T06:21:53+00:00 predictions submitted",
+    "2026-11-22T06:21:53+00:00 scored"
+  ]
+}

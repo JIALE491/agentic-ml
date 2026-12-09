@@ -1,0 +1,25 @@
+{
+  "rule": "docs/adr/0132",
+  "system": "v2.guard",
+  "hosts": [
+    14,
+    23,
+    31,
+    151,
+    1489,
+    1494
+  ],
+  "cases": 36,
+  "handled": {
+    "after": 18,
+    "before": 16
+  },
+  "of": {
+    "after": 18,
+    "before": 18
+  },
+  "auditor_flagged": {
+    "after": 18,
+    "before": 2
+  }
+}

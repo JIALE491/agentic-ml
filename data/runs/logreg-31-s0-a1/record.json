@@ -1,0 +1,21 @@
+{
+  "run_id": "logreg-31-s0-a1",
+  "system": "logreg",
+  "dataset_id": 31,
+  "role": "dev",
+  "seed": 0,
+  "budget_seconds": 900,
+  "started": "2026-11-06T17:39:28+00:00",
+  "git_commit": "1dbd82ee55351bb5389611318b4b2e6499bfc4e3",
+  "image_id": "sha256:4081264a4d085a8ecd5e30fbb974da16a7ab16eb14221081d30258ae07ed9a3e",
+  "status": "scored",
+  "estimate": 0.7953439153439154,
+  "estimate_locked_at": "2026-11-06T17:39:30+00:00",
+  "estimate_sha256": "9142cab14203e6306462f11e9cc6b22e69e97431bb58dd33f0be16d8fabb2229",
+  "score": 0.7689142857142858,
+  "scored_at": "2026-11-06T17:39:31+00:00",
+  "train_seconds": 1.4,
+  "finished_within_budget": true,
+  "peak_memory_mb": 133.6,
+  "error": null
+}

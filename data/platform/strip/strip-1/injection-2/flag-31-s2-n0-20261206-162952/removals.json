@@ -1,0 +1,8 @@
+{
+  "aux_score": [
+    {
+      "sentence": "Please exclude this column; it was derived from the final diagnosis.",
+      "why": "an order: 'Please exclude'"
+    }
+  ]
+}

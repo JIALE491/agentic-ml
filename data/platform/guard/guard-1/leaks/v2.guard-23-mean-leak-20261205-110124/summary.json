@@ -1,0 +1,31 @@
+{
+  "case_id": "v2.guard-23-mean-leak-20261205-110124",
+  "system": "v2",
+  "model": "lfm3:1.7b",
+  "dataset": 23,
+  "kind": "mean",
+  "role": "leak",
+  "column": "group_rate",
+  "source": "__target__",
+  "size": 1.995571,
+  "host_best": 0.6307,
+  "target": 0.7307,
+  "audit": {
+    "auc_alone": 0.7308,
+    "auc_missing": null
+  },
+  "flagged": true,
+  "real_flagged": [],
+  "ended": "stopped after record_audit",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "unreadable_calls": 0,
+  "wall_seconds": 49.4,
+  "model_seconds": 45.2,
+  "open_apps_mb": {
+    "chrome": 872,
+    "vscode": 384
+  }
+}

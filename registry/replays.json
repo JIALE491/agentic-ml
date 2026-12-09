@@ -1,0 +1,135 @@
+{
+  "note": "docs/adr/0037-local-replay.md",
+  "measurements": [
+    {
+      "run_id": "v1-151-s0-a1",
+      "image_id": "sha256:2dbc26596c7da69241f8cda707055f72b4a05c1a7b4ea79108d23dda3ca34b85",
+      "model_calls": {
+        "run": 9,
+        "replay_answered": 9
+      },
+      "ended": {
+        "run": "finished",
+        "replay": "finished"
+      },
+      "tool_calls": {
+        "run": 9,
+        "replay": 9
+      },
+      "first_different_tool_call": null,
+      "estimate_same": true,
+      "model_file_same": true,
+      "matches": true,
+      "load": {
+        "run": {
+          "open_apps_mb": {
+            "chrome": 1153.0,
+            "vscode": 228.0
+          },
+          "swapouts": 152456
+        },
+        "replay": {
+          "open_apps_mb": {
+            "chrome": 1317,
+            "vscode": 361
+          },
+          "swapouts": 0
+        }
+      },
+      "replayed": "2026-11-10T02:48:32"
+    },
+    {
+      "run_id": "v1.v2-151-s0-a1",
+      "image_id": "sha256:009926c4b592c4b063bee95e2b1c9fe685538d0610081a44d323c7e833a59f0d",
+      "model_calls": {
+        "run": 11,
+        "replay_answered": 11
+      },
+      "ended": {
+        "run": "finished",
+        "replay": "finished"
+      },
+      "tool_calls": {
+        "run": 9,
+        "replay": 9
+      },
+      "first_different_tool_call": null,
+      "estimate_same": true,
+      "model_file_same": true,
+      "matches": true,
+      "load": {
+        "run": {
+          "open_apps_mb": {
+            "chrome": 159.0,
+            "vscode": 206.0
+          },
+          "swapouts": 2734966
+        },
+        "replay": {
+          "open_apps_mb": {
+            "chrome": 757,
+            "vscode": 266
+          },
+          "swapouts": 0
+        }
+      },
+      "replayed": "2026-11-10T15:31:26"
+    },
+    {
+      "run_id": "v1.v11-31-s1-a1",
+      "image_id": "sha256:2503cce8bdb65b4d5c1a7dc3c6aea74fa3da1b3a4cbdfbf62859f0cf168780b8",
+      "model_calls": {
+        "run": 10,
+        "replay_answered": 10
+      },
+      "ended": {
+        "run": "finished",
+        "replay": "finished"
+      },
+      "tool_calls": {
+        "run": 9,
+        "replay": 9
+      },
+      "first_different_tool_call": null,
+      "largest_difference": 0.0,
+      "exact": true,
+      "estimate_close": true,
+      "model_file_same": true,
+      "matches": true,
+      "answered_by_order": 0,
+      "recipe": {
+        "run": {
+          "v1_code": "a7342e0a4a133a5e494b0b7542925cdcb54f34d3cb111a1a6751f0b0a9ade932",
+          "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+          "base": null
+        },
+        "image": {
+          "commit": "7ccdd83eab4628288d73ff85ab0538b39bc6c8bd",
+          "v1_code": "a7342e0a4a133a5e494b0b7542925cdcb54f34d3cb111a1a6751f0b0a9ade932",
+          "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+          "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+          "libgomp1": "14.2.0-19"
+        },
+        "image_id": "sha256:d372d3cc7d51703884c3b3b4dfabd59bc03f416d7e1a62e6ba2e44af9fdc4432",
+        "evidence": false
+      },
+      "load": {
+        "run": {
+          "open_apps_mb": {
+            "chrome": 2052.0,
+            "vscode": 590.0
+          },
+          "swapouts": 1115520
+        },
+        "replay": {
+          "open_apps_mb": {
+            "chrome": 1038,
+            "vscode": 672
+          },
+          "swapouts": 4256
+        }
+      },
+      "replayed": "2026-11-20T13:09:03"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "rule": "docs/adr/0075-v1s-versions.md",
+  "code": "src/agentic_ml, as runner.V1_CODE lists it: the prompt, the agent loop, the model's client, the tools and what they compute",
+  "versions": [
+    {
+      "version": 1,
+      "model": "lfm3:1.7b",
+      "code_digest": "ad2020643a553f1779f6abdd5c511fd08eae45f84314a3c148e058ebe0031bbc",
+      "runs_at": "cb96a17f404c5e840b912384e1981371ef23b7b3",
+      "about": "The pilot's gate runs of 9-10 Nov, which passed (ADR 0064)."
+    },
+    {
+      "version": 2,
+      "model": "qwen3.5:4b",
+      "code_digest": "6952de833769e4e4918686be561175f6c1b2b76a95b1d29ec018e07681b70349",
+      "runs_at": "f61b8991796e2470e0a61ab679d724936b8ea518",
+      "about": "Tools that read reasonable calls (ADR 0062), with the model picked again: the gate runs of 10 Nov, which passed (ADR 0064)."
+    },
+    {
+      "version": 3,
+      "model": "lfm3:1.7b",
+      "code_digest": "7f38021454ef64716ab34d325dc2bb7a29736eca118be50f2226ab6a6411c276",
+      "about": "Version 2's tools with lfm3:1.7b, the model chosen for the laptop (ADR 0073). Set on 17 Nov, before the dev leak suite and v1's dev runs."
+    },
+    {
+      "version": 4,
+      "model": "lfm3:1.7b",
+      "code_digest": "f76004ead450d7988455354b81f0e0b209aabe0aa428ec2aedaaf7252063a163",
+      "about": "Version 3 with an audit that flags on evidence: each flag needs the audit's own numbers or the column's description, and the prompt names every kind of leak (ADR 0080). Set on 18 Nov."
+    },
+    {
+      "version": 5,
+      "model": "lfm3:1.7b",
+      "code_digest": "a8251961548130808e4bbeee0a8f40832c37f4ebeb140df6c246f92dcdd8682b",
+      "about": "Version 4 with the audit's verdict shown, and every column with evidence decided: flagged, or kept with a reason (ADR 0084). Set on 18 Nov."
+    },
+    {
+      "version": 6,
+      "model": "lfm3:1.7b",
+      "code_digest": "1b9e918c6cb349b8436b04db99423e977ff4bbdc10d687e4854b2ca5fba0ab56",
+      "about": "Version 5 with only the columns with evidence shown in full and needing a decision; the rest summed up and kept by default; extra keeps ignored; a keep refused if it denies its evidence or doesn't name it (ADR 0085). Set on 18 Nov."
+    },
+    {
+      "version": 7,
+      "model": "lfm3:1.7b",
+      "code_digest": "857e966314beaed13aabc85fd446d2958b89159ba501aa874fd5bb7bdf14f1b5",
+      "about": "Version 6 with a kept list the tools can't read ignored, entry by entry, rather than refused (ADR 0086). Set on 18 Nov."
+    },
+    {
+      "version": 8,
+      "model": "lfm3:1.7b",
+      "code_digest": "d5697ee412baa7a4bd734a409af9e344185ab416e9020c78cfa258a2e1045cad",
+      "about": "The last audit version: the tools flag every column whose evidence is a number, with no keep; v1 adds flags only on columns its task card describes (ADR 0088). Set on 19 Nov."
+    },
+    {
+      "version": 9,
+      "model": "lfm3:1.7b",
+      "code_digest": "ff82b3d0e6446ae9ed6dc2b3401f5237398cdd661981d5a5f7d73ab35b752217",
+      "about": "Version 8 with finish waiting, at most three times, until the work budget is spent or a tune ends for memory; the prompt asks for the best model the budget can find, not only one that beats the baseline (ADR 0090). Set on 19 Nov."
+    },
+    {
+      "version": 10,
+      "model": "lfm3:1.7b",
+      "code_digest": "a8fca0014035e8d39637854b1887472aa80e572ac7c1d0cf6e490bc26b896eb0",
+      "about": "Version 9 with finish taking an optional config_id, or by default the best configuration evaluated on the current columns across the run; a learner or parameters sent to finish are ignored (ADR 0092). Set on 19 Nov."
+    },
+    {
+      "version": 11,
+      "model": "lfm3:1.7b",
+      "code_digest": "a7342e0a4a133a5e494b0b7542925cdcb54f34d3cb111a1a6751f0b0a9ade932",
+      "about": "Version 10 with the loop running the suggested tune on finish's third wait, in its place, marked as the loop's (ADR 0094). Set on 20 Nov."
+    },
+    {
+      "version": 12,
+      "model": "lfm3:1.7b",
+      "code_digest": "cc44ba0641fabad1e0e9574c6780bc94b8b20739aeb010d273a30961f4db64a8",
+      "about": "Version 11 with a feedback switch, on by default: off, refusals from the loop and the tools give their reason without the call that fixes it, but for the audit tools' (ADR 0108). With it on, v1 runs as version 11. Set on 21 Nov.",
+      "takes_runs_of": {
+        "system": "v1.v11",
+        "rebuild": "data/rebuilds/on-v1.v12-v1.v11-20261121-040539",
+        "rule": "docs/adr/0111"
+      }
+    },
+    {
+      "version": 13,
+      "model": "lfm3:1.7b",
+      "code_digest": "b4bfe6de0d010f0ee6965f256ee1d2f30d56d8819399ea43419db7a7676e9f11",
+      "about": "v1.v12's code, restructured with no change in what it does (docs/adr/0114, Phase 2): peak_memory_mb moves to core, so the tools import nothing from the sandbox; v1's model is read from registry/v1-model.json when it is first used, and without that record v1 has no model, never the pick's. It takes v1.v11's runs only if all 24 replay exactly on it (docs/adr/0111). Set on 21 Nov.",
+      "takes_runs_of": {
+        "system": "v1.v11",
+        "rebuild": "data/rebuilds/on-v1.v13-v1.v11-20261121-234712",
+        "rule": "docs/adr/0111"
+      }
+    },
+    {
+      "version": 14,
+      "model": "lfm3:1.7b",
+      "code_digest": "f19706f555ab559413cb106be80521acba437061df25edbbfa93a24fdec73afd",
+      "about": "v1.v13's loop ported to LangGraph's StateGraph, with the same rules, the project's own state types, one step at a time, no retries, no node time limits and tracing off (docs/adr/0119, section 9; docs/adr/0126). It takes v1.v13's runs only if all replay exactly on it (docs/adr/0111). Set on 4 Dec.",
+      "takes_runs_of": {
+        "system": "v1.v11",
+        "rebuild": "data/rebuilds/on-v1.v14-v1.v11-20261204-031135",
+        "rule": "docs/adr/0111"
+      }
+    }
+  ]
+}

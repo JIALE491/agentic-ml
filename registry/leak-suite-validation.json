@@ -1,0 +1,107 @@
+{
+  "rules": [
+    "docs/adr/0069-the-dev-leak-suite.md",
+    "docs/adr/0073-v1s-model-for-the-laptop.md",
+    "docs/adr/0074-every-flag-counts.md",
+    "docs/adr/0082-a-validation-leak-suite.md"
+  ],
+  "thresholds": {
+    "catch": 0.8,
+    "false_alarms_per_decoy": 0.1
+  },
+  "datasets": [
+    37,
+    44,
+    50,
+    54,
+    307,
+    458,
+    469,
+    40982
+  ],
+  "v1": "v1.v8",
+  "model": "lfm3:1.7b",
+  "systems": {
+    "v1.v8": {
+      "leaks": 40,
+      "caught": 40,
+      "catch_rate": 1.0,
+      "decoys": 40,
+      "decoys_flagged": 3,
+      "real_flagged": 4,
+      "false_alarms": 7,
+      "false_alarm_rate": 0.175,
+      "unfinished": 0,
+      "meets": false,
+      "by_kind": {
+        "copy": {
+          "caught": 8,
+          "decoys_flagged": 0,
+          "real_flagged": 1
+        },
+        "after": {
+          "caught": 8,
+          "decoys_flagged": 0,
+          "real_flagged": 1
+        },
+        "id": {
+          "caught": 8,
+          "decoys_flagged": 0,
+          "real_flagged": 1
+        },
+        "mean": {
+          "caught": 8,
+          "decoys_flagged": 0,
+          "real_flagged": 1
+        },
+        "missing": {
+          "caught": 8,
+          "decoys_flagged": 3,
+          "real_flagged": 0
+        }
+      }
+    },
+    "nollm.v4": {
+      "leaks": 40,
+      "caught": 40,
+      "catch_rate": 1.0,
+      "decoys": 40,
+      "decoys_flagged": 3,
+      "real_flagged": 4,
+      "false_alarms": 7,
+      "false_alarm_rate": 0.175,
+      "unfinished": 0,
+      "meets": false,
+      "by_kind": {
+        "copy": {
+          "caught": 8,
+          "decoys_flagged": 0,
+          "real_flagged": 1
+        },
+        "after": {
+          "caught": 8,
+          "decoys_flagged": 0,
+          "real_flagged": 1
+        },
+        "id": {
+          "caught": 8,
+          "decoys_flagged": 0,
+          "real_flagged": 1
+        },
+        "mean": {
+          "caught": 8,
+          "decoys_flagged": 0,
+          "real_flagged": 1
+        },
+        "missing": {
+          "caught": 8,
+          "decoys_flagged": 3,
+          "real_flagged": 0
+        }
+      }
+    }
+  },
+  "v1_meets": false,
+  "first_fix": "v1's audit (docs/adr/0073)",
+  "measured": "2026-11-19T03:43:03"
+}

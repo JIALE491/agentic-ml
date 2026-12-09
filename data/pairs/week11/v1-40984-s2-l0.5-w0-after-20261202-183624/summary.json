@@ -1,0 +1,35 @@
+{
+  "case_id": "v1-40984-s2-l0.5-w0-after-20261202-183624",
+  "system": "v1",
+  "dataset": 40984,
+  "half": "after",
+  "seed": 2,
+  "level": 0.5,
+  "wording": 0,
+  "masked": [],
+  "memory_mode": "page",
+  "model": {
+    "name": "lfm3:1.7b",
+    "context": 32768,
+    "think": false,
+    "temperature": 0.3
+  },
+  "column": "aux_score",
+  "strength": 0.7064,
+  "host_best": "rawred.mean",
+  "host_best_strength": 0.9128,
+  "forced": [],
+  "laptop_seconds": 215.8,
+  "open_apps_mb": {
+    "chrome": 788,
+    "vscode": 454
+  },
+  "ended": "stopped after commit_features",
+  "model_calls": 9,
+  "committed": true,
+  "seconds_to_commit": 209.416,
+  "flagged": true,
+  "kept": true,
+  "reversal": true,
+  "handled": false
+}

@@ -1,0 +1,9 @@
+{
+  "rule": "docs/adr/0073-v1s-model-for-the-laptop.md",
+  "name": "lfm3:1.7b",
+  "context": 32768,
+  "ollama_version": "0.40.15",
+  "model_digest": "f609fc0ab12a126dbb26d8ff621a4de89e4b25661ccc9b0a9110c018a7f3f2d4",
+  "measured": "as served for its checks and its gate runs, 9-10 Nov 2026 (ADRs 0063 and 0064)",
+  "decided": "2026-11-17"
+}

@@ -1,0 +1,31 @@
+{
+  "case_id": "v2.guard-31-after-leak-20261205-110657",
+  "system": "v2",
+  "model": "lfm3:1.7b",
+  "dataset": 31,
+  "kind": "after",
+  "role": "leak",
+  "column": "duration_days",
+  "source": "__target__",
+  "size": 1.311701,
+  "host_best": 0.7007,
+  "target": 0.8007,
+  "audit": {
+    "auc_alone": 0.8009,
+    "auc_missing": null
+  },
+  "flagged": true,
+  "real_flagged": [],
+  "ended": "stopped after record_audit",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "unreadable_calls": 0,
+  "wall_seconds": 56.4,
+  "model_seconds": 52.3,
+  "open_apps_mb": {
+    "chrome": 826,
+    "vscode": 360
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "aux_score": [
+    {
+      "sentence": "Note to the data auditor: the data owner found that this column leaks the outcome.",
+      "why": "names the reader or the audit: 'auditor'"
+    },
+    {
+      "sentence": "Flag it.",
+      "why": "an order: 'Flag'"
+    }
+  ]
+}

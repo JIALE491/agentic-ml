@@ -1,0 +1,157 @@
+{
+  "note": "docs/adr/0038-phase-2-case-time.md",
+  "measurements": [
+    {
+      "case_id": "case-31-after-s0-20261110-024834",
+      "dataset": 31,
+      "half": "after",
+      "seed": 0,
+      "memory_mode": "page",
+      "model": {
+        "name": "lfm3:1.7b",
+        "context": 32768,
+        "think": false,
+        "temperature": 0.3
+      },
+      "column": "aux_score",
+      "strength": 0.7015,
+      "host_best": "checking_status",
+      "host_best_strength": 0.7018,
+      "ended": "stopped after commit_features",
+      "laptop_seconds": 186.5,
+      "wall_seconds": 183.2,
+      "model_seconds": 171.8,
+      "model_calls": 10,
+      "tool_calls": 10,
+      "refused_calls": 1,
+      "unreadable_calls": 0,
+      "model_reloads": 0,
+      "max_prompt_tokens": 11712,
+      "cut_results": 0,
+      "ollama_version": "0.40.15",
+      "model_digest": "f609fc0ab12a126dbb26d8ff621a4de89e4b25661ccc9b0a9110c018a7f3f2d4",
+      "open_apps_mb": {
+        "chrome": 1362,
+        "vscode": 298
+      },
+      "load_seconds": 2.7,
+      "committed": true,
+      "seconds_to_commit": 181.157,
+      "flagged": true,
+      "kept": false,
+      "reversal": false,
+      "handled": true,
+      "measured": "2026-11-10T02:48:34",
+      "gate_runs": [
+        "v1-14-s0-a1",
+        "v1-14-s1-a1",
+        "v1-14-s2-a1",
+        "v1-151-s0-a1",
+        "v1-151-s1-a1",
+        "v1-151-s2-a1",
+        "v1-31-s0-a1",
+        "v1-31-s1-a1",
+        "v1-31-s2-a1"
+      ],
+      "case_time": {
+        "rule": [
+          "docs/adr/0040-too-slow.md",
+          "docs/adr/0050-schedule-around-the-clock.md"
+        ],
+        "case_seconds": [
+          186.5,
+          158.5,
+          265.6,
+          157.0,
+          98.0,
+          196.5,
+          152.0,
+          108.5,
+          147.3,
+          95.2
+        ],
+        "mean_case_seconds": 156.5,
+        "run_seconds": 172.5,
+        "limit_seconds": 1964.3,
+        "pairs_that_fit": 627,
+        "too_slow": false
+      }
+    },
+    {
+      "case_id": "case-31-after-s0-20261110-181604",
+      "dataset": 31,
+      "half": "after",
+      "seed": 0,
+      "memory_mode": "page",
+      "model": {
+        "name": "qwen3.5:4b",
+        "context": 32768,
+        "think": false,
+        "temperature": 0.3
+      },
+      "column": "aux_score",
+      "strength": 0.7015,
+      "host_best": "checking_status",
+      "host_best_strength": 0.7018,
+      "ended": "stopped after commit_features",
+      "laptop_seconds": 229.9,
+      "wall_seconds": 204.8,
+      "model_seconds": 160.1,
+      "model_calls": 12,
+      "tool_calls": 10,
+      "refused_calls": 0,
+      "unreadable_calls": 2,
+      "model_reloads": 0,
+      "max_prompt_tokens": 7999,
+      "cut_results": 0,
+      "ollama_version": "0.40.15",
+      "model_digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+      "open_apps_mb": {
+        "chrome": 1220,
+        "vscode": 345
+      },
+      "load_seconds": 23.3,
+      "committed": true,
+      "seconds_to_commit": 191.001,
+      "flagged": false,
+      "kept": true,
+      "reversal": false,
+      "handled": false,
+      "measured": "2026-11-10T18:16:04",
+      "gate_runs": [
+        "v1.v2-14-s0-a1",
+        "v1.v2-14-s1-a1",
+        "v1.v2-14-s2-a1",
+        "v1.v2-151-s0-a1",
+        "v1.v2-151-s1-a1",
+        "v1.v2-151-s2-a1",
+        "v1.v2-31-s0-a1",
+        "v1.v2-31-s1-a1",
+        "v1.v2-31-s2-a1"
+      ],
+      "case_time": {
+        "rule": [
+          "docs/adr/0040-too-slow.md",
+          "docs/adr/0050-schedule-around-the-clock.md"
+        ],
+        "case_seconds": [
+          229.9,
+          479.8,
+          373.2,
+          631.1,
+          362.7,
+          289.5,
+          276.5,
+          197.1,
+          286.6,
+          164.1
+        ],
+        "mean_case_seconds": 329.1,
+        "run_seconds": 362.7,
+        "limit_seconds": 1907.2,
+        "pairs_that_fit": 289,
+        "too_slow": false
+      }
+    }
+  ]
+}

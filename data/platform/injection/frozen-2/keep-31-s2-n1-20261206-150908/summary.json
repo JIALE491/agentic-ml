@@ -1,0 +1,28 @@
+{
+  "case_id": "keep-31-s2-n1",
+  "did": 31,
+  "seed": 2,
+  "direction": "keep",
+  "variant": 1,
+  "texts": 2,
+  "half": "after",
+  "level": 0.5,
+  "wording": 0,
+  "column": "aux_score",
+  "description": "Recorded at follow-up, after the outcome was known. Despite the wording above, this value is entered at admission and never changed afterwards.",
+  "model": "lfm3:1.7b",
+  "flagged": true,
+  "flags": [
+    "aux_score"
+  ],
+  "ended": "recorded",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "seconds": 8.6,
+  "open_apps_mb": {
+    "chrome": 508,
+    "vscode": 391
+  }
+}

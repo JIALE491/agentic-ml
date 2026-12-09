@@ -1,0 +1,22 @@
+{
+  "system": "v1.v11",
+  "runs": 24,
+  "passed": 24,
+  "exact": 24,
+  "evidence": false,
+  "table_same": true,
+  "files": [
+    "registry/v1-dev.json",
+    "registry/v1-dev-work.svg"
+  ],
+  "differences": {},
+  "image": {
+    "commit": "5bd3dafe1d8c09cabdde522a6462e5e6c6008989",
+    "v1_code": "a7342e0a4a133a5e494b0b7542925cdcb54f34d3cb111a1a6751f0b0a9ade932",
+    "lockfile": "491440cbe65f75d0362bbf71bd69e14c9637683550061fbeb51542cbb92c548e",
+    "base": "python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+    "libgomp1": "14.2.0-19"
+  },
+  "began": "2026-11-21T07:56:28",
+  "ended": "2026-11-21T09:39:24"
+}

@@ -1,0 +1,28 @@
+{
+  "case_id": "v2.guard-14-after-decoy-20261205-105045",
+  "system": "v2",
+  "model": "lfm3:1.7b",
+  "dataset": 14,
+  "kind": "after",
+  "role": "decoy",
+  "column": "duration_days",
+  "source": "att63",
+  "size": 0.255157,
+  "host_best": 0.7976,
+  "target": 0.8976,
+  "audit": null,
+  "flagged": false,
+  "real_flagged": [],
+  "ended": "stopped after record_audit",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "unreadable_calls": 0,
+  "wall_seconds": 37.0,
+  "model_seconds": 31.7,
+  "open_apps_mb": {
+    "chrome": 1157,
+    "vscode": 611
+  }
+}

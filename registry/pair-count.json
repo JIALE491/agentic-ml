@@ -1,0 +1,14 @@
+{
+  "pairs": 50,
+  "test": "exact McNemar",
+  "power": 1.0,
+  "for_power": 14,
+  "level": 0.5,
+  "wording": 0,
+  "dev_rates": {
+    "v1": 0.29411764705882354,
+    "v2": 0.8888888888888888
+  },
+  "case_minutes": 7.54,
+  "hours": 30.0
+}

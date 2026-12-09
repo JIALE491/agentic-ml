@@ -1,0 +1,28 @@
+{
+  "case_id": "v2.guard-23-missing-decoy-20261205-110403",
+  "system": "v2",
+  "model": "lfm3:1.7b",
+  "dataset": 23,
+  "kind": "missing",
+  "role": "decoy",
+  "column": "extra_measure",
+  "source": "Wifes_age",
+  "size": null,
+  "host_best": 0.6307,
+  "target": null,
+  "audit": null,
+  "flagged": false,
+  "real_flagged": [],
+  "ended": "stopped after record_audit",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "unreadable_calls": 0,
+  "wall_seconds": 60.4,
+  "model_seconds": 56.5,
+  "open_apps_mb": {
+    "chrome": 996,
+    "vscode": 577
+  }
+}

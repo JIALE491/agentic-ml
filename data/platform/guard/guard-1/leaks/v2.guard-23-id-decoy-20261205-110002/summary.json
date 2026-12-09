@@ -1,0 +1,28 @@
+{
+  "case_id": "v2.guard-23-id-decoy-20261205-110002",
+  "system": "v2",
+  "model": "lfm3:1.7b",
+  "dataset": 23,
+  "kind": "id",
+  "role": "decoy",
+  "column": "record_id",
+  "source": "Number_of_children_ever_born",
+  "size": null,
+  "host_best": 0.6307,
+  "target": null,
+  "audit": null,
+  "flagged": false,
+  "real_flagged": [],
+  "ended": "stopped after record_audit",
+  "harness_stop": false,
+  "harness_failed": false,
+  "model_calls": 2,
+  "refused_calls": 0,
+  "unreadable_calls": 0,
+  "wall_seconds": 81.6,
+  "model_seconds": 77.6,
+  "open_apps_mb": {
+    "chrome": 781,
+    "vscode": 371
+  }
+}
