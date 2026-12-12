@@ -34,7 +34,11 @@ On 20 benchmark datasets from OpenML-CC18, 3 seeds each:
   help. (Exact McNemar test, p = 4.1 × 10⁻⁹.)
 - **The price:** v2's audit rules also dropped two real columns, the call's duration on
   bank-marketing and a thyroid test on sick, which cost it accuracy on those two datasets
-  (median 0.034 below FLAML). Both are columns a realistic model may not have.
+  (median 0.034 below FLAML). Both are columns a realistic model may not have. An exploratory
+  check made after the benchmark removed the call's duration for every system with
+  `--known-later`: over seeds 0 to 2, v2.strip's mean was 0.8006 and FLAML's 0.8007, against
+  about 0.80 and 0.935 on the benchmark, where FLAML kept it
+  ([Tried here](docs/your-data.md#bank-marketing-with-the-call-length-removed)).
 
 | | v1 | v2 |
 | --- | --- | --- |
@@ -95,7 +99,8 @@ uv run agentic-ml data-report churn                     # its test score beside 
 Your data stays in `mydata/`, on your machine. Guide: [docs/your-data.md](docs/your-data.md).
 
 **Use another model:** any model Ollama serves, or any local server with the OpenAI chat API
-(vLLM, llama.cpp, LM Studio): [docs/other-models.md](docs/other-models.md).
+(vLLM, llama.cpp, LM Studio), saved once by name with `model-add` and chosen with `--profile`:
+[docs/other-models.md](docs/other-models.md).
 
 **Run the API with Docker** (no Python needed on the host, only Docker, and Ollama for runs):
 

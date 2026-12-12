@@ -35,10 +35,15 @@ from dataclasses import asdict, dataclass, fields, replace
 from pathlib import Path
 from typing import Any
 
+import numpy as np
 import pandas as pd
+from sklearn.metrics import get_scorer
 
 from agentic_ml.agents import loop, ollama, systems
+from agentic_ml.core import audit, cv
 from agentic_ml.core.clock import utc_now
+from agentic_ml.core.features import closest
+from agentic_ml.core.metrics import sklearn_scorer
 from agentic_ml.core.run_record import RunRecord
 from agentic_ml.data import split
 from agentic_ml.harness import agents as harness_agents
@@ -51,6 +56,7 @@ from agentic_ml.team import (
     run_stage,  # noqa: F401  registers v2's training stage with the runner
     v2,
 )
+from agentic_ml.tools.toolbox import EVIDENCE
 
 MYDATA = REPO_ROOT / "mydata"  # untracked, and outside data/, which the data manifest reads
 NAME = re.compile(r"[a-z0-9][a-z0-9-]{0,39}")
@@ -67,6 +73,8 @@ ROWS_AT_3_GB = 50_000  # adult's 48,842 rows ran in the 3 GB sandbox
 COLUMNS_AT_32K = 81  # MiceProtein's 81 columns peaked at 23,965 prompt tokens, 73% of 32,768
 DATE_SHARE = 0.9  # a text column is dates if this share of a sample parses as dates
 LOCAL_IDS = 900_000_000  # a dataset's local id is above every OpenML id
+STRONG_ALONE = EVIDENCE["auc_alone"]  # a column this good alone is worth asking about: 0.95
+KNOWN = ("before", "after")  # when a column's value is known, against the prediction
 
 
 class DataError(RuntimeError):
@@ -271,14 +279,20 @@ def add(
     name: str | None = None,
     descriptions: Path | None = None,
     budget: str | None = None,
+    known_later: Sequence[str] = (),
 ) -> dict[str, Any]:
-    """Check a user's file and seal a split of it in its own folder."""
+    """Check a user's file and seal a split of it in its own folder. The columns the user says
+    are known only after the outcome are removed first, so no system sees them."""
     found = dataset(name or name_of(path))
     if found.folder.exists():
         raise DataError(f"{found.folder} exists: use another --name, or remove that folder")
     limits = parse_budget(budget)
-    frame, notes = check(read(path), target, limits)
-    given = _descriptions(descriptions, frame, target) if descriptions else None
+    raw = read(path).rename(columns=str)
+    given, said_after = _descriptions(descriptions, raw, target) if descriptions else (None, [])
+    removed = _known_later(raw, target, known_later, said_after, descriptions)
+    frame, notes = check(raw.drop(columns=[c["column"] for c in removed]), target, limits)
+    if given is not None:
+        given = {k: v for k, v in given.items() if k in frame.columns}
     features, labels = frame.drop(columns=[target]), frame[target]
     try:
         entry = split.seal(found.did, features, labels, found.root)
@@ -293,6 +307,7 @@ def add(
         found.descriptions.write_text(json.dumps(out, indent=2) + "\n")
         if removals:
             (found.folder / strip.REMOVALS).write_text(json.dumps(removals, indent=2) + "\n")
+    strong = strong_alone(found, entry)
     record = {
         "rule": "docs/adr/0147",
         "name": found.name,
@@ -310,23 +325,99 @@ def add(
         "budget": asdict(limits),
         "notes": notes,
         "removed_from_descriptions": removals,
+        "known_later": removed,  # removed before the split, by the user
+        "strong_alone": strong,  # left in, each worth asking about
         "made": utc_now(),
     }
     found.record.write_text(json.dumps(record, indent=2) + "\n")
     return record
 
 
-def _descriptions(path: Path, frame: pd.DataFrame, target: str) -> dict[str, str]:
+def _descriptions(path: Path, frame: pd.DataFrame, target: str) -> tuple[dict[str, str], list[str]]:
+    """The descriptions' texts, and the columns they say are known only after the outcome. A
+    column's entry is its text, or `{"text": ..., "known": "after"}`."""
     try:
         given = json.loads(path.read_text())
     except (OSError, ValueError) as error:
         raise DataError(f"--descriptions {path}: not a JSON file: {error}") from None
-    if not isinstance(given, dict) or not all(isinstance(v, str) for v in given.values()):
-        raise DataError("--descriptions is a JSON object of column name to text")
+    shape = ("--descriptions is a JSON object of column name to text, or to "
+             '{"text": "...", "known": "after"}')  # fmt: skip
+    if not isinstance(given, dict):
+        raise DataError(shape)
+    texts, after = {}, []
+    for column, entry in given.items():
+        if isinstance(entry, dict):
+            text, known = entry.get("text", ""), entry.get("known", "before")
+            if set(entry) - {"text", "known"} or not isinstance(text, str):
+                raise DataError(f"{shape}; {column!r} is {json.dumps(entry)}")
+            if known not in KNOWN:
+                raise DataError(f'--descriptions: {column!r} has "known": {json.dumps(known)}; '
+                                f"it is {' or '.join(map(json.dumps, KNOWN))}")  # fmt: skip
+            if known == "after":
+                after.append(column)
+            if text:
+                texts[column] = text
+        elif isinstance(entry, str):
+            texts[column] = entry
+        else:
+            raise DataError(shape)
     unknown = sorted(set(given) - set(frame.columns) - {target})
     if unknown:
         raise DataError(f"--descriptions names columns the file doesn't have: {unknown}")
-    return {k: v for k, v in given.items() if k != target}
+    if target in after:
+        raise DataError(f'--descriptions: {target!r} is the target; "known" is for the other '
+                        "columns")  # fmt: skip
+    return {k: v for k, v in texts.items() if k != target}, after
+
+
+def _known_later(
+    frame: pd.DataFrame,
+    target: str,
+    flagged: Sequence[str],
+    said_after: Sequence[str],
+    descriptions: Path | None,
+) -> list[dict[str, Any]]:
+    """The columns to remove, each with where the user said it: `--known-later`, the
+    descriptions, or both. A misspelt column, the target, or a column the descriptions say is
+    known before the outcome is refused."""
+    for column in flagged:
+        if column == target:
+            raise DataError(f"--known-later: {column!r} is the target, the column to predict")
+        if column not in frame.columns:
+            raise DataError(f"--known-later: no column {column!r}"
+                            f"{closest(column, map(str, frame.columns))}")  # fmt: skip
+    if descriptions is not None and flagged:
+        entries = json.loads(descriptions.read_text())
+        before = [c for c in flagged if isinstance(entries.get(c), dict)
+                  and entries[c].get("known", "before") == "before"]  # fmt: skip
+        if before:
+            raise DataError(f"--known-later names {before}, which --descriptions says are "
+                            'known before the outcome ("known": "before")')  # fmt: skip
+    removed = []
+    for column in dict.fromkeys([*flagged, *said_after]):  # in order, each once
+        said = [w for w, names in (("--known-later", flagged), ("descriptions", said_after))
+                if column in names]  # fmt: skip
+        removed.append({"column": column, "said_in": said})
+    if removed and len(removed) >= len(frame.columns) - 1:
+        raise DataError("--known-later removes every column: there are none left to learn from")
+    return removed
+
+
+def strong_alone(found: Dataset, entry: dict[str, Any]) -> list[dict[str, Any]]:
+    """The columns left that predict the target almost perfectly alone, on the training split:
+    cross-validated ROC AUC at least STRONG_ALONE, as the audit tool computes it. A warning: such
+    a column may be known only after the outcome. The test split isn't read."""
+    train = pd.read_parquet(split.split_paths(found.did, found.root).train)
+    x = train.drop(columns=[split.TARGET])
+    labels = train[split.TARGET].astype(str)
+    classes = sorted(labels.unique())
+    y = pd.Categorical(labels, categories=classes).codes.astype(np.int64)
+    kinds = {c: "numeric" if pd.api.types.is_numeric_dtype(x[c]) else "categorical"
+             for c in x.columns}  # fmt: skip
+    scorer = get_scorer(sklearn_scorer(len(classes)))
+    found_columns = audit.audit_columns(x, y, cv.folds(y, 0), scorer, kinds)
+    return [{"column": a.column, "auc_alone": a.auc_alone} for a in found_columns
+            if a.auc_alone >= STRONG_ALONE]  # fmt: skip
 
 
 # The runs
@@ -534,5 +625,10 @@ def markdown(result: dict[str, Any]) -> str:
             f"{', '.join(r['dropped']) or ''} |"
         )
     lines += ["", "The difference is the system's test ROC AUC minus FLAML's on the same seed."]
+    later = [c["column"] for c in about.get("known_later", [])]
+    if later:
+        shown = ", ".join(later)
+        lines.append(f"removed by you before the split, known only after the outcome: {shown}; "
+                     "no system saw them. 'dropped' is the audit's")  # fmt: skip
     lines += [f"note: {n}" for n in about.get("notes", [])]
     return "\n".join(lines)

@@ -17,7 +17,9 @@ from agentic_ml.platform import (
     doctor,
     evals,
     guard,
+    model_check,
     mydata,
+    profiles,
     resume,
     strip,
     trace_view,
@@ -127,17 +129,61 @@ def cmd_decide(args: argparse.Namespace) -> int:
     return 0
 
 
+def _max_output(given: int | None) -> int | None:
+    """`--max-output`: the default limit if not given, no limit for 0."""
+    return trial.MAX_OUTPUT if given is None else (given or None)
+
+
+def _profile(args: argparse.Namespace, *flags: str) -> profiles.Flags | None:
+    """The flags `--profile` stands for, checked against its server; None without it. Refuses
+    a profile given with the flags it replaces."""
+    if args.profile is None:
+        return None
+    given = [f"--{f.replace('_', '-')}" for f in flags if getattr(args, f, None) is not None]
+    if given:
+        raise profiles.ProfileError(f"give --profile or {', '.join(given)}, not both")
+    return profiles.check(args.profile)
+
+
+def cmd_model_add(args: argparse.Namespace) -> int:
+    """Save a named profile: a model, its server, context and output limit."""
+    try:
+        record = profiles.add(args.name, args.model, args.context, _max_output(args.max_output),
+                              args.server, replace=args.replace)  # fmt: skip
+    except profiles.ProfileError as refused:
+        print(f"refused: {refused}", file=sys.stderr)
+        return 1
+    print(json.dumps(record, indent=2))
+    print(f"saved {args.name}: {profiles.described(record)}; in {profiles.path()}")
+    return 0
+
+
+def cmd_model_check(args: argparse.Namespace) -> int:
+    """Whether a profile's model works here, part by part, and how long the full jobs would take.
+    Exits 0 if usable, 2 if slow or not usable."""
+    try:
+        result = model_check.run(args.name, args.limit_hours)
+    except (profiles.ProfileError, model_check.CheckError, trial.TrialError) as refused:
+        print(f"refused: {refused}", file=sys.stderr)
+        return 1
+    return 0 if result["verdict"] == "usable" else steps.RECORDED
+
+
 def cmd_trial_init(args: argparse.Namespace) -> int:
     """A trial with another model: its model recorded as its server serves it."""
     try:
+        chosen = _profile(args, "model", "server", "context", "max_output")
+        if chosen is None and args.model is None:
+            print("give --model TAG, or --profile NAME", file=sys.stderr)
+            return steps.USAGE
         record = trial.init(
             args.name,
-            args.model,
-            args.context,
-            max_output=args.max_output or None,
-            server=args.server,
+            chosen.model if chosen else args.model,
+            chosen.context if chosen else (args.context or trial.CONTEXT),
+            max_output=chosen.max_output if chosen else _max_output(args.max_output),
+            server=chosen.server if chosen else args.server,
         )
-    except trial.TrialError as refused:
+    except (trial.TrialError, profiles.ProfileError) as refused:
         print(refused, file=sys.stderr)
         return 1
     print(json.dumps(record, indent=2))
@@ -190,6 +236,7 @@ def cmd_data_add(args: argparse.Namespace) -> int:
             args.name,
             Path(args.descriptions) if args.descriptions else None,
             args.budget,
+            args.known_later or (),
         )
     except mydata.DataError as refused:
         print(f"refused: {refused}", file=sys.stderr)
@@ -202,6 +249,14 @@ def cmd_data_add(args: argparse.Namespace) -> int:
     for column, removed in record["removed_from_descriptions"].items():
         for item in removed:
             print(f"removed from {column!r}'s description ({item['why']}): {item['sentence']}")
+    for item in record["known_later"]:
+        print(f"removed {item['column']!r} before the split, known only after the outcome "
+              f"({' and '.join(item['said_in'])}): no system sees it")  # fmt: skip
+    for item in record["strong_alone"]:
+        print(f"warning: {item['column']!r} alone predicts {record['target']!r} almost perfectly "
+              f"(cross-validated ROC AUC {item['auc_alone']:.3f} on the training split). Is it "
+              "known when the prediction is made? If it is only known after the outcome, add "
+              f"the file again with --known-later {item['column']}")  # fmt: skip
     print(f"next: uv run agentic-ml data-run {record['name']} --system v2.strip")
     return 0
 
@@ -209,9 +264,19 @@ def cmd_data_add(args: argparse.Namespace) -> int:
 def cmd_data_run(args: argparse.Namespace) -> int:
     """A system on a user's dataset, with FLAML beside it."""
     try:
-        return mydata.run(args.name, args.system, args.seeds or (0,), args.model, args.server,
-                          args.max_output or None)  # fmt: skip
-    except mydata.DataError as refused:
+        chosen = _profile(args, "model", "server", "max_output")
+        if chosen is None:
+            return mydata.run(args.name, args.system, args.seeds or (0,), args.model,
+                              args.server, _max_output(args.max_output))  # fmt: skip
+        context = mydata.dataset(args.name).budget().context
+        if chosen.context != context:
+            raise profiles.ProfileError(
+                f"profile {args.profile} has a {chosen.context:,}-token context; {args.name}'s "
+                f"budget is {context:,}. Make a profile with --context {context}"
+            )
+        return mydata.run(args.name, args.system, args.seeds or (0,), chosen.model,
+                          chosen.server, chosen.max_output)  # fmt: skip
+    except (mydata.DataError, profiles.ProfileError) as refused:
         print(f"refused: {refused}", file=sys.stderr)
         return 1
 
@@ -228,7 +293,7 @@ def cmd_data_report(args: argparse.Namespace) -> int:
 
 def cmd_doctor(args: argparse.Namespace) -> int:
     """Is this machine ready to run the project? Each missing piece with its fix."""
-    return doctor.run()
+    return doctor.run(args.profile)
 
 
 COMMANDS: dict[str, tuple[str, Callable[[argparse.Namespace], int]]] = {
@@ -245,6 +310,8 @@ COMMANDS: dict[str, tuple[str, Callable[[argparse.Namespace], int]]] = {
     "approve": ("Approve one run asked for through the API", cmd_decide),
     "reject": ("Reject one run asked for through the API", cmd_decide),
     "doctor": ("Check this machine is ready to run the project, and say how to fix it", cmd_doctor),
+    "model-add": ("Save a model, its server, context and output limit by name", cmd_model_add),
+    "model-check": ("Check a saved model works here, and project its hours", cmd_model_check),
     "trial-init": ("Start a trial of the project with another model", cmd_trial_init),
     "trial-run": ("Run a trial's systems, apart from the published runs", cmd_trial_run),
     "trial-leaks": (
@@ -293,15 +360,36 @@ def add_arguments(name: str, parser: argparse.ArgumentParser) -> None:
         parser.add_argument("--seeds", type=int, nargs="*", help="some of 0 1 2; all if none")
     if name in ("trial-init", "trial-run", "trial-leaks", "trial-pairs", "trial-report"):
         parser.add_argument("name", help="the trial's name: lowercase letters, digits, dashes")
-    if name == "trial-init":
+    if name == "model-add":
+        parser.add_argument("name", help="the profile's name: lowercase letters, digits, dashes")
         parser.add_argument(
-            "--model", required=True, help="an Ollama tag, pulled already; or the server's name"
+            "--replace", action="store_true", help="record a profile again, as served now"
         )
-        parser.add_argument("--context", type=int, default=32768, help="tokens; v1's is 32768")
+    if name == "model-check":
+        parser.add_argument("name", help="a profile saved with model-add")
+        parser.add_argument(
+            "--limit-hours",
+            type=float,
+            default=model_check.LIMIT_HOURS,
+            help="slow if v1's 24 dev runs are projected past this many hours (default "
+            f"{model_check.LIMIT_HOURS})",
+        )
+    if name in ("trial-init", "model-add"):
+        parser.add_argument(
+            "--model",
+            required=name == "model-add",
+            help="an Ollama tag, pulled already; or the server's name",
+        )
+        parser.add_argument(
+            "--context",
+            type=int,
+            default=trial.CONTEXT if name == "model-add" else None,
+            help=f"tokens (default {trial.CONTEXT}, v1's)",
+        )
         parser.add_argument(
             "--max-output",
             type=int,
-            default=trial.MAX_OUTPUT,
+            default=None,
             help=f"tokens one reply may write (default {trial.MAX_OUTPUT}); 0 for no limit",
         )
         parser.add_argument(
@@ -309,6 +397,10 @@ def add_arguments(name: str, parser: argparse.ArgumentParser) -> None:
             default=None,
             help="a local server that speaks the OpenAI chat API, such as "
             "http://127.0.0.1:8000/v1 (vLLM, llama.cpp, LM Studio); Ollama if not given",
+        )
+    if name in ("trial-init", "data-run", "doctor"):
+        parser.add_argument(
+            "--profile", help="a profile saved with model-add, in place of the model's flags"
         )
     if name == "trial-run":
         parser.add_argument("--system", choices=trial.SYSTEMS, default="v1")
@@ -325,7 +417,16 @@ def add_arguments(name: str, parser: argparse.ArgumentParser) -> None:
         parser.add_argument("--target", required=True, help="the column to predict")
         parser.add_argument("--name", help="lowercase letters, digits, dashes; the file's if none")
         parser.add_argument(
-            "--descriptions", help="a JSON object of column name to text, read by the agents"
+            "--descriptions",
+            help='a JSON object of column name to text, read by the agents, or to {"text": ..., '
+            '"known": "after"} for a column known only after the outcome',
+        )
+        parser.add_argument(
+            "--known-later",
+            nargs="+",
+            metavar="COLUMN",
+            help="columns known only after the outcome: removed before the split, so no system "
+            "sees them",
         )
         parser.add_argument(
             "--budget",
@@ -344,6 +445,6 @@ def add_arguments(name: str, parser: argparse.ArgumentParser) -> None:
             "--server", help="a local server with the OpenAI chat API, http://127.0.0.1:PORT/v1"
         )
         parser.add_argument(
-            "--max-output", type=int, default=trial.MAX_OUTPUT,
+            "--max-output", type=int, default=None,
             help=f"with --model, tokens a reply may write (default {trial.MAX_OUTPUT}); 0: none",
         )  # fmt: skip

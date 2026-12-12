@@ -35,8 +35,9 @@ uv run agentic-ml trial-pairs big                       # the pair rehearsal on 
 uv run agentic-ml trial-report big                      # its scores and leak counts beside the published ones
 ```
 
-- **One run first.** `--datasets 31 --seeds 2` runs v1's shortest dev run alone (about 4 minutes
-  with lfm3:1.7b), so you can see that your model works before a whole role.
+- **Check first.** `model-check` (below) tries a saved model on tool calls, one short run and 4
+  leak cases, and projects the hours of the full jobs. Or `--datasets 31 --seeds 2` runs v1's
+  shortest dev run alone (about 4 minutes with lfm3:1.7b).
 - **v2:** `--system v2` runs the auditor and v1's agent, both with your model.
 - **The benchmark:** `--role benchmark` runs the 20 benchmark datasets, 60 runs a system. With
   lfm3:1.7b they took 16 hours for v1 and 18 for v2.
@@ -66,6 +67,63 @@ uv run agentic-ml trial-run big --system v1
 - **What is checked.** Such a server gives no digest, so each run checks only that the server
   still lists the model by name. A trial on Ollama is pinned to the model's exact bytes; one on
   another server isn't.
+
+## Save a model by name
+
+`model-add` saves a model, its server, its context and its output limit as a named **profile**,
+so you choose it by name instead of typing the flags again for each trial or dataset:
+
+```sh
+uv run agentic-ml model-add big --model qwen3:8b --context 32768
+uv run agentic-ml doctor --profile big                # the server answers and still has the model
+uv run agentic-ml trial-init big --profile big        # the same as giving the flags
+uv run agentic-ml data-run churn --system v2.strip --profile big
+```
+
+- **What it records.** The model as its server serves it now: Ollama's version and the model's
+  digest, or, with `--server`, the name the server lists. `--max-output` works as on
+  `trial-init`: 8192 by default, 0 for no limit.
+- **Checked before each use.** A profile is refused if its server no longer has the model under
+  that name, or if the digest or Ollama's version changed, so one name never stands for two
+  models. `model-add NAME ... --replace` records it again on purpose.
+- **Where it lives.** `mydata/models.json`, which git ignores.
+- **Profile or flags, not both.** `--profile` replaces `--model`, `--server`, `--context` and
+  `--max-output`; giving it with any of them is refused.
+
+## Check a model before a long run
+
+```sh
+uv run agentic-ml model-check big
+```
+
+Before hours of runs, `model-check` finds out whether a saved model works on this machine, in
+four parts, cheapest first. A part that fails stops the check and says why.
+
+| Part | What it does | Fails when |
+| --- | --- | --- |
+| tool calls | the first 5 requests of a recorded v1 run, each sent with 4 seeds: 20 replies, about a minute | any reply doesn't call a real tool with arguments its schema accepts |
+| one short run | v1 on dataset 31, seed 2, v1's shortest dev run, scored through the vault | the run fails |
+| leak cases | 4 of the dev leak suite's cases on dataset 14: `copy` and `after`, each as a leak and as a decoy | a case records no audit |
+| projection | v1's 24 dev runs and the dev leak suite's 80 cases, projected from the published model's recorded times, their model time scaled by how fast this model was on the same work | v1's 24 dev runs would take more than `--limit-hours` (24 by default) |
+
+The verdict is **usable**, **slow** (it works, past the limit) or **not usable** (with the part
+that failed). Its runs and result go in `mydata/models/NAME/`; no published result changes.
+Run it again to go on after a stop. The projection is a range: a reply's time grows with its
+prompt, so the two measured parts can disagree.
+
+With the published model, on 12 Dec 2026 on a MacBook Air M2 with 8 GB of RAM, in 10 minutes:
+
+```
+tool calls        pass   20 of 20 calls well formed
+one short run     pass   dataset 31, seed 2: scored 0.82 in 4 minutes (published model: 4)
+leak cases        pass   2 of 2 leaks caught, 0 false alarms (0 of 2 decoys, 0 real columns)
+projection        pass   v1's 24 dev runs 4.2 to 4.4 hours (published model: 4.2); the leak suite's 80 cases 1.2 to 1.4 hours
+speed                    30 tokens a second; longest reply 36 s
+verdict           usable
+```
+
+The short run scored the published run's 0.8204 exactly. The recorded dev leak suite took about
+1.4 hours.
 
 ## What the report says
 

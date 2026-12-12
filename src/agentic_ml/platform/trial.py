@@ -53,6 +53,7 @@ from agentic_ml.team import (
 )
 
 MAX_OUTPUT = 8192  # tokens a reply may write, unless trial-init says otherwise
+CONTEXT = 32768  # tokens, v1's, unless trial-init says otherwise
 TRIALS = REPO_ROOT / "trials"  # untracked, and outside data/, which the data manifest reads
 NAME = re.compile(r"[a-z0-9][a-z0-9-]{0,39}")
 SYSTEMS = ("v1", "v2")

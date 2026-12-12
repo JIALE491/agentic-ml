@@ -45,7 +45,8 @@ It refuses, and says how to fix it, when:
 | has more than 50,000 rows at 3 GB | the largest of the 28 datasets, 48,842 rows, ran in the 3 GB sandbox; `--budget memory=Ng` raises it |
 | has more than 81 columns at a 32,768-token context | the widest of the 28, 81 columns, peaked at 73% of the context; `--budget context=N` raises it, with a model that has that context |
 
-Rows with no target value are left out, and it says how many. A column that holds dates gets a
+Columns you name with `--known-later` are removed first (below). Rows with no target value are
+left out, and it says how many. A column that holds dates gets a
 warning: the split is random, and a random split can leak when the rows are ordered in time.
 
 **The split** is the benchmark's: stratified, 25% to test, in an order fixed by a hash of the
@@ -63,6 +64,42 @@ customer."}`. The agents read them. Each description first goes through v2.strip
 this column". `data-add` lists what it removed, and every system reads the same stripped text. A
 description written as a plain fact still gets through (G1 in
 [known-issues.md](known-issues.md)).
+
+## Columns known only after the outcome
+
+A column whose value is only known once the outcome is known gives the answer away: a model that
+uses it scores well on the test set and fails in use. Say which columns those are, and
+`data-add` removes them before the split is sealed:
+
+```sh
+uv run agentic-ml data-add bank.csv --target Class --known-later V12
+```
+
+or in the descriptions file, beside the column's text:
+
+```json
+{"V12": {"text": "Length of the last call, in seconds.", "known": "after"}}
+```
+
+- **Nothing sees them.** The columns are removed before the split, so no system, agent or
+  baseline gets them, FLAML included, and the comparison stays fair. The agents are never
+  asked to decide.
+- **The report says so.** `data-report` lists them apart from the columns the audit dropped,
+  and `mydata/NAME/dataset.json` records each with where you said it.
+- **Refused, with the fix:** a column the file doesn't have (with the closest names), the
+  target, removing every column, and a column the descriptions say is known before
+  (`"known": "before"`) while `--known-later` names it. Said in both places, it is removed once.
+- **A warning for what's left.** A remaining column that predicts the target almost perfectly
+  alone (cross-validated ROC AUC at least 0.95 on the training split, the audit tool's own
+  threshold) is named, with the question: is it known when the prediction is made? It only
+  asks. If the answer is no, add the file again with `--known-later` for it.
+
+**Example: bank-marketing.** The data is a bank's phone campaign; the target is whether the
+client subscribed. `V12` is the length of the call, which is only known once the call has ended,
+and by then the outcome is known too. The authors' notes for a later version of the same data
+(`bank-additional-names.txt`, in UCI's download) say so, and that it should be left out of a
+realistic model; OpenML's description doesn't. On the benchmark, where nobody said so, v2's audit had to guess: it dropped `V12`
+because the audit's rules forced a flag on it, not because it knew when the call ended.
 
 ## The budget
 
@@ -95,6 +132,16 @@ uv run agentic-ml data-run churn --model Qwen/Qwen3-32B --server http://127.0.0.
 
 The server must be on this machine: 127.0.0.1 or localhost. A dataset keeps the model of its first
 run, so its runs are comparable; add the file again under another `--name` to try another.
+
+A model saved by name with `model-add` ([other-models.md](other-models.md#save-a-model-by-name))
+is chosen with `--profile`, the same as giving its flags:
+
+```sh
+uv run agentic-ml data-run churn --system v2.strip --profile big
+```
+
+The profile's context must equal the dataset's budget (`--budget context=N`), or the run is
+refused with the fix.
 
 ## What the report says
 
@@ -161,6 +208,23 @@ examination: no row's `plas` reaches 200, and positive rows lie below it, so it 
 row's label. It is known when the prediction is made. v1, whose flags don't drop columns, would
 have kept it. The benchmark's two drops were of other kinds
 ([docs/results.md](results.md#what-the-three-dropped-columns-are)).
+
+### bank-marketing, with the call length removed
+
+On 12 Dec 2026, bank-marketing (OpenML 1461, 45,211 rows, 16 columns, 2 classes), saved as a
+CSV file, was added with `--known-later V12`, and v2.strip and FLAML ran on seeds 0 to 2 as above.
+Pima ran again the same day, with no column removed, and gave the same scores as on 7 Dec.
+
+| Seed | v2.strip | FLAML | Difference | Dropped |
+| --- | --- | --- | --- | --- |
+| 0 | 0.8018 | 0.7985 | +0.0034 | |
+| 1 | 0.8000 | 0.8029 | −0.0029 | |
+| 2 | 0.8001 | 0.8006 | −0.0006 | |
+
+Every run scored. No remaining column drew the warning. `V12` is in no run's files: only
+`dataset.json` and the report name it. On the benchmark, where FLAML kept `V12`, FLAML scored
+about 0.935 and v2, whose audit dropped it, about 0.80. With `V12` removed for both, the two are
+level: most of that gap was the call length.
 
 ## What it is not
 

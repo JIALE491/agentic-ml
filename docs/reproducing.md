@@ -88,16 +88,21 @@ uv run agentic-ml resume-check --folder F        # the live check of resuming: v
 uv run agentic-ml serve --approval       # the API, starting a run only from a request the owner approved
 uv run agentic-ml requests [--all]       # the requests that wait for approval
 uv run agentic-ml approve ID             # or: agentic-ml reject ID --reason "..."
-uv run agentic-ml doctor                 # is this machine ready? each missing piece with its fix
+uv run agentic-ml doctor                 # is this machine ready? each missing piece with its fix; --profile NAME checks a profile's model
+uv run agentic-ml model-add NAME --model TAG     # a model saved by name in mydata/models.json, as its server serves it now;
+                                                 # --context, --max-output, --server, --replace
+uv run agentic-ml model-check NAME               # a saved model on tool calls, one short run and 4 leak cases, with the hours
+                                                 # of the full jobs projected: usable, slow or not usable; --limit-hours
 uv run agentic-ml trial-init NAME --model TAG    # a trial with another model, kept apart from the published runs;
-                                                 # --context, --max-output N (8192 by default, 0 for none) and --server URL
+                                                 # --context, --max-output N (8192 by default, 0 for none) and --server URL, or --profile NAME
 uv run agentic-ml trial-run NAME --system v1     # its runs; --role benchmark, --datasets, --seeds
 uv run agentic-ml trial-leaks NAME --system v1   # the leak suite with the trial's model; --suite benchmark
 uv run agentic-ml trial-pairs NAME               # the pair rehearsal on dev with the trial's model; --datasets, --seeds
 uv run agentic-ml trial-report NAME              # its scores, leak counts and pair rates beside the published ones; the guide is docs/other-models.md
 uv run agentic-ml data-add FILE --target COLUMN  # your own CSV or Parquet, checked and sealed in mydata/NAME;
-                                                 # --name, --descriptions JSON, --budget configurations=N,model_calls=N,memory=Ng,cpus=N,hours=N,context=N
-uv run agentic-ml data-run NAME --system v2.strip  # a system on it, and FLAML beside it; --seeds, --model, --server, --max-output
+                                                 # --name, --descriptions JSON, --budget configurations=N,model_calls=N,memory=Ng,cpus=N,hours=N,context=N,
+                                                 # --known-later COLUMN... (columns known only after the outcome, removed before the split)
+uv run agentic-ml data-run NAME --system v2.strip  # a system on it, and FLAML beside it; --seeds, --model, --server, --max-output, or --profile NAME
 uv run agentic-ml data-report NAME               # each run's test ROC AUC beside FLAML's; the guide is docs/your-data.md
 docker compose up --build -d                     # the API in a container, on 127.0.0.1:8000 (docs/docker.md)
 docker compose run --rm api doctor               # the readiness check, from inside the container

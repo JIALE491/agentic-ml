@@ -16,7 +16,7 @@ from pathlib import Path
 from agentic_ml.agents import ollama, systems
 from agentic_ml.data import registry, split
 from agentic_ml.paths import data_root
-from agentic_ml.platform import providers, trial
+from agentic_ml.platform import profiles, providers, trial
 from agentic_ml.sandbox import docker
 
 
@@ -161,6 +161,22 @@ def _trials() -> list[Found]:
     return found
 
 
+def _profile(name: str) -> Found:
+    """A profile's model, still served as the profile recorded it."""
+    try:
+        record = profiles.get(name)
+        profiles.check(name)
+    except profiles.ProfileError as refused:
+        fix = (f"uv run agentic-ml model-add {name} --model TAG" if "no profile" in str(refused)
+               else f"start its server, pull the model, or record it again with model-add "
+               f"{name} ... --replace")  # fmt: skip
+        return Found(f"profile {name}", False, str(refused), fix)
+    except (OSError, providers.ProviderError) as error:
+        return Found(f"profile {name}", False, f"its server doesn't answer: {error}",
+                     "start its server")  # fmt: skip
+    return Found(f"profile {name}", True, profiles.described(record))
+
+
 CHECKS: tuple[Callable[[], Found], ...] = (
     _docker,
     _image,
@@ -171,19 +187,20 @@ CHECKS: tuple[Callable[[], Found], ...] = (
 )
 
 
-def checks() -> list[Found]:
-    """Every check, in order; one that fails doesn't stop the rest."""
+def checks(profile: str | None = None) -> list[Found]:
+    """Every check, in order; one that fails doesn't stop the rest. With `profile`, that
+    profile's model too."""
     found = []
     for check in CHECKS:
         try:
             found.append(check())
         except Exception as error:  # a check that can't run says so, as its own finding
             found.append(Found(check.__name__.strip("_"), False, f"couldn't check: {error!r}"))
-    return found + _trials()
+    return found + _trials() + ([_profile(profile)] if profile else [])
 
 
-def run() -> int:
-    found = checks()
+def run(profile: str | None = None) -> int:
+    found = checks(profile)
     for item in found:
         print(item.line())
     bad = [f for f in found if not f.ok]
